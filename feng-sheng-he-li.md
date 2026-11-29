@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？
+# 如何看待长城汽车魏建军称销量排名下滑原因是内卷、资本裹挟、财务造假，排第九内心坦然，他们都睡不着觉？
 
-> 来源：知乎热榜 · 排名：第 7 位 · 热度：184 万热度 · 分类：问答 · 更新：2026-11-29T10:41:04+08:00
+> 来源：知乎热榜 · 排名：第 7 位 · 热度：263 万热度 · 分类：问答 · 更新：2026-11-29T19:00:52+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？”位列第 7 位，公开热度指标为 184 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“如何看待长城汽车魏建军称销量排名下滑原因是内卷、资本裹挟、财务造假，排第九内心坦然，他们都睡不着觉？”位列第 7 位，公开热度指标为 263 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：近日，胡兵自曝50岁后长高了4到5公分，身高从189cm，一路长到192.6cm，一度怀疑自己有巨人症 。就医后，医生表示，长高的原因可能是平时睡觉睡得比较多。胡兵称，自己确实会保证自己睡眠质量。
+来源公开摘要显示：11月27日，2026广州车展现场，魏建军就长城汽车销量排名从第一跌至第九的原因作出回应。他表示：“主要原因就是内卷，主要原因就是资本裹挟，主要原因就是财务造假。”在他看来，如果不能排除恶意竞争，汽车产业就无法得到健康发展。谈及自身心态，魏建军直言：“我排到第九，但是我心里边很坦然，他们都睡不着觉。” 魏建军回应长城销量掉到第九：内卷、资本裹挟、财务造假是主因_大风号_凤凰网魏建军回应长城销量掉到第九：内卷、资本裹挟、财务造假是主因_大风号
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [《不会上路么学上路》休赛期珍贵录像](ru-huo-ru-tu.md)
-- [猪肉价格涨了](yi-gu-zuo-qi.md)
-- [国考](yi-zi-qian-jin.md)
-- [这波小阳春能持续多久](yi-fan-feng-shun.md)
+- [“有些缘分命中注定”](ru-huo-ru-tu.md)
+- [这些老旧设备变身“抢手货”](yi-gu-zuo-qi.md)
+- [申论](yi-zi-qian-jin.md)
+- [湖南新一届省委领导班子亮相](yi-fan-feng-shun.md)
 
 ## 站内推荐
 
-- [如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
-- [江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
-- [销冠遭情绪疗愈师洗脑，听信「丈夫被恶灵附身」离婚，花 1400 万元买水晶，这种洗脑为何让人深信不疑？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
-- [揭露“水房”里的罪恶勾当](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
-- [新人新婚夜被20个闹钟连环叫醒](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
+- [成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
+- [AI解决了黎曼猜想，为什么室温超导还没被AI解决？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
+- [为什么中国人没有使用牙线的习惯？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
+- [【异环】这是开了！？直接给9999999骰子！！？？？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
+- [《顶蜂作案》](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [大肥鱼吃完白饭胜利结算❤️但是MC](http://www.play.hengshemaoyi.cn/xiju/6111090.htm)
-- [马斯克再画大饼](http://www.daogukj.com/edzpadjo/)
-- [梅朗雄：不会帮美国人对付中国人](http://www.movie.hkepx.cn/xiju/6105250.htm)
-- [🐧当你没写作业却碰上老师突击检查Big like：](http://www.play.hengshemaoyi.cn/kongbu/1070558.htm)
-- [新一轮雨雪大风来袭](http://www.play.hengshemaoyi.cn/kongbu/7084010.htm)
-- [狗熊岭决战](http://www.play.hengshemaoyi.cn/kongbu/6978620.htm)
-- [这下琳奈可惨了](http://www.daogukj.com/ydopnvwq/)
-- [《绝区零》挽昼EP | Triple Threat](http://www.daogukj.com/ikvvgoqn/)
-- [当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】](http://www.play.hengshemaoyi.cn/xiju/4780278.htm)
-- [厌蠢症这个词为啥让我生理不适？](http://www.play.hengshemaoyi.cn/kongbu/1667187.htm)
-- [黄金销量暴增](http://www.daogukj.com/ruryuczo/)
-- [《不会上路么学上路》休赛期珍贵录像](http://www.play.hengshemaoyi.cn/xiju/2905183.htm)
-- [两个人随便吃点就是一百多，为什么现在的烧烤这么贵？](http://www.play.hengshemaoyi.cn/xiju/5729760.htm)
-- [霍启刚首次公开追求郭晶晶全过程](http://www.play.hengshemaoyi.cn/kongbu/8964859.htm)
-- [7秒半的视频做1年？陶阿狗君的幕后有多离谱？](http://www.movie.hkepx.cn/xiju/2546414.htm)
-- [30万亿市场大调整：大额存单10万能买](http://www.movie.hkepx.cn/movie/4824208.htm)
-- [A股近4000亿增量资金即将进场](http://www.daogukj.com/9789170)
-- [国台办回应台湾“九合一”选举结果](http://www.play.hengshemaoyi.cn/xiju/2235964.htm)
-- [销冠遭情绪疗愈师洗脑，听信「丈夫被恶灵附身」离婚，花 1400 万元买水晶，这种洗脑为何让人深信不疑？](http://www.play.hengshemaoyi.cn/kongbu/0944708.htm)
-- [我锻造了全宇宙最贵的剑](http://www.daogukj.com/1702919)
-- [梅朗雄：没有人能在军事上击败中国](http://www.movie.hkepx.cn/xiju/7626642.htm)
-- [iPhoneDuo在人直播的时候坏了](http://www.play.hengshemaoyi.cn/xiju/6504158.htm)
-- [50多人摘橘留10元 果园主人拒绝和解](http://www.play.hengshemaoyi.cn/kongbu/0276729.htm)
-- [Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？](http://www.play.hengshemaoyi.cn/xiju/8604336.htm)
-- [马斯克：SpaceX价值有望达全球百万倍](http://www.play.hengshemaoyi.cn/xiju/9791973.htm)
-- [小红书药盒价差二十倍](http://www.movie.hkepx.cn/movie/0865243.htm)
-- [洛杉矶发生地震](http://www.daogukj.com/2187991)
-- [网传游泳运动员徐嘉余已经和王冰冰结婚两年，对此你怎么看？](http://www.daogukj.com/awimddvt/)
-- [新教材错字连篇？官方辟谣](http://www.movie.hkepx.cn/xiju/8479317.htm)
-- [韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？](http://www.daogukj.com/8710264)
-- [两京十五日史冠](http://www.movie.hkepx.cn/xiju/7852987.htm)
-- [广电要求电视不得插开机广告，小米海信海尔等电视仍有开机广告，小米回应可协助关闭，为何新规难以严格落实？](http://www.daogukj.com/9527639)
+- [《慌啥子嘛》歌红了争议也多了](http://www.play.hengshemaoyi.cn/xiju/6111090.htm)
+- [河渠受污染鱼虾尽死 湖北成立调查组](http://www.daogukj.com/edzpadjo/)
+- [韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？](http://www.movie.hkepx.cn/xiju/6105250.htm)
+- [法国某机场野蛮卸行李画面曝光](http://www.play.hengshemaoyi.cn/kongbu/1070558.htm)
+- [英学者：中国是全球领先的科技强国](http://www.play.hengshemaoyi.cn/kongbu/7084010.htm)
+- [羊的驯化：如何同时征服人类的胃和虚荣心？](http://www.play.hengshemaoyi.cn/kongbu/6978620.htm)
+- [【漫士】所以，到底啥是黎曼猜想？怎么解决的？](http://www.daogukj.com/ydopnvwq/)
+- [Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？](http://www.daogukj.com/ikvvgoqn/)
+- [如何评价Claude被发现会在机器学习相关任务中隐蔽执行破坏性操作？](http://www.play.hengshemaoyi.cn/xiju/4780278.htm)
+- [歼-35海军型与空军型有何不同](http://www.play.hengshemaoyi.cn/kongbu/1667187.htm)
+- [地面是怎么快速找到飞船的](http://www.daogukj.com/ruryuczo/)
+- [“有些缘分命中注定”](http://www.play.hengshemaoyi.cn/xiju/2905183.htm)
+- [零跑D19成神舟二十三号搜救保障用车](http://www.play.hengshemaoyi.cn/xiju/5729760.htm)
+- [霍建华林心如夫妇与好友聚餐](http://www.play.hengshemaoyi.cn/kongbu/8964859.htm)
+- [我最后问一遍，这照片是你吗？](http://www.movie.hkepx.cn/xiju/2546414.htm)
+- [运-20B首次亮相中国航展](http://www.movie.hkepx.cn/movie/4824208.htm)
+- [央视曝光后 湖北成立联合调查组](http://www.daogukj.com/9789170)
+- [Lisa最新演出服装争议](http://www.play.hengshemaoyi.cn/xiju/2235964.htm)
+- [为什么中国人没有使用牙线的习惯？](http://www.play.hengshemaoyi.cn/kongbu/0944708.htm)
+- [如何看待 TheShy 被曝将于 2027 年入选英雄联盟名人堂，作为首位入选的上单选手？](http://www.daogukj.com/1702919)
+- [《谁家？》](http://www.movie.hkepx.cn/xiju/7626642.htm)
+- [明星收入真的有网上说那么高吗？](http://www.play.hengshemaoyi.cn/xiju/6504158.htm)
+- [国考笔试难度引热议](http://www.play.hengshemaoyi.cn/kongbu/0276729.htm)
+- [50 多人摘走果农数百斤蜜桔仅留 10 元，武汉警方已提级介入调查，这种行为要承担哪些责任？](http://www.play.hengshemaoyi.cn/xiju/8604336.htm)
+- [沙雕新闻：11月人类抽象行为大赏（下）](http://www.play.hengshemaoyi.cn/xiju/9791973.htm)
+- [被送养男子质问为什么穷还要生二胎](http://www.movie.hkepx.cn/movie/0865243.htm)
+- [中国泳协回应运动员婚讯传闻](http://www.daogukj.com/2187991)
+- [翁虹说前夫办婚礼净赚120万美金](http://www.daogukj.com/awimddvt/)
+- [小伙为女友办完后事身亡 两人已合葬](http://www.movie.hkepx.cn/xiju/8479317.htm)
+- [国考多岗位无人报名](http://www.daogukj.com/8710264)
+- [王楚钦说自己思想上出现了问题](http://www.movie.hkepx.cn/xiju/7852987.htm)
+- [肯德基为什么总想下架吮指原味鸡？](http://www.daogukj.com/9527639)
 - [“20万办篮球二级运动员证”系骗局](http://www.movie.hkepx.cn/xiju/5317341.htm)
-- [A股明起实施重要调整](http://www.daogukj.com/rfjzvnft/)
-- [澳门何家和香港霍家罕见同框](http://www.play.hengshemaoyi.cn/kongbu/0835531.htm)
-- [「老鼠钻进女老师裤子」被网友质疑为流量剧本，平台回应一经查实必从严处理，若属实发布者将承担哪些责任？](http://www.play.hengshemaoyi.cn/kongbu/5783653.htm)
-- [韩国女主播直播时iPhoneDuo当场爆屏](http://www.movie.hkepx.cn/movie/2541017.htm)
-- [“国资版闲鱼”引热议](http://www.daogukj.com/tdbkadsz/)
-- [「歼-35A」真机降落珠海进驻航展现场，亲眼见到「歼-35A」是一种怎样的感受？](http://www.movie.hkepx.cn/movie/8640580.htm)
-- [成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？](http://www.daogukj.com/5453849)
-- [一句“你好” 0.000528元](http://www.play.hengshemaoyi.cn/xiju/3894345.htm)
-- [国考今日开考](http://www.daogukj.com/hayaidza/)
-- [户籍工作人员把刘招男改成刘照嫣](http://www.daogukj.com/ppbihxts/)
-- [神23神24在轨交接](http://www.play.hengshemaoyi.cn/kongbu/7747218.htm)
-- [宇树机器人杀进美国达人秀总决赛](http://www.daogukj.com/8988221)
-- [76人对阵火箭詹姆斯韦德等人缺战](http://www.play.hengshemaoyi.cn/xiju/0659400.htm)
-- [受过伤的树木，是好不了的](http://www.movie.hkepx.cn/xiju/3713545.htm)
-- [外国观众眼中的高交会：真的太酷了](http://www.play.hengshemaoyi.cn/xiju/1948140.htm)
-- [梅朗雄称没有人能在军事上击败中国](http://www.movie.hkepx.cn/xiju/3130950.htm)
-- [为什么中国人没有使用牙线的习惯？](http://www.movie.hkepx.cn/movie/0216360.htm)
+- [JackeyLove被曝去BLG](http://www.daogukj.com/rfjzvnft/)
+- [王志军当选湖南省委书记](http://www.play.hengshemaoyi.cn/kongbu/0835531.htm)
+- [印小天方辟谣和柳岩结婚传闻](http://www.play.hengshemaoyi.cn/kongbu/5783653.htm)
+- [超1.1万个充电宝被召回！将全额退款](http://www.movie.hkepx.cn/movie/2541017.htm)
+- [直-20F首次公开亮相](http://www.daogukj.com/tdbkadsz/)
+- [成都七中停课 4 天邀请 12 个行业从业者进校园分享，这类生涯教育模式实际帮助有多大？](http://www.movie.hkepx.cn/movie/8640580.htm)
+- [大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？](http://www.daogukj.com/5453849)
+- [大学生开始主动戒手机](http://www.play.hengshemaoyi.cn/xiju/3894345.htm)
+- [iPhoneDuo直播内屏故障](http://www.daogukj.com/hayaidza/)
+- [申论大作文](http://www.daogukj.com/ppbihxts/)
+- [我国成功发射一箭四星](http://www.play.hengshemaoyi.cn/kongbu/7747218.htm)
+- [52人摘橘仅留10元 果园主人拒绝和解](http://www.daogukj.com/8988221)
+- [胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？](http://www.play.hengshemaoyi.cn/xiju/0659400.htm)
+- [网约车司机跨37公里送还乘客遗落手机索要100元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？](http://www.movie.hkepx.cn/xiju/3713545.htm)
+- [权威数读观中国](http://www.play.hengshemaoyi.cn/xiju/1948140.htm)
+- [日本前首相为日本侵略历史道歉](http://www.movie.hkepx.cn/xiju/3130950.htm)
+- [如何评价 2027 年度国考行测的题型和难度？你考得怎么样？](http://www.movie.hkepx.cn/movie/0216360.htm)
 
 </details>
 
 ## 原始来源
 
-- [胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？](https://www.zhihu.com/question/2109975774170014529)
+- [如何看待长城汽车魏建军称销量排名下滑原因是内卷、资本裹挟、财务造假，排第九内心坦然，他们都睡不着觉？](https://www.zhihu.com/question/2110111503013646948)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: b0bb7a9e5c75e1d2327d -->
+<!-- content-fingerprint: d70474f6014eb0dfe63d -->
