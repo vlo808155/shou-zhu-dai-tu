@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 如何评价《潜伏》里的谢若林？
+# 美国家长骑中国产三蹦子接孩子放学
 
-> 来源：知乎热榜 · 排名：第 8 位 · 热度：129 万热度 · 分类：问答 · 更新：2026-11-30T09:19:18+08:00
+> 来源：百度热搜 · 排名：第 7 位 · 热度：7140408 · 分类：热 · 更新：2026-11-30T17:59:19+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“如何评价《潜伏》里的谢若林？”位列第 8 位，公开热度指标为 129 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“美国家长骑中国产三蹦子接孩子放学”位列第 7 位，公开热度指标为 7140408，榜单分类为“热”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：－－将来和平了，就没有信仰了，只有钱了。（想想现在和平了，真的没有信仰了，只有钱了） －－现在两根金条放在这，你能说出哪一个是龌龊的？ －－只要你一枪打不死我，我活过来了，我还能和你做生意，只要价格公道。（非常职业的生意人！） －－嘴上都是主义，心里都是生意。 这些对现在的社会有哪些意义呢，很多人都喜欢这个角色，包括我。 大家能否分析一下呢？ ps：表示不喜欢豆瓣，还是觉得知乎才是最棒哒~
+来源公开摘要显示：11月29日，一网友在海外社交媒体发布视频称，在美国一所学校放学时，一位家长开着中国产电动三蹦子接孩子。独特的车子引得现场不少孩子好奇围观，十分羡慕。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`百度热搜` `实时热搜` `热点资讯` `热`
 
 ## 相关热点
 
-- [⚡对 对 子 战 神 10⚡](yi-zi-qian-jin.md)
-- [霍家三“儿媳”三种国籍](yi-fan-feng-shun.md)
-- [神23返回火流星轨迹太帅了](yi-ming-jing-ren.md)
-- [日本前首相为日本侵略历史道歉](yi-jian-shuang-diao.md)
+- [4500亿元国家队资金扫货A股](yi-zi-qian-jin.md)
+- [柳杰克点名“台独”：一个都别想跑](yi-fan-feng-shun.md)
+- [国务院国资委要求央企对产能过剩低价竞争板块坚决合并精简，这类整合落地需重点关注哪些问题？](yi-ming-jing-ren.md)
+- [几千万人在等的积气猫结局来啦~](yi-jian-shuang-diao.md)
 
 ## 站内推荐
 
-- [神23返回舱着陆 五星红旗迎风飘扬](https://github.com/vlo808155/hua-she-tian-zu/blob/main/liu-shen-wu-zhu.md)
-- [大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/bei-shui-yi-zhan.md)
-- [学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/lan-yu-chong-shu.md)
-- [取消早读 让孩子多睡一会儿](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shou-bu-shi-juan.md)
-- [韩安冉前男友曝韩安冉被拘留15天](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/shen-mou-yuan-lv.md)
+- [网红梭哈哥被刑拘 曾售68万元课程](https://github.com/vlo808155/hua-she-tian-zu/blob/main/liu-shen-wu-zhu.md)
+- [有人因8年前和物业矛盾被取消offer](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/bei-shui-yi-zhan.md)
+- [外交部介绍金正恩访华有关安排](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/lan-yu-chong-shu.md)
+- [歌手毕夏车祸后失忆5个月](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shou-bu-shi-juan.md)
+- [贵州茅台回应张雪](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/shen-mou-yuan-lv.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [马斯克怒不可遏](http://www.movie.hkepx.cn/xiju/6552474.htm)
-- [日本前首相为日本侵略历史道歉](http://www.movie.hkepx.cn/movie/8544791.htm)
-- [坏回暖真来了：12月最强回暖将开始，南方多省将达三十度](http://www.daogukj.com/3711177)
-- [巴基斯坦航天员出舱了](http://www.play.hengshemaoyi.cn/kongbu/1559298.htm)
-- [中国女足小将西班牙杯赛夺冠](http://www.daogukj.com/vxwjdfib/)
-- [霍家三“儿媳”三种国籍](http://www.movie.hkepx.cn/movie/6409275.htm)
-- [把宇宙对半切分，直到普朗克长度 - Quantum Slice](http://www.play.hengshemaoyi.cn/xiju/2772698.htm)
-- [被画进老版人民币的侗族女子亮相](http://www.daogukj.com/dwkhbexl/)
-- [花2800万元建饮水工程却没水喝](http://www.daogukj.com/7336913)
-- [董路称从监控录像发掘万项，共投入 5800 万在足球小将项目，民间青训该如何平衡投入与产出？](http://www.daogukj.com/7257814)
-- [《毕业是你的谎言》](http://www.movie.hkepx.cn/xiju/4522982.htm)
-- [7秒半的视频做1年？陶阿狗君的幕后有多离谱？](http://www.movie.hkepx.cn/movie/5611897.htm)
-- [神23返回火流星轨迹太帅了](http://www.play.hengshemaoyi.cn/xiju/0281070.htm)
-- [神23返回时的火流星有多震撼](http://www.movie.hkepx.cn/movie/2873114.htm)
-- [机器人万亿大市场要来了](http://www.play.hengshemaoyi.cn/xiju/7985573.htm)
-- [最强厄尔尼诺来袭 巧克力明年或涨价](http://www.daogukj.com/1201346)
-- [王楚钦孙颖莎时隔60多天再度搭档出战](http://www.play.hengshemaoyi.cn/xiju/9868547.htm)
-- [三名航天员返回后首餐吃什么](http://www.play.hengshemaoyi.cn/xiju/4472820.htm)
-- [【漫士】所以，到底啥是黎曼猜想？怎么解决的？](http://www.daogukj.com/6717907)
-- [大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？](http://www.daogukj.com/smbgijxm/)
-- [猛灌水能排毒养身体系谣言](http://www.daogukj.com/ttaxgjnj/)
-- [湖北荆州回应丹水河变黑水河](http://www.movie.hkepx.cn/movie/2477961.htm)
-- [白小纯 青稚](http://www.movie.hkepx.cn/movie/7906581.htm)
-- [如何评价刚播出的俄剧《斯大林》？](http://www.play.hengshemaoyi.cn/xiju/2898700.htm)
-- [今年是暖冬前冬冷后冬暖](http://www.daogukj.com/8209027)
-- [一觉醒来3名航天员回地球了](http://www.play.hengshemaoyi.cn/kongbu/8768079.htm)
-- [《两京十五日》中有哪些你觉得不合理的情节？](http://www.movie.hkepx.cn/movie/0482312.htm)
-- [明起个税专项附加扣除开始确认](http://www.play.hengshemaoyi.cn/xiju/9281018.htm)
-- [A股重要调整30日起实施，融资保证金比例下限从100%降低至80%，调整落地后将为市场带来哪些变量？](http://www.play.hengshemaoyi.cn/xiju/2910980.htm)
-- [羊的驯化：如何同时征服人类的胃和虚荣心？](http://www.movie.hkepx.cn/xiju/6292361.htm)
-- [服务消费上新解锁美好生活新体验](http://www.play.hengshemaoyi.cn/xiju/0614862.htm)
-- [【独家】牧神记 第111集 神船](http://www.daogukj.com/9979795)
-- [何洁说艺人赚钱并不多](http://www.play.hengshemaoyi.cn/kongbu/1433199.htm)
-- [什么样的人才能真正相信？](http://www.movie.hkepx.cn/xiju/7129841.htm)
-- [有新生反映校医院普遍存在流程仓促、筛查流于形式等问题，高校校医院该怎么优化？](http://www.play.hengshemaoyi.cn/xiju/9779871.htm)
-- [地牢酒馆-36《夯克的新房间与酒桌游戏》](http://www.play.hengshemaoyi.cn/kongbu/0816683.htm)
-- [民生服务守护“一老一小”](http://www.movie.hkepx.cn/movie/2013477.htm)
-- [曼联今夏 1.7 亿引进 3 中场放走卡塞米罗，开局 10 轮积 8 分卡里克下课，失误根源在哪？](http://www.play.hengshemaoyi.cn/xiju/7205858.htm)
-- [杜特尔特将受审 已记不得家人名字](http://www.play.hengshemaoyi.cn/kongbu/7066491.htm)
-- [巴航天员出舱 自己拉上拉链保暖](http://www.movie.hkepx.cn/movie/8012853.htm)
-- [「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】](http://www.daogukj.com/6669739)
-- [我得到了可以变身的手环丨ARCHETYPE｜原型05](http://www.play.hengshemaoyi.cn/xiju/7115036.htm)
-- [郭士强：我负全部责任](http://www.movie.hkepx.cn/xiju/8116216.htm)
-- [江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？](http://www.play.hengshemaoyi.cn/xiju/4734993.htm)
-- [冬天洗澡早上洗还是晚上洗](http://www.daogukj.com/lwpbikmi/)
-- [巴航天员中文受访：我的心留在天宫了](http://www.movie.hkepx.cn/movie/6992838.htm)
-- [网传游泳运动员徐嘉余已经和王冰冰结婚两年，中国游泳协会称运动员个人生活应当得到尊重，对此你怎么看？](http://www.movie.hkepx.cn/xiju/0832634.htm)
-- [新教材错字连篇？官方辟谣](http://www.play.hengshemaoyi.cn/kongbu/7290198.htm)
-- [神舟二十三号3圈快速返回有何意义](http://www.daogukj.com/jolmznpt/)
-- [巴基斯坦出兵了](http://www.play.hengshemaoyi.cn/xiju/2833298.htm)
+- [12月初全国多地将迎大回暖，湖北、湖南等地最高气温将超30℃，本轮回暖强度为何这么大？这正常吗？](http://www.movie.hkepx.cn/xiju/6552474.htm)
+- [几千万人在等的积气猫结局来啦~](http://www.movie.hkepx.cn/movie/8544791.htm)
+- [学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！](http://www.daogukj.com/3711177)
+- [上迪捡14万戒指事件双方已和解](http://www.play.hengshemaoyi.cn/kongbu/1559298.htm)
+- [霍家三“儿媳”3种国籍](http://www.daogukj.com/vxwjdfib/)
+- [柳杰克点名“台独”：一个都别想跑](http://www.movie.hkepx.cn/movie/6409275.htm)
+- [家长驾车入校撞伤11岁学生](http://www.play.hengshemaoyi.cn/xiju/2772698.htm)
+- [巴基斯坦总统祝贺神23号安全返回](http://www.daogukj.com/dwkhbexl/)
+- [韩国主播展开iPhoneDuo时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？](http://www.daogukj.com/7336913)
+- [长崎核爆资料馆启动把南京大屠杀改称「南京事件」，如何看待这一举动？](http://www.daogukj.com/7257814)
+- [张萌根本没有删马天宇](http://www.movie.hkepx.cn/xiju/4522982.htm)
+- [状元为什么非要挤翰林院啊？](http://www.movie.hkepx.cn/movie/5611897.htm)
+- [国务院国资委要求央企对产能过剩低价竞争板块坚决合并精简，这类整合落地需重点关注哪些问题？](http://www.play.hengshemaoyi.cn/xiju/0281070.htm)
+- [《明日方舟》干员「莫菲丝」技能展示PV](http://www.movie.hkepx.cn/movie/2873114.htm)
+- [从1:64玩到1:1，玩车人的车库都有啥？](http://www.play.hengshemaoyi.cn/xiju/7985573.htm)
+- [书记市长的微信 不必都能添加成功](http://www.daogukj.com/1201346)
+- [中国人真是“走到哪种到哪”](http://www.play.hengshemaoyi.cn/xiju/9868547.htm)
+- [红果AI短剧已经进化到这种水平了](http://www.play.hengshemaoyi.cn/xiju/4472820.htm)
+- [《绝区零》知更鸟角色展示 | 幕间飞行](http://www.daogukj.com/6717907)
+- [有人因8年前和物业矛盾被取消offer](http://www.daogukj.com/smbgijxm/)
+- [巴基斯坦航天员为何只待5天](http://www.daogukj.com/ttaxgjnj/)
+- [一觉醒来3名航天员回地球了](http://www.movie.hkepx.cn/movie/2477961.htm)
+- [女子救命药被跑腿放电梯遭男子偷走](http://www.movie.hkepx.cn/movie/7906581.htm)
+- [混团世界杯国乒vs中国香港](http://www.play.hengshemaoyi.cn/xiju/2898700.htm)
+- [一元人民币上66岁贵州女子回应](http://www.daogukj.com/8209027)
+- [一元人民币上的贵州女子已66岁](http://www.play.hengshemaoyi.cn/kongbu/8768079.htm)
+- [《毕业是你的谎言》](http://www.movie.hkepx.cn/movie/0482312.htm)
+- [影史第三！最强超英片！万字解析《蜘蛛侠4》！](http://www.play.hengshemaoyi.cn/xiju/9281018.htm)
+- [歼-10CE战斗机降落太丝滑](http://www.play.hengshemaoyi.cn/xiju/2910980.htm)
+- [《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶](http://www.movie.hkepx.cn/xiju/6292361.htm)
+- [用高水平法治护航新质生产力发展](http://www.play.hengshemaoyi.cn/xiju/0614862.htm)
+- [如何评价问界M9疑似使用圆线电机惹争议，而几万元比亚迪海鸥已经用上扁线，圆线和扁线两者有什么区别？](http://www.daogukj.com/9979795)
+- [第一视角看歼-10C落地珠海金湾机场](http://www.play.hengshemaoyi.cn/kongbu/1433199.htm)
+- [A股11月收官](http://www.movie.hkepx.cn/xiju/7129841.htm)
+- [AI 是不是让大家智力平权了？](http://www.play.hengshemaoyi.cn/xiju/9779871.htm)
+- [法令纹女王把许飞解读成精神男人](http://www.play.hengshemaoyi.cn/kongbu/0816683.htm)
+- [“想要一个深圳”为啥在海外火了](http://www.movie.hkepx.cn/movie/2013477.htm)
+- [霍启山晒与娜然合影官宣恋情，对此你有哪些想说的？](http://www.play.hengshemaoyi.cn/xiju/7205858.htm)
+- [DeepSeek刷新历史纪录](http://www.play.hengshemaoyi.cn/kongbu/7066491.htm)
+- [暖到离谱 12月全国多地首次热上30℃](http://www.movie.hkepx.cn/movie/8012853.htm)
+- [玩夏侯惇找到失去的天赋了](http://www.daogukj.com/6669739)
+- [广东接连诞生2个哪吒宝宝](http://www.play.hengshemaoyi.cn/xiju/7115036.htm)
+- [701小孩替挡灾事件双方已调解](http://www.movie.hkepx.cn/xiju/8116216.htm)
+- [怎么看马斯克也透露，从多处听闻 RSA 2048 被 AI 攻破了，有什么影响？](http://www.play.hengshemaoyi.cn/xiju/4734993.htm)
+- [独居女子洗澡时浴室门突然卡死](http://www.daogukj.com/lwpbikmi/)
+- [何洁曾说艺人赚钱并不多](http://www.movie.hkepx.cn/movie/6992838.htm)
+- [网友提出民间可移植《GTA6》，R 星可能取消官方 PC 版，该说法有依据吗？](http://www.movie.hkepx.cn/xiju/0832634.htm)
+- [如何看待电视剧《两京十五日》播出后，朱亚文版的朱瞻基火了？](http://www.play.hengshemaoyi.cn/kongbu/7290198.htm)
+- [张雪要给全体员工发茅台](http://www.daogukj.com/jolmznpt/)
+- [牛市又回来了吗](http://www.play.hengshemaoyi.cn/xiju/2833298.htm)
 
 </details>
 
 ## 原始来源
 
-- [如何评价《潜伏》里的谢若林？](https://www.zhihu.com/question/31000436)
+- [美国家长骑中国产三蹦子接孩子放学](https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AE%B6%E9%95%BF%E9%AA%91%E4%B8%AD%E5%9B%BD%E4%BA%A7%E4%B8%89%E8%B9%A6%E5%AD%90%E6%8E%A5%E5%AD%A9%E5%AD%90%E6%94%BE%E5%AD%A6&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: eb39706d32bd9a8b65ce -->
+<!-- content-fingerprint: 7bfe7277bfecc0472c6b -->
