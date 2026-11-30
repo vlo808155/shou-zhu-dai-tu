@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 网传 RSA 已被 OpenAI 与 Anthropic 攻破，该传闻可信度如何？
+# 如何看待刘炽平称腾讯ai没有达到预期会降低开支，姚顺雨等ai程序员会被裁员/降薪吗？
 
-> 来源：知乎热榜 · 排名：第 5 位 · 热度：342 万热度 · 分类：问答 · 更新：2026-11-30T17:59:19+08:00
+> 来源：知乎热榜 · 排名：第 5 位 · 热度：103 万热度 · 分类：问答 · 更新：2026-12-01T07:17:36+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“网传 RSA 已被 OpenAI 与 Anthropic 攻破，该传闻可信度如何？”位列第 5 位，公开热度指标为 342 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“如何看待刘炽平称腾讯ai没有达到预期会降低开支，姚顺雨等ai程序员会被裁员/降薪吗？”位列第 5 位，公开热度指标为 103 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：互联网加密要变天了？ 最近，这个说法在网上盛传：RSA或已被OpenAI与Anthropic攻破。 RSA加密危险了？计算机大佬爆料：O/A在密码学领域取得重大突破！
+来源公开摘要显示：https://mp.weixin.qq.com/s/kNh2jNlq8Qgmi_8hkXxgRg 腾讯给ai花了大钱，然而成效远不及预期，刘炽平表示要减少ai开支了，那么以姚顺雨为首的ai研究员会被裁员/降薪吗？腾讯资本开支下调会造成上游半导体厂商业绩萎缩吗？
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [从1:64玩到1:1，玩车人的车库都有啥？](po-fu-chen-zhou.md)
-- [有人因8年前和物业矛盾被取消offer](bei-shui-yi-zhan.md)
-- [张萌根本没有删马天宇](zhi-shang-tan-bing.md)
-- [牛市又回来了吗](wei-wei-jiu-zhao.md)
+- [《你大爷还是你大爷》【bilibili次元干杯】](po-fu-chen-zhou.md)
+- [宇树王兴兴：当前芯片产能远远不够](bei-shui-yi-zhan.md)
+- [导演说朱瞻基除了成毅还能是谁](zhi-shang-tan-bing.md)
+- [魏建军呼吁保持4年一换代的健康节奏](wei-wei-jiu-zhao.md)
 
 ## 站内推荐
 
-- [长崎核爆资料馆启动把南京大屠杀改称「南京事件」，如何看待这一举动？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
-- [12月初全国多地将迎大回暖，湖北、湖南等地最高气温将超30℃，本轮回暖强度为何这么大？这正常吗？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
-- [如何看待电视剧《两京十五日》播出后，朱亚文版的朱瞻基火了？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
-- [网友提出民间可移植《GTA6》，R 星可能取消官方 PC 版，该说法有依据吗？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
-- [法国正式陷入经济衰退，2026年第三季度GDP下降0.2%，主要原因是什么，有无复苏希望？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
+- [几乎所有人都知道健身锻炼对身体好，为什么大多数人都坚持不下去呢？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
+- [为什么印度女方倾家荡产也要出嫁妆，甚至担负男方的无尽索取？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
+- [【星铁校园篇合集1-5】校园生活，怎么全是修罗场？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
+- [人民日报评88元20只“红烧小鸡”](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
+- [中国海空军多型参展装备陆续飞抵珠海](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [为什么南方人喜欢开窗通风，即使是在最冷的冬天？](http://www.daogukj.com/epcjcrex/)
-- [传奇历史人物志——黎曼](http://www.movie.hkepx.cn/xiju/7554306.htm)
-- [贵州茅台回应张雪](http://www.daogukj.com/7098171)
-- [怎么看搜狐张朝阳再表示「有点庆幸搜狐没做大模型，这个钱是烧不完的」？对搜狐而言不入局大模型是好选择吗？](http://www.play.hengshemaoyi.cn/kongbu/4641357.htm)
-- [不看后悔！成都这物价疯了！](http://www.daogukj.com/5595330)
-- [一元人民币上66岁贵州女子回应](http://www.movie.hkepx.cn/xiju/4881611.htm)
-- [王力宏李靓蕾互指对方不遵守裁定](http://www.daogukj.com/2794428)
-- [《毕业是你的谎言》](http://www.movie.hkepx.cn/movie/0220033.htm)
-- [霍启山晒与娜然合影官宣恋情，对此你有哪些想说的？](http://www.daogukj.com/3787812)
-- [何炅 内娱12月最忙之人](http://www.movie.hkepx.cn/movie/2410306.htm)
-- [“一想到要单开族谱，这哥们的嘴角就没压下过！”](http://www.movie.hkepx.cn/movie/4961738.htm)
-- [台湾是中国的一个省没有总统选举](http://www.movie.hkepx.cn/xiju/4077836.htm)
-- [何洁曾说艺人赚钱并不多](http://www.play.hengshemaoyi.cn/xiju/0150486.htm)
-- [法国正式陷入经济衰退，2026年第三季度GDP下降0.2%，主要原因是什么，有无复苏希望？](http://www.daogukj.com/rrqdxtcv/)
-- [朝左边睡觉影响心脏？认知误区](http://www.daogukj.com/5407672)
-- [张雪要给全体员工发茅台](http://www.daogukj.com/9043091)
-- [《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶](http://www.daogukj.com/9116005)
-- [朝左边睡觉影响心脏系谣言](http://www.play.hengshemaoyi.cn/kongbu/0900890.htm)
-- [星临者，一起来探寻这世间的因缘吧！](http://www.daogukj.com/eqgomafp/)
-- [【漫士】所以，到底啥是黎曼猜想？怎么解决的？](http://www.daogukj.com/7605991)
-- [A股大涨连续反弹的原因找到了](http://www.play.hengshemaoyi.cn/kongbu/3874413.htm)
-- [A股11月收官](http://www.movie.hkepx.cn/movie/4360714.htm)
-- [女子生下“带壳宝宝”](http://www.daogukj.com/4727961)
-- [把宇宙对半切分，直到普朗克长度 - Quantum Slice](http://www.play.hengshemaoyi.cn/xiju/8316797.htm)
-- [学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！](http://www.movie.hkepx.cn/xiju/3457747.htm)
-- [白小纯休赛期试训](http://www.movie.hkepx.cn/movie/9116389.htm)
-- [外交部介绍金正恩访华安排](http://www.play.hengshemaoyi.cn/xiju/0605267.htm)
-- [外交部：台湾没有什么“总统选举”](http://www.movie.hkepx.cn/movie/6275425.htm)
-- [前10月交通运输经济运行总体平稳](http://www.daogukj.com/6962158)
-- [DeepSeek刷新历史纪录](http://www.movie.hkepx.cn/movie/3536173.htm)
-- [37人驴友团爬野山 一女子坠崖遇难](http://www.daogukj.com/5602314)
-- [今日全市场共226股涨停](http://www.daogukj.com/rhzksqyv/)
-- [书记市长的微信 不必都能添加成功](http://www.daogukj.com/ciddvmwp/)
-- [如何评价问界M9疑似使用圆线电机惹争议，而几万元比亚迪海鸥已经用上扁线，圆线和扁线两者有什么区别？](http://www.movie.hkepx.cn/xiju/5158718.htm)
-- [中国人真是“走到哪种到哪”](http://www.movie.hkepx.cn/xiju/4192777.htm)
-- [玩夏侯惇找到失去的天赋了](http://www.movie.hkepx.cn/xiju/6976677.htm)
-- [张雪：今年挣钱了 给员工每人发瓶茅台](http://www.play.hengshemaoyi.cn/xiju/0342188.htm)
-- [一元人民币上的贵州女子已66岁](http://www.play.hengshemaoyi.cn/xiju/7995473.htm)
-- [独居女子洗澡时浴室门突然卡死](http://www.play.hengshemaoyi.cn/xiju/7670234.htm)
-- [法令纹女王把许飞解读成精神男人](http://www.daogukj.com/3262256)
-- [怎么看马斯克也透露，从多处听闻 RSA 2048 被 AI 攻破了，有什么影响？](http://www.daogukj.com/2924239)
-- [AI 是不是让大家智力平权了？](http://www.play.hengshemaoyi.cn/kongbu/1622084.htm)
-- [有人因8年前和物业矛盾被取消offer](http://www.play.hengshemaoyi.cn/xiju/9975219.htm)
-- [长崎核爆资料馆启动把南京大屠杀改称「南京事件」，如何看待这一举动？](http://www.daogukj.com/cszxbbqq/)
-- [几千万人在等的积气猫结局来啦~](http://www.movie.hkepx.cn/movie/9183199.htm)
-- [阿斯麦 CEO 提出对华出售老一代设备保代差延缓中国自研，这一逻辑站得住脚吗？](http://www.daogukj.com/zmttmgkb/)
+- [《明日方舟》干员「莫菲丝」技能展示PV](http://www.daogukj.com/epcjcrex/)
+- [白小纯去新疆做公益了](http://www.movie.hkepx.cn/xiju/7554306.htm)
+- [外交部介绍金正恩访华安排](http://www.daogukj.com/7098171)
+- [博主感慨香港餐饮冷清到令人唏嘘，直言现在澳门比香港餐饮做得好，这是香港餐饮普遍现状吗？破局点在哪？](http://www.play.hengshemaoyi.cn/kongbu/4641357.htm)
+- [当灭世灾异降临修仙世界，文明会如何发展？（1）](http://www.daogukj.com/5595330)
+- [腿式机器人出口管制](http://www.movie.hkepx.cn/xiju/4881611.htm)
+- [霍启山晒与娜然合影官宣恋情，对此你有哪些想说的？](http://www.daogukj.com/2794428)
+- [王力宏李靓蕾为离婚官司出庭](http://www.movie.hkepx.cn/movie/0220033.htm)
+- [外交部介绍金正恩访华有关安排](http://www.daogukj.com/3787812)
+- [曝 Diable 加入 BLG，是真的吗？你看好他和 BLG的化学反应吗？](http://www.movie.hkepx.cn/movie/2410306.htm)
+- [因为许飞那边站不下了吗](http://www.movie.hkepx.cn/movie/4961738.htm)
+- [12月初全国多地将迎大回暖，湖北、湖南等地最高气温将超30℃，本轮回暖强度为何这么大？这正常吗？](http://www.movie.hkepx.cn/xiju/4077836.htm)
+- [国际油价或迎6月来首次月度下跌](http://www.play.hengshemaoyi.cn/xiju/0150486.htm)
+- [中国海空军多型参展装备陆续飞抵珠海](http://www.daogukj.com/rrqdxtcv/)
+- [竞猜：DeepSeek V4.1 Pro 的参数和能力会不会超过Kimi K3？甚至其它更牛的模型？](http://www.daogukj.com/5407672)
+- [影史第三！最强超英片！万字解析《蜘蛛侠4》！](http://www.daogukj.com/9043091)
+- [处刑！真人版弹丸论破!](http://www.daogukj.com/9116005)
+- [孩子没生殖器产检无异常母亲发声](http://www.play.hengshemaoyi.cn/kongbu/0900890.htm)
+- [大宋大明发饰两个极端](http://www.daogukj.com/eqgomafp/)
+- [星光大赏确认出席的明星](http://www.daogukj.com/7605991)
+- [捡14万戒指女生拿到酬金 失主道歉](http://www.play.hengshemaoyi.cn/kongbu/3874413.htm)
+- [把宇宙对半切分，直到普朗克长度 - Quantum Slice](http://www.movie.hkepx.cn/movie/4360714.htm)
+- [越来越多人站厉娜了](http://www.daogukj.com/4727961)
+- [谣言退退退！守护一老一小网上冲浪](http://www.play.hengshemaoyi.cn/xiju/8316797.htm)
+- [七个月就挣了辆特斯拉吗](http://www.movie.hkepx.cn/xiju/3457747.htm)
+- [怎么看马斯克也透露，从多处听闻 RSA 2048 被 AI 攻破了，有什么影响？](http://www.movie.hkepx.cn/movie/9116389.htm)
+- [印度为何对中巴航天合作有心理落差](http://www.play.hengshemaoyi.cn/xiju/0605267.htm)
+- [先皇赐我勃朗宁](http://www.movie.hkepx.cn/movie/6275425.htm)
+- [“人工智能+交通运输”竞相创新](http://www.daogukj.com/6962158)
+- [2026东北剧大爆发](http://www.movie.hkepx.cn/movie/3536173.htm)
+- [不看后悔！成都这物价疯了！](http://www.daogukj.com/5602314)
+- [内塔尼亚胡放下第一大党优先原则，同意和埃森科特轮值总理，会给巴以局势和以色列对外政策带来哪些变化？](http://www.daogukj.com/rhzksqyv/)
+- [捡14万戒指女生拿到剩余5000酬金](http://www.daogukj.com/ciddvmwp/)
+- [湖北一中学学生跨班凑单买演出服，用完集体退货，校方回应「非学校统一组织，是个人行为」，暴露了哪些问题？](http://www.movie.hkepx.cn/xiju/5158718.htm)
+- [难道大肥鱼真是天才？](http://www.movie.hkepx.cn/xiju/4192777.htm)
+- [难怪导演找娜然演妲己](http://www.movie.hkepx.cn/xiju/6976677.htm)
+- [法国前总统萨科齐被判5年实刑](http://www.play.hengshemaoyi.cn/xiju/0342188.htm)
+- [05后女大学生反向代购月入6万多](http://www.play.hengshemaoyi.cn/xiju/7995473.htm)
+- [国民党立委批中央党部失能](http://www.play.hengshemaoyi.cn/xiju/7670234.htm)
+- [Bin和Knight休息](http://www.daogukj.com/3262256)
+- [多国发布赴日旅行警告](http://www.daogukj.com/2924239)
+- [王楚钦孙颖莎赛后发声](http://www.play.hengshemaoyi.cn/kongbu/1622084.htm)
+- [宇树王兴兴：当前芯片产能远远不够](http://www.play.hengshemaoyi.cn/xiju/9975219.htm)
+- [几乎所有人都知道健身锻炼对身体好，为什么大多数人都坚持不下去呢？](http://www.daogukj.com/cszxbbqq/)
+- [《毕业是你的谎言》](http://www.movie.hkepx.cn/movie/9183199.htm)
+- [巴基斯坦航天员在「天宫」为何只待 5 天？他的任务定位是什么？](http://www.daogukj.com/zmttmgkb/)
 - [《绝区零》知更鸟角色展示 | 幕间飞行](http://www.movie.hkepx.cn/xiju/7610500.htm)
-- [歌手毕夏车祸后失忆5个月](http://www.movie.hkepx.cn/xiju/6364739.htm)
-- [网红梭哈哥被刑拘 曾售68万元课程](http://www.daogukj.com/5178801)
-- [霍家三“儿媳”3种国籍](http://www.play.hengshemaoyi.cn/xiju/7159379.htm)
+- [金正恩观摩示威飞行 女儿金主爱随行](http://www.movie.hkepx.cn/xiju/6364739.htm)
+- [近千名大学生被卷入引流黑产](http://www.daogukj.com/5178801)
+- [感谢大家的陪伴，突然发首歌可能很多人不解，其实我从小就很喜欢音乐，给大伙还原下我前半生与音乐的故事，后面我会让大家看到更全面的脱缰凯（乐音汽水可听）](http://www.play.hengshemaoyi.cn/xiju/7159379.htm)
 
 </details>
 
 ## 原始来源
 
-- [网传 RSA 已被 OpenAI 与 Anthropic 攻破，该传闻可信度如何？](https://www.zhihu.com/question/2109395585832858299)
+- [如何看待刘炽平称腾讯ai没有达到预期会降低开支，姚顺雨等ai程序员会被裁员/降薪吗？](https://www.zhihu.com/question/2107405929532736941)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 0311d1ebd65c2220a367 -->
+<!-- content-fingerprint: b54a8e169a3a1a760f1e -->
