@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 巴菲特去世后，他留下的约 1600 亿美元巨额财富将如何分配？
+# 如何看待赛力斯集团11月销量27017辆，同比下降53.51%？
 
-> 来源：知乎热榜 · 排名：第 6 位 · 热度：255 万热度 · 分类：问答 · 更新：2026-12-02T18:25:48+08:00
+> 来源：知乎热榜 · 排名：第 6 位 · 热度：240 万热度 · 分类：问答 · 更新：2026-12-03T20:48:13+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“巴菲特去世后，他留下的约 1600 亿美元巨额财富将如何分配？”位列第 6 位，公开热度指标为 255 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“如何看待赛力斯集团11月销量27017辆，同比下降53.51%？”位列第 6 位，公开热度指标为 240 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：伯克希尔·哈撒韦公司当地时间12月1日发布讣告称，公司名誉董事长沃伦·巴菲特当日去世，享年96岁。声明称，公司及巴菲特家族将在下一届伯克希尔·哈撒韦年度股东大会上缅怀沃伦·巴菲特。 沃伦·巴菲特去世，享年96岁 当地时间12月1日，美国伯克希尔-哈撒韦公司发布公告，宣布其荣誉主席、美国知名投资人沃伦·巴菲特当日逝世，终年96岁。 巴菲特是全球最知名的投资人之一，积累了约1600亿美元的个人财富。他与已故搭档查理·芒格的投资遍及航空、银行、保险、铁路、房地产和科技等领域，投资对象包括美国运通和可口可乐。 2025年12月31日，沃伦·巴菲特正式退休，从知名
+来源公开摘要显示：来源：赛力斯集团 11 月销量 27017 辆，同比下降 53.51% 赛力斯发布11月产销快报，集团合计销量27017辆，同比下降53.51%；其中新能源汽车销量24093辆，同比下滑56.36%，本月中旬问界新M8上市，后续还有新款M7即将发布，但主力问界车型跌幅明显。你怎么看？
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [请出示证件！你面对的可能不是人类！](fu-jing-qing-zui.md)
-- [国乒vs法国 王楚钦孙颖莎出战](mao-sui-zi-jian.md)
-- [田曦薇陈昊宇身高反了](san-gu-mao-lu.md)
-- [官方推进央企专业化整合](cao-mu-jie-bing.md)
+- [电脑界古筝计划，启动！](fu-jing-qing-zui.md)
+- [郭晶晶晚宴桌牌上写霍郭晶晶](mao-sui-zi-jian.md)
+- [福州6岁男童遭公交车碾压身亡](san-gu-mao-lu.md)
+- [后会友期 伟大的中医](cao-mu-jie-bing.md)
 
 ## 站内推荐
 
-- [DeepSeek 宣称开源生产级昇腾推理代码，官方放出对比图中的「某竞品」可能是谁？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
-- [网传27年电脑数码国补全面取消，这消息可靠吗？若相关政策取消，会给市场以及消费者带来哪些持续影响？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
-- [网友称避风塘是用味精炸出来的，这一说法究竟有多少真实性？传统避风塘做法到底是什么？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
-- [【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
-- [「小白」华为Mate X8体验：这屏幕太舒服了](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
+- [怎么看亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 呼吁迁移到NIST后量子密码标准？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
+- [AI打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
+- [《我乘着风飞过来》素不相识的网友一人一句](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
+- [DMSO为什么总是除不掉?](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
+- [厉娜舆论反转](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [76岁爷爷手写退货申请书还按下红手印](http://www.daogukj.com/3042716)
-- [苹果新旗舰销量近华为10倍](http://www.movie.hkepx.cn/movie/2061637.htm)
-- [请出示证件！你面对的可能不是人类！](http://www.daogukj.com/whcykmxi/)
-- [运-20B展示“旱地拔葱”](http://www.daogukj.com/8289578)
-- [怎么评价印度最穷邦比哈尔邦的议员阿南特.辛格给自己的女儿举办婚礼，超过40万人在婚礼上争夺免费食物?](http://www.movie.hkepx.cn/movie/6917669.htm)
-- [巴菲特为何一生只投两家中国企业](http://www.daogukj.com/1323195)
-- [超越苹果的MR头显，会是它吗？PICO Space Pro上手](http://www.play.hengshemaoyi.cn/xiju/3673238.htm)
-- [曝红果被约谈了](http://www.play.hengshemaoyi.cn/kongbu/8133630.htm)
-- [考研政治一页纸（27考研真题分析）](http://www.movie.hkepx.cn/xiju/7626363.htm)
-- [白小纯青稚夏决官方高清互动来了](http://www.daogukj.com/zbetfxek/)
-- [“股神”巴菲特去世](http://www.daogukj.com/6022603)
-- [巴菲特曾发誓终生不再吃日本料理](http://www.movie.hkepx.cn/xiju/5313504.htm)
-- [A股这波行情持续多久](http://www.daogukj.com/xdexhduz/)
-- [王力宏子女近况惹人担忧](http://www.play.hengshemaoyi.cn/xiju/9890301.htm)
-- [中国人的三餐四季正在被世界看见](http://www.movie.hkepx.cn/movie/6492359.htm)
-- [新央企来了](http://www.daogukj.com/6000133)
-- [女子做乳腺彩超请求换女医生遭拒绝](http://www.daogukj.com/ajsfeojq/)
-- [女儿在郑大门口和张雪峰同款手势拍照](http://www.movie.hkepx.cn/xiju/4278075.htm)
-- [英国演员迈克尔·凯恩去世终年 93 岁，你对他的哪部作品印象最深？](http://www.movie.hkepx.cn/movie/5534562.htm)
-- [中国篮协辟谣男篮某球员是教练干儿子](http://www.daogukj.com/6871213)
-- [网友称避风塘是用味精炸出来的，这一说法究竟有多少真实性？传统避风塘做法到底是什么？](http://www.play.hengshemaoyi.cn/xiju/0505899.htm)
-- [王一博新歌翻译](http://www.play.hengshemaoyi.cn/xiju/0596643.htm)
-- [遇到气温“过山车” 今冬如何田管](http://www.movie.hkepx.cn/xiju/4051583.htm)
-- [我都被@爆了！这道水流为啥自己扭成了螺旋？](http://www.daogukj.com/4848168)
-- [多 动 症 4.0（宋老虎番外篇）](http://www.play.hengshemaoyi.cn/xiju/3889513.htm)
-- [小米再涨价](http://www.movie.hkepx.cn/movie/2894342.htm)
-- [杨博文 数学43分](http://www.play.hengshemaoyi.cn/kongbu/8262316.htm)
-- [VOGUE主编去优衣库叠穿](http://www.play.hengshemaoyi.cn/kongbu/9550345.htm)
-- [巴菲特曾说中国是彻底的经济奇迹](http://www.movie.hkepx.cn/xiju/8848024.htm)
-- [西蒙斯走了、芒格走了、巴菲特也走了，这是否意味着一个投资时代的落幕？](http://www.play.hengshemaoyi.cn/kongbu/1424777.htm)
-- [王力宏天价离婚费](http://www.movie.hkepx.cn/xiju/3438884.htm)
-- [为什么航天员上天连一支普通笔都要精打细算，不能多带点生活用品吗？](http://www.daogukj.com/ieqapfew/)
-- [【魔塞剧场】一个防爆男人的落寞](http://www.daogukj.com/8044050)
-- [海昏侯墓有10余吨铜钱和海量黄金青铜玉器，为何能完整保存两千年未被盗掘？](http://www.play.hengshemaoyi.cn/xiju/1977775.htm)
-- [如何评价《假如超级英雄在中国长大》系列？](http://www.movie.hkepx.cn/xiju/0303756.htm)
-- [王力宏称李靓蕾威胁结婚时拳打脚踢](http://www.daogukj.com/8598756)
-- [曝央视跨年晚会阵容](http://www.movie.hkepx.cn/movie/4526722.htm)
-- [董路评U17国足落败出局](http://www.play.hengshemaoyi.cn/kongbu/0885155.htm)
-- [莫菲丝 VS 方舟精英BOSS，新神已至！【明日方舟】](http://www.daogukj.com/0218050)
-- [腾讯拟 2027 年起全员默认使用混元大模型，限制外部模型调用，落地有哪些难点？](http://www.play.hengshemaoyi.cn/xiju/7069676.htm)
-- [巴菲特把AI比作瓶子里的精灵](http://www.daogukj.com/3371192)
-- [世界泳联公布反兴奋剂检测数据，中国游泳队被检测次数超美俄之和，如何评价这一情况？](http://www.play.hengshemaoyi.cn/kongbu/1768949.htm)
-- [网传27年电脑数码国补全面取消，这消息可靠吗？若相关政策取消，会给市场以及消费者带来哪些持续影响？](http://www.play.hengshemaoyi.cn/xiju/1558732.htm)
-- [问题少年？复盘所有S16Diable的表现，真涅槃还是本质高手？为什么BLG选择他](http://www.play.hengshemaoyi.cn/xiju/4485443.htm)
-- [中国大陆往返日本航班量大跌52.9%](http://www.movie.hkepx.cn/movie/1298994.htm)
-- [巴菲特去世](http://www.movie.hkepx.cn/movie/6188638.htm)
-- [受贿1.44亿 王莉霞被判无期徒刑](http://www.play.hengshemaoyi.cn/xiju/6581354.htm)
-- [大闹天宫的时候猴哥真的占理吗？](http://www.daogukj.com/4541580)
-- [国乒vs法国 王楚钦孙颖莎出战](http://www.play.hengshemaoyi.cn/kongbu/5521621.htm)
-- [中国特种化工集团正式组建](http://www.daogukj.com/4450013)
+- [存款150万买车该不该一步到位](http://www.daogukj.com/3042716)
+- [普京下令3年建成审判日军战犯博物馆](http://www.movie.hkepx.cn/movie/2061637.htm)
+- [电脑界古筝计划，启动！](http://www.daogukj.com/whcykmxi/)
+- [刘冲穿搭热议](http://www.daogukj.com/8289578)
+- [如何看待两支华人社区队伍通过AI和公众协作尝试证明哥德巴赫猜想，几乎同时攻克了全体偶数「1+2」?](http://www.movie.hkepx.cn/movie/6917669.htm)
+- [郭晶晶晚宴名牌写霍郭晶晶](http://www.daogukj.com/1323195)
+- [多 动 症 王 子](http://www.play.hengshemaoyi.cn/xiju/3673238.htm)
+- [承重800公斤电梯被1.5吨景观石压沉](http://www.play.hengshemaoyi.cn/kongbu/8133630.htm)
+- [《来生缘》中式志怪故事#神话故事#来生缘#AI短剧](http://www.movie.hkepx.cn/xiju/7626363.htm)
+- [文吉儿王子璇有两个三万](http://www.daogukj.com/zbetfxek/)
+- [主持人那威去世](http://www.daogukj.com/6022603)
+- [GTA6把台湾地区旗帜混进主权国家](http://www.movie.hkepx.cn/xiju/5313504.htm)
+- [菲防长陷双重国籍丑闻](http://www.daogukj.com/xdexhduz/)
+- [如何评价21.68万起售的方程豹鲨鱼皮卡，比亚迪入局，国内皮卡市场会变天吗？](http://www.play.hengshemaoyi.cn/xiju/9890301.htm)
+- [6图看中老铁路5年成绩单](http://www.movie.hkepx.cn/movie/6492359.htm)
+- [义务教育教师工资水平不低于公务员](http://www.daogukj.com/6000133)
+- [奶茶大战又要来了吗](http://www.daogukj.com/ajsfeojq/)
+- [莎士比亚为什么能凭一己之力创造众多英文词汇？](http://www.movie.hkepx.cn/xiju/4278075.htm)
+- [《洛克王国：世界》皮卡月刊「其乐无穷大作战」限时上架](http://www.movie.hkepx.cn/movie/5534562.htm)
+- [许飞最大的心结是王牌事件](http://www.daogukj.com/6871213)
+- [《我乘着风飞过来》素不相识的网友一人一句](http://www.play.hengshemaoyi.cn/xiju/0505899.htm)
+- [用上华为MateX8直呼眼前一亮](http://www.play.hengshemaoyi.cn/xiju/0596643.htm)
+- [“中餐”申遗成功 都经历了什么](http://www.movie.hkepx.cn/xiju/4051583.htm)
+- [在中国航展甚至可以看到海军陆战队](http://www.daogukj.com/4848168)
+- [《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！](http://www.play.hengshemaoyi.cn/xiju/3889513.htm)
+- [混团世界杯：国乒vs新加坡](http://www.movie.hkepx.cn/movie/2894342.htm)
+- [金正恩为何去了天津](http://www.play.hengshemaoyi.cn/kongbu/8262316.htm)
+- [加密货币全网爆仓](http://www.play.hengshemaoyi.cn/kongbu/9550345.htm)
+- [太空中只能用铅笔，是真的吗？对此你有何了解？](http://www.movie.hkepx.cn/xiju/8848024.htm)
+- [《后会友期》剧情崩坏热度下滑，还有人想文吉儿回归，是要高开低走了吗？看到现在你觉得节目出现了哪些问题？](http://www.play.hengshemaoyi.cn/kongbu/1424777.htm)
+- [杨幂直播](http://www.movie.hkepx.cn/xiju/3438884.htm)
+- [《底层代码の冲突》](http://www.daogukj.com/ieqapfew/)
+- [女儿被爸爸打扮成了那个年代的“非主流”](http://www.daogukj.com/8044050)
+- [声乐老师解析侯明昊《One Last Cry》！大招当平A用？高音转音轮番轰炸！！](http://www.play.hengshemaoyi.cn/xiju/1977775.htm)
+- [严苛的训练几乎要了我的命](http://www.movie.hkepx.cn/xiju/0303756.htm)
+- [巴菲特三个孩子都没有继承父亲的投资事业，而是选择了完全不同的人生道路，如何看待巴菲特的教育观？](http://www.daogukj.com/8598756)
+- [华清宫登台保洁阿姨回应走红](http://www.movie.hkepx.cn/movie/4526722.htm)
+- [如何看待中办、国办发文，探索延长义务教育年限，技工纳入高中教育，每天一节体育课，严禁下达升学指标？](http://www.play.hengshemaoyi.cn/kongbu/0885155.htm)
+- [“天使面孔”女孩已10岁智力仅1岁](http://www.daogukj.com/0218050)
+- [摆摊卖烤冷面教程，演示一下我是怎么做的。](http://www.play.hengshemaoyi.cn/xiju/7069676.htm)
+- [电梯载1.5吨景观石被压沉约60厘米](http://www.daogukj.com/3371192)
+- [【超细拉片】如何只用镜头就把许飞塑造成真凶！拆解芒果台的潜藏杀招！](http://www.play.hengshemaoyi.cn/kongbu/1768949.htm)
+- [AI打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？](http://www.play.hengshemaoyi.cn/xiju/1558732.htm)
+- [停电啦，还能做生意吗？【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/4485443.htm)
+- [后会友期 变质](http://www.movie.hkepx.cn/movie/1298994.htm)
+- [将技校纳入高中阶段教育影响几何](http://www.movie.hkepx.cn/movie/6188638.htm)
+- [“五险一金”升级为“六险一金”](http://www.play.hengshemaoyi.cn/xiju/6581354.htm)
+- [受Anthropic密码学论文影响，比特币跌破5.3万美元，超13万人爆仓，加密货币安全真出问题了吗？](http://www.daogukj.com/4541580)
+- [郭晶晶晚宴桌牌上写霍郭晶晶](http://www.play.hengshemaoyi.cn/kongbu/5521621.htm)
+- [汽车公司排队找宁德时代一起做换电](http://www.daogukj.com/4450013)
 
 </details>
 
 ## 原始来源
 
-- [巴菲特去世后，他留下的约 1600 亿美元巨额财富将如何分配？](https://www.zhihu.com/question/2111361961434636902)
+- [如何看待赛力斯集团11月销量27017辆，同比下降53.51%？](https://www.zhihu.com/question/2111151721590285753)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 9fc426d05c6885155163 -->
+<!-- content-fingerprint: 47f214939606e1f4a748 -->
