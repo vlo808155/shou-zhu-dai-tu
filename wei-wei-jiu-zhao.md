@@ -1,12 +1,12 @@
 [热点索引](README.md)
 
-# 中国第十家军工巨头成立有何重任
+# 蔡天凤案3人被判终身监禁
 
-> 来源：今日头条热榜 · 排名：第 6 位 · 热度：10483436 · 分类：新事件上榜 · 更新：2026-12-03T20:48:13+08:00
+> 来源：今日头条热榜 · 排名：第 6 位 · 热度：19056748 · 分类：新进展 · 更新：2026-12-04T16:11:50+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“中国第十家军工巨头成立有何重任”位列第 6 位，公开热度指标为 10483436，榜单分类为“新事件上榜”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据今日头条热榜当前公开榜单，“蔡天凤案3人被判终身监禁”位列第 6 位，公开热度指标为 19056748，榜单分类为“新进展”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
 今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
@@ -14,85 +14,85 @@
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯` `新事件上榜`
+`今日头条热榜` `实时热搜` `热点资讯` `新进展`
 
 ## 相关热点
 
-- [如何看待赛力斯集团11月销量27017辆，同比下降53.51%？](wan-bi-gui-zhao.md)
-- [电脑界古筝计划，启动！](fu-jing-qing-zui.md)
-- [郭晶晶晚宴桌牌上写霍郭晶晶](mao-sui-zi-jian.md)
-- [福州6岁男童遭公交车碾压身亡](san-gu-mao-lu.md)
+- [博主称遭谢娜盗图融AI发营业图，谢娜摄影师承认并道歉，你怎么看明星用AI发营业照的行为？](wan-bi-gui-zhao.md)
+- [《背对背哈气》](fu-jing-qing-zui.md)
+- [张恒被押1023天无罪后申请国赔](mao-sui-zi-jian.md)
+- [24岁独居女生被入室杀害遗体已安葬](san-gu-mao-lu.md)
 
 ## 站内推荐
 
-- [金正恩逛天津提走一袋特产麻花](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
-- [中方回应美拟禁止中国汽车输美](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
-- [巴菲特三个孩子都没有继承父亲的投资事业，而是选择了完全不同的人生道路，如何看待巴菲特的教育观？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
-- [男子称因拒二房东年租从两千暴涨至两万，遭其泼粪围车，这种涨租幅度合理吗？二房东会面临哪些法律处罚？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
-- [严苛的训练几乎要了我的命](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
+- [金正恩结束访华挥手作别](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
+- [叙利亚海军司令为何在沙特身亡](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
+- [中戏演员回应没法接600一天的戏](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
+- [微信禁止账号多开](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
+- [美伊冲突达今夏以来最激烈](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [如何看待中办、国办发文，探索延长义务教育年限，技工纳入高中教育，每天一节体育课，严禁下达升学指标？](http://www.play.hengshemaoyi.cn/xiju/4420977.htm)
-- [将技校纳入高中阶段教育影响几何](http://www.play.hengshemaoyi.cn/kongbu/6290781.htm)
-- [郭晶晶晚宴桌牌上写霍郭晶晶](http://www.play.hengshemaoyi.cn/xiju/1162679.htm)
-- [主持人那威去世](http://www.play.hengshemaoyi.cn/xiju/9289380.htm)
-- [停电啦，还能做生意吗？【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/6272185.htm)
-- [6图看中老铁路5年成绩单](http://www.daogukj.com/pjwrhddu/)
-- [混团世界杯：国乒vs新加坡](http://www.movie.hkepx.cn/movie/5053706.htm)
-- [义务教育教师工资水平不低于公务员](http://www.movie.hkepx.cn/xiju/7285942.htm)
-- [承重800公斤电梯被1.5吨景观石压沉](http://www.movie.hkepx.cn/xiju/7103473.htm)
-- [俄称英法等欲借波罗的海局势向俄施压](http://www.daogukj.com/4576080)
-- [如何看待两支华人社区队伍通过AI和公众协作尝试证明哥德巴赫猜想，几乎同时攻克了全体偶数「1+2」?](http://www.play.hengshemaoyi.cn/xiju/8196743.htm)
-- [金正恩为何去了天津](http://www.daogukj.com/1630471)
-- [“五险一金”升级为“六险一金”](http://www.movie.hkepx.cn/xiju/0613701.htm)
-- [华清宫登台保洁阿姨回应走红](http://www.daogukj.com/7876238)
-- [“最美大众”正式停产](http://www.daogukj.com/scqpktqq/)
-- [受Anthropic密码学论文影响，比特币跌破5.3万美元，超13万人爆仓，加密货币安全真出问题了吗？](http://www.movie.hkepx.cn/movie/1554482.htm)
-- [厉娜舆论反转](http://www.play.hengshemaoyi.cn/xiju/0772044.htm)
-- [如何评价Minimax 将要发布的模型 M4？](http://www.movie.hkepx.cn/movie/3835091.htm)
-- [杨幂直播](http://www.movie.hkepx.cn/movie/1956900.htm)
-- [福州6岁男童遭公交车碾压身亡](http://www.play.hengshemaoyi.cn/kongbu/9186735.htm)
-- [我怎么感觉这几天DeepSeek V4.1降智严重？（2026年12月2日）？](http://www.movie.hkepx.cn/movie/2541991.htm)
-- [GTA6被曝涉台错误标识](http://www.movie.hkepx.cn/movie/5129374.htm)
-- [张水华破个人纪录夺冠后辞职专心跑步，一个多月奖金超 26 万，普通人效仿可行吗？](http://www.play.hengshemaoyi.cn/kongbu/1343141.htm)
-- [男子称因拒二房东年租从两千暴涨至两万，遭其泼粪围车，这种涨租幅度合理吗？二房东会面临哪些法律处罚？](http://www.daogukj.com/ewserevh/)
-- [文吉儿王子璇有两个三万](http://www.movie.hkepx.cn/movie/2272129.htm)
-- [摆摊卖烤冷面教程，演示一下我是怎么做的。](http://www.daogukj.com/9822826)
-- [DMSO为什么总是除不掉?](http://www.daogukj.com/dscmsufj/)
-- [魏建军呼吁汽车保持「4 年一换代」节奏避免车型过快贬值，落地有哪些现实难点？](http://www.play.hengshemaoyi.cn/kongbu/5951111.htm)
-- [未拴绳小狗拦路被过路男子一脚踢死](http://www.daogukj.com/tnivesrf/)
-- [播音统考高颜值女生被擦妆7次](http://www.play.hengshemaoyi.cn/xiju/4490303.htm)
-- [日媒：中国军方罕见点名日本](http://www.daogukj.com/1235102)
-- [多 动 症 王 子](http://www.daogukj.com/rpvaskok/)
-- [电脑界古筝计划，启动！](http://www.daogukj.com/3380276)
-- [“冰雪+”乘数效应持续释放](http://www.daogukj.com/delpozze/)
-- [宇宙里有没有可能存在既不自转也不公转的星球？](http://www.movie.hkepx.cn/movie/3925230.htm)
-- [“天使面孔”女孩已10岁智力仅1岁](http://www.play.hengshemaoyi.cn/kongbu/7751069.htm)
-- [【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】](http://www.play.hengshemaoyi.cn/kongbu/6834788.htm)
-- [严苛的训练几乎要了我的命](http://www.movie.hkepx.cn/xiju/6554047.htm)
-- [存款150万买车该不该一步到位](http://www.daogukj.com/7914276)
-- [如何评价21.68万起售的方程豹鲨鱼皮卡，比亚迪入局，国内皮卡市场会变天吗？](http://www.movie.hkepx.cn/movie/9563353.htm)
-- [那威去世](http://www.movie.hkepx.cn/movie/6888942.htm)
-- [金正恩与夫人逛天津提走一袋特产麻花](http://www.play.hengshemaoyi.cn/xiju/7362106.htm)
-- [如何看待赛力斯集团11月销量27017辆，同比下降53.51%？](http://www.play.hengshemaoyi.cn/xiju/5372734.htm)
-- [《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！](http://www.play.hengshemaoyi.cn/kongbu/8641789.htm)
-- [电梯载1.5吨景观石被压沉约60厘米](http://www.play.hengshemaoyi.cn/xiju/8026453.htm)
-- [后会友期 变质](http://www.daogukj.com/lpbahrjj/)
-- [“中餐”申遗成功 都经历了什么](http://www.play.hengshemaoyi.cn/kongbu/0335371.htm)
-- [加密货币集体“瘫坐跳水”](http://www.daogukj.com/iomkliqb/)
-- [《来生缘》中式志怪故事#神话故事#来生缘#AI短剧](http://www.daogukj.com/9403181)
-- [【超细拉片】如何只用镜头就把许飞塑造成真凶！拆解芒果台的潜藏杀招！](http://www.movie.hkepx.cn/xiju/8965411.htm)
+- [日民众上街喊话煽动仇华的议员辞职](http://www.play.hengshemaoyi.cn/xiju/4420977.htm)
+- [清清来狼队降薪降了一半](http://www.play.hengshemaoyi.cn/kongbu/6290781.htm)
+- [张恒被押1023天无罪后申请国赔](http://www.play.hengshemaoyi.cn/xiju/1162679.htm)
+- [美议员说“阿里阿巴”黄仁勋一脸问号](http://www.play.hengshemaoyi.cn/xiju/9289380.htm)
+- [Qwen4-35B-A3B 炸裂发布，大家用起来怎么样了？](http://www.play.hengshemaoyi.cn/xiju/6272185.htm)
+- [今天国家宪法日](http://www.daogukj.com/pjwrhddu/)
+- [林诗栋上场前发现衣服穿成别人的](http://www.movie.hkepx.cn/movie/5053706.htm)
+- [官方回应卖个人闲置品要交税](http://www.movie.hkepx.cn/xiju/7285942.htm)
+- [不停服了！旅行青蛙将继续“旅行”](http://www.movie.hkepx.cn/xiju/7103473.htm)
+- [初代跑男只有杨颖没有综艺和拍戏了](http://www.daogukj.com/4576080)
+- [金正恩逛天津拎走特产麻花、参观乳品公司现场喝牛奶，他首次对华国事访问为何去了天津？](http://www.play.hengshemaoyi.cn/xiju/8196743.htm)
+- [曝青稚与前女友新合照](http://www.daogukj.com/1630471)
+- [微信明确：禁止账号多开](http://www.movie.hkepx.cn/xiju/0613701.htm)
+- [娜扎这一段比AI还美](http://www.daogukj.com/7876238)
+- [《狩》首测定档1月13日丨动作竞技，一起进步](http://www.daogukj.com/scqpktqq/)
+- [早教账号让婴儿在零下 5 度雪天做冷空气浴，视频中新生儿衣着单薄，嘴唇冻得发紫，婴儿真能扛住这样冻吗？](http://www.movie.hkepx.cn/movie/1554482.htm)
+- [《一人之下》张楚岚的父亲张予德干什么去了？](http://www.play.hengshemaoyi.cn/xiju/0772044.htm)
+- [华为MateX8开售火爆](http://www.movie.hkepx.cn/movie/3835091.htm)
+- [中国中小学幼儿园教师1577万人](http://www.movie.hkepx.cn/movie/1956900.htm)
+- [24岁独居女生被入室杀害遗体已安葬](http://www.play.hengshemaoyi.cn/kongbu/9186735.htm)
+- [唐嫣演技](http://www.movie.hkepx.cn/movie/2541991.htm)
+- [曝无畏九尾一诺春季赛休息](http://www.movie.hkepx.cn/movie/5129374.htm)
+- [如何看待美国众议院下周预计将就永久禁止中国汽车进入美国进行投票？这对中国汽车行业会有什么影响？](http://www.play.hengshemaoyi.cn/kongbu/1343141.htm)
+- [微信禁止账号多开](http://www.daogukj.com/ewserevh/)
+- [美议员阿里阿巴黄仁勋一脸疑惑](http://www.movie.hkepx.cn/movie/2272129.htm)
+- [演员叶璇称影视行业缺高学历创作者，「没有学数学怎么写《流浪地球》」，有道理吗？这行需要怎样的创作者？](http://www.daogukj.com/9822826)
+- [多个沉寂长达 17 年的比特币地址被激活，这意味着什么？会对加密货币市场产生什么影响？](http://www.daogukj.com/dscmsufj/)
+- [开水烫一下餐具能杀菌？假的](http://www.play.hengshemaoyi.cn/kongbu/5951111.htm)
+- [世界线混乱 我大意了没有闪](http://www.daogukj.com/tnivesrf/)
+- [开兰博基尼绕地球一周，成功完成车送你](http://www.play.hengshemaoyi.cn/xiju/4490303.htm)
+- [曝艺人杂志分成比例这么高](http://www.daogukj.com/1235102)
+- [《重返未来：1999》「众声漫游夜」官方录播](http://www.daogukj.com/rpvaskok/)
+- [《背对背哈气》](http://www.daogukj.com/3380276)
+- [一张用电表读出产业升级新空间](http://www.daogukj.com/delpozze/)
+- [潘展乐盛赞张展硕真天才](http://www.movie.hkepx.cn/movie/3925230.htm)
+- [《欢迎来龙餐馆》中最打动你的是什么？](http://www.play.hengshemaoyi.cn/kongbu/7751069.htm)
+- [怎么看待媒体曝沙特一海军营地发生意外事故，包括海军总司令在内的多名叙利亚高级军官身亡？](http://www.play.hengshemaoyi.cn/kongbu/6834788.htm)
+- [美伊冲突达今夏以来最激烈](http://www.movie.hkepx.cn/xiju/6554047.htm)
+- [诗人江一苇因病逝世 终年45岁](http://www.daogukj.com/7914276)
+- [律师为张恒赌上职业生涯](http://www.movie.hkepx.cn/movie/9563353.htm)
+- [黄仁勋听证会特朗普都看不下去了](http://www.movie.hkepx.cn/movie/6888942.htm)
+- [你们知道为什么日本声优圈青黄不接？](http://www.play.hengshemaoyi.cn/xiju/7362106.htm)
+- [博主称遭谢娜盗图融AI发营业图，谢娜摄影师承认并道歉，你怎么看明星用AI发营业照的行为？](http://www.play.hengshemaoyi.cn/xiju/5372734.htm)
+- [《鸣潮》特别影像记录 | 联邦旧事](http://www.play.hengshemaoyi.cn/kongbu/8641789.htm)
+- [AI引爆“千年虫2.0”](http://www.play.hengshemaoyi.cn/xiju/8026453.htm)
+- [“敌人看到它得多绝望啊”](http://www.daogukj.com/lpbahrjj/)
+- [中国的三张“身份牌”亮了](http://www.play.hengshemaoyi.cn/kongbu/0335371.htm)
+- [明年 我们会没有电影看吗](http://www.daogukj.com/iomkliqb/)
+- [为什么老外的house是独栋，中国的别墅也建成小区的形式?](http://www.daogukj.com/9403181)
+- [尼泊尔宣布泥石流灾害中失踪的 3915 人全部遇难，哪些信息值得关注？](http://www.movie.hkepx.cn/xiju/8965411.htm)
 
 </details>
 
 ## 原始来源
 
-- [中国第十家军工巨头成立有何重任](https://www.toutiao.com/trending/7715022336449056265/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715022336449056265%22%2C%22hot_board_impr_id%22%3A%2220261203204811A32C1BFCA0B7DED66796%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22)
+- [蔡天凤案3人被判终身监禁](https://www.toutiao.com/trending/7714793286854443051/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714793286854443051%22%2C%22hot_board_impr_id%22%3A%2220261204161149176F3FABA91F23AB751D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: f03eaa5d688794f0809d -->
+<!-- content-fingerprint: 31d7f55429bdf9b686d9 -->
