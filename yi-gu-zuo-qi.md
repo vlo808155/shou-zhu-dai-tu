@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 陆毅女儿出道首秀
+# 近期多位成功学大师集体坍塌
 
-> 来源：百度热搜 · 排名：第 7 位 · 热度：7136268 · 更新：2026-12-06T06:40:02+08:00
+> 来源：微博热搜 · 排名：第 8 位 · 热度：401698 · 分类：舆论监督 · 更新：2026-12-06T11:29:31+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“陆毅女儿出道首秀”位列第 7 位，公开热度指标为 7136268。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“近期多位成功学大师集体坍塌”位列第 8 位，公开热度指标为 401698，榜单分类为“舆论监督”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：近日，陆毅女儿陆雨萱迎来出道首秀，在星光启程上演奏小提琴，被网友直呼长相有点像张家齐。据悉，陆雨萱已签约单依纯所在的音乐公司成为歌手，此前曾有网友担心娱乐圈成世袭制。
+微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`微博热搜` `实时热搜` `热点资讯` `舆论监督`
 
 ## 相关热点
 
-- [又有3550枚BTC被激活](yi-zi-qian-jin.md)
-- [未来10年孩子要往这些方向培养](yi-fan-feng-shun.md)
-- [为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？](yi-ming-jing-ren.md)
-- [怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。](yi-jian-shuang-diao.md)
+- [12月7日将迎来大雪节气](yi-zi-qian-jin.md)
+- [CDPR 称《巫师 4》的技术飞跃可媲美《GTA6》，实际落地难度有多大？](yi-fan-feng-shun.md)
+- [我去了趟琉球，怎么到处都是汉字啊？？](yi-ming-jing-ren.md)
+- [杨紫得知自己获奖满脸懵](yi-jian-shuang-diao.md)
 
 ## 站内推荐
 
-- [最帅保洁大叔入职4A级景区](https://github.com/vlo808155/hua-she-tian-zu/blob/main/liu-shen-wu-zhu.md)
-- [遭围殴身亡华人厨师每天工作超11小时](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/bei-shui-yi-zhan.md)
-- [“直播间爆单”实际是贴片](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/lan-yu-chong-shu.md)
-- [青稚粉丝质疑天霸假赛](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shou-bu-shi-juan.md)
-- [家里恶臭瘦十几斤竟因楼上私改管道](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/shen-mou-yuan-lv.md)
+- [华裔男子被殴打致死 美国华人愤怒了](https://github.com/vlo808155/hua-she-tian-zu/blob/main/liu-shen-wu-zhu.md)
+- [阿Sa提议拉黑阿娇上后会友期](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/bei-shui-yi-zhan.md)
+- [曝iPhoneDuo销量约49.91万](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/lan-yu-chong-shu.md)
+- [白鹿张凌赫内场擦身而过](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shou-bu-shi-juan.md)
+- [深圳交警全力护航深马](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/shen-mou-yuan-lv.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [22 岁女孩花 16.5 万做未备案磁波刀治抑郁离世，这类医疗乱象该如何监管？](http://www.movie.hkepx.cn/xiju/6552474.htm)
-- [怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。](http://www.movie.hkepx.cn/movie/8544791.htm)
-- [张凌赫获尖叫男演员奖](http://www.daogukj.com/3711177)
-- [沈海高速吉坑隧道火情处置最新通报](http://www.play.hengshemaoyi.cn/kongbu/1559298.htm)
-- [观看《复仇者联盟5：毁灭之日》前，应该补哪些作品？](http://www.daogukj.com/vxwjdfib/)
-- [未来10年孩子要往这些方向培养](http://www.movie.hkepx.cn/movie/6409275.htm)
-- [逐玉年度剧王](http://www.play.hengshemaoyi.cn/xiju/2772698.htm)
-- [小老虎进村睡觉被相关部门带走救助](http://www.daogukj.com/dwkhbexl/)
-- [如何看待据路透社报道，试验33号卫星在今年十月完成了一次天基拦截器试验?](http://www.daogukj.com/7336913)
-- [183 舰亮相中国航展，055 型导弹驱逐舰首次向公众开放，哪些细节值得关注？](http://www.daogukj.com/7257814)
-- [曝江疏影结婚了](http://www.movie.hkepx.cn/xiju/4522982.htm)
-- [《临阵突破》](http://www.movie.hkepx.cn/movie/5611897.htm)
-- [为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？](http://www.play.hengshemaoyi.cn/xiju/0281070.htm)
-- [带着2026年的AI穿越回2008，它能帮我抓到凶手吗](http://www.movie.hkepx.cn/movie/2873114.htm)
-- [我确实拿这卡没办法【水无月菌】](http://www.play.hengshemaoyi.cn/xiju/7985573.htm)
-- [田曦薇李一桐同桌零互动](http://www.daogukj.com/1201346)
-- [为什么王漫妮在上海当个柜员，都能当出优越感，觉得比公务员强？](http://www.play.hengshemaoyi.cn/xiju/9868547.htm)
-- [AI为什么还治不好癌症](http://www.play.hengshemaoyi.cn/xiju/4472820.htm)
-- [《G T A : 上 海》](http://www.daogukj.com/6717907)
-- [遭围殴身亡华人厨师每天工作超11小时](http://www.daogukj.com/smbgijxm/)
-- [沈海高速隧道事故已致26人死亡](http://www.daogukj.com/ttaxgjnj/)
-- [如何看待《复仇者联盟 5》预售首日不到 12 小时票房突破 6000 万，已经拿下 12 月票房冠军？](http://www.movie.hkepx.cn/movie/2477961.htm)
-- [王楚然尖叫之夜内场最忙的人](http://www.movie.hkepx.cn/movie/7906581.htm)
-- [国务院安委会对福建隧道火灾挂牌督办](http://www.play.hengshemaoyi.cn/xiju/2898700.htm)
-- [跟妈妈同住一个月听见衰老](http://www.daogukj.com/8209027)
-- [国务院安委会挂牌督办26死隧道事故](http://www.play.hengshemaoyi.cn/kongbu/8768079.htm)
-- [高市早苗长文回应高额化妆费](http://www.movie.hkepx.cn/movie/0482312.htm)
-- [BBA要像新势力一样一口价卖电车了](http://www.play.hengshemaoyi.cn/xiju/9281018.htm)
-- [父母给精神发育迟滞女儿留千万遗产](http://www.play.hengshemaoyi.cn/xiju/2910980.htm)
-- [「神圣的誓约」——《少女前线2：追放》莉丝贝特角色PV公开](http://www.movie.hkepx.cn/xiju/6292361.htm)
-- [天问二号首次成功开展小行星采样](http://www.play.hengshemaoyi.cn/xiju/0614862.htm)
-- [小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗？](http://www.daogukj.com/9979795)
-- [杨紫内场](http://www.play.hengshemaoyi.cn/kongbu/1433199.htm)
-- [钟南山不认同未来医生会失业，称AI无法替代医生沟通与共情能力，有道理吗？AI时代医生的核心价值是什么？](http://www.movie.hkepx.cn/xiju/7129841.htm)
-- [在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】](http://www.play.hengshemaoyi.cn/xiju/9779871.htm)
-- [币圈继续崩盘](http://www.play.hengshemaoyi.cn/kongbu/0816683.htm)
-- [世界最快高铁列车完成设计定型](http://www.movie.hkepx.cn/movie/2013477.htm)
-- [你的宠物可能早已经被替换了！小心伪生物！](http://www.play.hengshemaoyi.cn/xiju/7205858.htm)
-- [美官员证实黄仁勋安全许可被撤销](http://www.play.hengshemaoyi.cn/kongbu/7066491.htm)
-- [有参照物才知道万吨级导弹驱逐舰多大](http://www.movie.hkepx.cn/movie/8012853.htm)
-- [李乃文胡军内场“闹掰”](http://www.daogukj.com/6669739)
-- [沈腾站起来帮成毅解围](http://www.play.hengshemaoyi.cn/xiju/7115036.htm)
-- [顶尖华人AI人才为何集体离开美国](http://www.movie.hkepx.cn/xiju/8116216.htm)
-- [《仙剑奇侠传四：重制》——浮生万象](http://www.play.hengshemaoyi.cn/xiju/4734993.htm)
-- [疑似港男怒吼内地酒店前台职员](http://www.daogukj.com/lwpbikmi/)
-- [赵丽颖 浪琴](http://www.movie.hkepx.cn/movie/6992838.htm)
-- [历史总会在意想不到的地方，肘击你。](http://www.movie.hkepx.cn/xiju/0832634.htm)
-- [我去了趟琉球，怎么到处都是汉字啊？？](http://www.play.hengshemaoyi.cn/kongbu/7290198.htm)
-- [如何看待谷歌Antigravity（Gemini开发平台）开始支持中国香港、中国澳门地区？](http://www.daogukj.com/jolmznpt/)
-- [业内：后续房价或全面上涨](http://www.play.hengshemaoyi.cn/xiju/2833298.htm)
+- [怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。](http://www.movie.hkepx.cn/xiju/6552474.htm)
+- [杨紫得知自己获奖满脸懵](http://www.movie.hkepx.cn/movie/8544791.htm)
+- [隧道事故有遇难者是分拣鲍鱼苗女工](http://www.daogukj.com/3711177)
+- [马航MH370今日重启搜寻](http://www.play.hengshemaoyi.cn/kongbu/1559298.htm)
+- [张雪峰离世后，武亮称压力很大，峰学蔚来或将更多拥抱 AI，公司能摆脱对张雪峰个人 IP 的依赖吗？](http://www.daogukj.com/vxwjdfib/)
+- [CDPR 称《巫师 4》的技术飞跃可媲美《GTA6》，实际落地难度有多大？](http://www.movie.hkepx.cn/movie/6409275.htm)
+- [未来房价还会不会涨](http://www.play.hengshemaoyi.cn/xiju/2772698.htm)
+- [杨超越凭《今天是太阳雨》演技口碑逆袭，算角色适配还是演技真的实现了突破？](http://www.daogukj.com/dwkhbexl/)
+- [【难绷世界】2：专心“架狙”的骷髅](http://www.daogukj.com/7336913)
+- [新一代智能化枪械亮相珠海航展，实现自动锁敌、自动击发、自动毁伤，实战价值有多大？](http://www.daogukj.com/7257814)
+- [宁德市委书记：尽快查清事故直接原因](http://www.movie.hkepx.cn/xiju/4522982.htm)
+- [隧道事故起火半挂近30天4次一级风险](http://www.movie.hkepx.cn/movie/5611897.htm)
+- [我去了趟琉球，怎么到处都是汉字啊？？](http://www.play.hengshemaoyi.cn/xiju/0281070.htm)
+- [《情深深雨濛濛》梦萍扮演者近况](http://www.movie.hkepx.cn/movie/2873114.htm)
+- [俄功勋飞行员抵珠海：这次不开飞机](http://www.play.hengshemaoyi.cn/xiju/7985573.htm)
+- [尖叫之夜提到虞书欣台下表情](http://www.daogukj.com/1201346)
+- [为什么户外圈爆火的纯羊毛速干衣，奥运会上的专业运动员几乎从来不穿？](http://www.play.hengshemaoyi.cn/xiju/9868547.htm)
+- [比尔盖茨炮轰马斯克，双方互指「不是好人」，如何看待这场公开争执？两人有何恩怨？](http://www.play.hengshemaoyi.cn/xiju/4472820.htm)
+- [《白银之城》公测前瞻特别节目回顾](http://www.daogukj.com/6717907)
+- [阿Sa提议拉黑阿娇上后会友期](http://www.daogukj.com/smbgijxm/)
+- [直20硬核吊运突击车被兵哥哥抢镜](http://www.daogukj.com/ttaxgjnj/)
+- [珠海航展迎来创办三十周年，它见证了中国防务体系怎样的跨越？你对珠海航展有哪些记忆？](http://www.movie.hkepx.cn/movie/2477961.htm)
+- [张凌赫跑过去和田曦薇合影](http://www.movie.hkepx.cn/movie/7906581.htm)
+- [上海马拉松](http://www.play.hengshemaoyi.cn/xiju/2898700.htm)
+- [省考](http://www.daogukj.com/8209027)
+- [纽约万人游行为遇害华人厨师讨公道](http://www.play.hengshemaoyi.cn/kongbu/8768079.htm)
+- [“橘子”写成“桔子”算不算错](http://www.movie.hkepx.cn/movie/0482312.htm)
+- [特斯拉FSD 撞车视频频出](http://www.play.hengshemaoyi.cn/xiju/9281018.htm)
+- [跟妈妈同住一个月听见衰老](http://www.play.hengshemaoyi.cn/xiju/2910980.htm)
+- [手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么](http://www.movie.hkepx.cn/xiju/6292361.htm)
+- [中国深空探测新突破](http://www.play.hengshemaoyi.cn/xiju/0614862.htm)
+- [槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？](http://www.daogukj.com/9979795)
+- [王楚钦：中国队永远是最强的](http://www.play.hengshemaoyi.cn/kongbu/1433199.htm)
+- [上线就送十连抽](http://www.movie.hkepx.cn/xiju/7129841.htm)
+- [带着2026年的AI穿越回2008，它能帮我抓到凶手吗](http://www.play.hengshemaoyi.cn/xiju/9779871.htm)
+- [隧道起火如何科学自救](http://www.play.hengshemaoyi.cn/kongbu/0816683.htm)
+- [持续提升！“数”看中国经济活力](http://www.movie.hkepx.cn/movie/2013477.htm)
+- [【本家投稿】幽灵列车 (Ghost Train) / 初音ミク・重音テト](http://www.play.hengshemaoyi.cn/xiju/7205858.htm)
+- [田曦薇李一桐 女推踢李一桐](http://www.play.hengshemaoyi.cn/kongbu/7066491.htm)
+- [阿勒泰鹅毛大雪竟然是地里长的](http://www.movie.hkepx.cn/movie/8012853.htm)
+- [北京市发布暴雪蓝色预警](http://www.daogukj.com/6669739)
+- [山东省考](http://www.play.hengshemaoyi.cn/xiju/7115036.htm)
+- [怎么看 DeepSeek 下架划分开源AI门槛声明，目前传闻是法务误传？](http://www.movie.hkepx.cn/xiju/8116216.htm)
+- [珠海发布致全体市民的倡议书](http://www.play.hengshemaoyi.cn/xiju/4734993.htm)
+- [浪琴柜姐回复前代言人言论](http://www.daogukj.com/lwpbikmi/)
+- [宝来与CC为何倒在同一个月](http://www.movie.hkepx.cn/movie/6992838.htm)
+- [“当你背起母亲那一刻，就已经是你的成人礼了”](http://www.movie.hkepx.cn/xiju/0832634.htm)
+- [天空怎么突然变红了？！我要去囤物资了…](http://www.play.hengshemaoyi.cn/kongbu/7290198.htm)
+- [许飞称厉娜在事业如日中天时遭告密，但厉娜自述的告密事件发生于2011年，已不是事业巅峰期，具体咋回事？](http://www.daogukj.com/jolmznpt/)
+- [《家有儿女》主角一家的生活水平在中国社会算什么水平？](http://www.play.hengshemaoyi.cn/xiju/2833298.htm)
 
 </details>
 
 ## 原始来源
 
-- [陆毅女儿出道首秀](https://www.baidu.com/s?wd=%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E5%87%BA%E9%81%93%E9%A6%96%E7%A7%80&sa=fyb_news&rsv_dl=fyb_news)
+- [近期多位成功学大师集体坍塌](https://s.weibo.com/weibo?q=%E8%BF%91%E6%9C%9F%E5%A4%9A%E4%BD%8D%E6%88%90%E5%8A%9F%E5%AD%A6%E5%A4%A7%E5%B8%88%E9%9B%86%E4%BD%93%E5%9D%8D%E5%A1%8C)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: b064929fc474b0f0c987 -->
+<!-- content-fingerprint: b080179822ea8e2fec9b -->
