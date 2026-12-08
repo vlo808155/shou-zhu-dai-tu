@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 华人厨师在纽约地铁遇袭身亡后，特朗普喊话称可帮助纽约摆脱犯罪，释放了什么信号？这是在避重就轻吗？
+# 曾经的「最快女护士」张水华，近8周8赛6冠2亚、奖金超34万元，算不算国内最强劳模跑者？
 
-> 来源：知乎热榜 · 排名：第 7 位 · 热度：178 万热度 · 分类：问答 · 更新：2026-12-08T08:49:47+08:00
+> 来源：知乎热榜 · 排名：第 7 位 · 热度：200 万热度 · 分类：问答 · 更新：2026-12-08T19:23:33+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“华人厨师在纽约地铁遇袭身亡后，特朗普喊话称可帮助纽约摆脱犯罪，释放了什么信号？这是在避重就轻吗？”位列第 7 位，公开热度指标为 178 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“曾经的「最快女护士」张水华，近8周8赛6冠2亚、奖金超34万元，算不算国内最强劳模跑者？”位列第 7 位，公开热度指标为 200 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：据中国新闻社12月7日消息，特朗普回应华人厨师被殴打后身亡：纽约当局若求助，他将让纽约摆脱犯罪。 特朗普在社交平台发文称：“美国政府已做好准备，有能力帮助纽约、帮助它曾经久负盛名的地铁系统，以及这座伟大都市文化生活所有其他领域摆脱犯罪！犯罪几乎会在一夜之间消失。如果市长马姆达尼打个电话。我们就会立即行动。” 据环球时报，11月25日在纽约地铁遭袭的42岁华人厨师梁杰才（音译），在经9天生命维持治疗后于12月4日因伤重去世。当地警方已逮捕3名涉嫌参与袭击的未成年人，年龄分别为17岁、15岁和12岁。 华人厨师在纽约地铁遭袭去世，特朗普回应：纽约当局若求助，
+来源公开摘要显示：12月6日，2026深圳马拉松，丁常琴夺得国内女子第一，张水华获得国内女子组亚军。 赛后张水华哭了，称想在终点看到在深圳工作的爸爸，但没看到感到很遗憾，“想抱抱爸爸撒娇，在深圳多玩几天”。 据深圳马拉松官网消息，本次深圳马拉松中国籍选手第一名80000元，第二名60000元，第三名50000元。 据公开数据统计，近8周，张水华已经达成“8赛6冠2亚”，获得超34万元奖金。 11月29日上午，曾经的“最快女护士”张水华以一身黄色跑服冲线，摘得福建仙游马拉松女子半程马拉松冠军，其成绩为1小时16分46秒。根据奖励办法，半马冠军奖金1万元。 11月22日，20
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [持续寒冷来了：寒潮暴雪南下22度降温出现，大范围雨雪和寒冷非常漫长](ru-huo-ru-tu.md)
-- [甲亢哥路边吃鸡柳好吃到尖叫爆鸣](yi-gu-zuo-qi.md)
-- [95后女生1年花3万元保养身体](yi-zi-qian-jin.md)
-- [星二代集体接班](yi-fan-feng-shun.md)
+- [笑点狼人杀](ru-huo-ru-tu.md)
+- [伊朗：感谢俄罗斯和中国的立场](yi-gu-zuo-qi.md)
+- [麻枝准去世](yi-zi-qian-jin.md)
+- [台湾媒体人收到北京奶奶叮嘱泪洒航展](yi-fan-feng-shun.md)
 
 ## 站内推荐
 
-- [独居老人收到上百个到付包裹，被骗4万多，顺丰明知商家「坑老」仍承接业务，暴露了哪些问题？该如何维权？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
-- [C919、C929等国产大飞机亮相中国航展，中国商飞首日获超200架订单，怎样看待这一成绩？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
-- [为什么 Gemini 4 Neon 的缓存问题被集体吐槽，连马斯克都嫌弃，谷歌的基础设施有什么瓶颈？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
-- [卷！接着卷！](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
-- [下完大雪找不到自己的车了](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
+- [政治局定调2027年经济工作，强调「把实施扩大内需战略和就业优先战略摆在突出位置」，哪些信息值得关注？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
+- [小米总裁卢伟冰称内存涨价远未结束，手机价格接下来还会继续上涨，是这样吗？消费者该提前换机还是继续等待？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
+- [在《西游记》中，为什么孙悟空可以使唤土地公，而猪八戒却不可以？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
+- [东京，可能是全球最图一乐的城市...](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
+- [杨幂脖子前倾遭吐槽](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [大牙|| 肖四马原分析题精讲带背，一听你就会！](http://www.play.hengshemaoyi.cn/xiju/6111090.htm)
-- [资本正在用消费主义掏空你的钱包吗](http://www.daogukj.com/edzpadjo/)
-- [【短的发布会】星光盛典“亿数成分”爆表！科技春晚拉开鸿蒙生态新序幕](http://www.movie.hkepx.cn/xiju/6105250.htm)
-- [奥迪中国被曝裁员，涉及研发、销售、公关多个部门，补偿方案为「N+4」，裁员的原因是啥？将带来哪些影响？](http://www.play.hengshemaoyi.cn/kongbu/1070558.htm)
-- [人民日报：稳是百年变局中的硬通货](http://www.play.hengshemaoyi.cn/kongbu/7084010.htm)
-- [两个多月调查，终于取得证据](http://www.play.hengshemaoyi.cn/kongbu/6978620.htm)
-- [迪迦×诺亚～我们天下第一好！【手搓定格动画】](http://www.daogukj.com/ydopnvwq/)
-- [福建沈海高速公路隧道发生火灾事故，已造成26死，遇到此类事故我们应如何自救？](http://www.daogukj.com/ikvvgoqn/)
-- [中国生产了全球约 90% 的烟花，为什么这个行业却几乎跑不出一家稳健的上市公司？](http://www.play.hengshemaoyi.cn/xiju/4780278.htm)
-- [多家地方性中小银行下调存款利率，释放了什么信号？](http://www.play.hengshemaoyi.cn/kongbu/1667187.htm)
-- [今天吃腊肉糯米稀饭](http://www.daogukj.com/ruryuczo/)
-- [持续寒冷来了：寒潮暴雪南下22度降温出现，大范围雨雪和寒冷非常漫长](http://www.play.hengshemaoyi.cn/xiju/2905183.htm)
-- [既然律师需要付律所工位费来上班，那为什么律所还存在上下级关系，大家不都是租客吗？](http://www.play.hengshemaoyi.cn/xiju/5729760.htm)
-- [【长话短说】鸿蒙生态再进化！一个千万人搭起的生态王国](http://www.play.hengshemaoyi.cn/kongbu/8964859.htm)
-- [人类统一不爽行为：](http://www.movie.hkepx.cn/xiju/2546414.htm)
-- [75岁硬核奶奶称年轻30岁能飞运-20](http://www.movie.hkepx.cn/movie/4824208.htm)
-- [中央定调2027年经济 释放重要信号](http://www.daogukj.com/9789170)
-- [张震岳方回应低俗言论](http://www.play.hengshemaoyi.cn/xiju/2235964.htm)
-- [为什么 Gemini 4 Neon 的缓存问题被集体吐槽，连马斯克都嫌弃，谷歌的基础设施有什么瓶颈？](http://www.play.hengshemaoyi.cn/kongbu/0944708.htm)
-- [《无限速》首曝PV&实机演示 | 飞驰！极光坠落之前](http://www.daogukj.com/1702919)
-- [《赛博飞升》](http://www.movie.hkepx.cn/xiju/7626642.htm)
-- [波兰总理抵达北京 随行人员大包小包](http://www.play.hengshemaoyi.cn/xiju/6504158.htm)
-- [近3000亿元“红包”落地近半](http://www.play.hengshemaoyi.cn/kongbu/0276729.htm)
-- [中科院发布网传中国天眼付费参观的情况通报，国家天文台存在管理失职，全面停止相关活动，哪些信息值得关注？](http://www.play.hengshemaoyi.cn/xiju/8604336.htm)
-- [刘念被公司告了](http://www.play.hengshemaoyi.cn/xiju/9791973.htm)
-- [又一亚裔乘客纽约地铁遇袭 民众奔逃](http://www.movie.hkepx.cn/movie/0865243.htm)
-- [贾玲低调打磨新片](http://www.daogukj.com/2187991)
-- [为什么东汉出了很多小皇帝却能维持190年，而曹魏只出了一个小皇帝就被篡权了？](http://www.daogukj.com/awimddvt/)
-- [短剧顶流刘念事件](http://www.movie.hkepx.cn/xiju/8479317.htm)
-- [特朗普批准为遇害中国厨师家属发签证](http://www.daogukj.com/8710264)
-- [肩颈不舒服试试靠墙拉伸](http://www.movie.hkepx.cn/xiju/7852987.htm)
-- [广州一小学把周三设为「粤语日」，当天上下课铃声换成粤语，这个做法你支持吗？能帮助孩子说好粤语吗？](http://www.daogukj.com/9527639)
-- [国家数据集团发布严正声明](http://www.movie.hkepx.cn/xiju/5317341.htm)
-- [几十名挑山工抬1.5吨变压器游客发声](http://www.daogukj.com/rfjzvnft/)
-- [俄中将盯中国武器40分钟](http://www.play.hengshemaoyi.cn/kongbu/0835531.htm)
-- [为何段永平敢死守茅台](http://www.play.hengshemaoyi.cn/kongbu/5783653.htm)
-- [3.8万余份孕妇血样被非法走私出境](http://www.movie.hkepx.cn/movie/2541017.htm)
-- [政治局会议对资本市场有何定调](http://www.daogukj.com/tdbkadsz/)
-- [儿子今年初二，最近我发现他偷偷吸烟，告诉他太小不能吸，他说朋友都吸，我该怎么制止他？](http://www.movie.hkepx.cn/movie/8640580.htm)
-- [女子以个人原因主动辞职，一个多月后查出早已怀孕，想回公司上班被拒，仲裁也被驳回，这个裁决合理吗？](http://www.daogukj.com/5453849)
-- [司机高速路上开智驾睡觉冲进施工区](http://www.play.hengshemaoyi.cn/xiju/3894345.htm)
-- [178厘米儿子不满14岁还得挂儿科](http://www.daogukj.com/hayaidza/)
-- [桂D7B755隧道教科书式救援](http://www.daogukj.com/ppbihxts/)
-- [文化中国行大雪节气](http://www.play.hengshemaoyi.cn/kongbu/7747218.htm)
-- [纯稚](http://www.daogukj.com/8988221)
-- [阿里巴巴发布视频生成大模型HappyWan](http://www.play.hengshemaoyi.cn/xiju/0659400.htm)
-- [如何评价「翼龙」系列无人机？](http://www.movie.hkepx.cn/xiju/3713545.htm)
-- [全球唯一！月球正背面月壤同框航展](http://www.play.hengshemaoyi.cn/xiju/1948140.htm)
-- [试飞员牺牲前说再做一遍一二三](http://www.movie.hkepx.cn/xiju/3130950.htm)
-- [你觉得漫威现在最大的问题，是剧本拉胯，还是选角、特效节奏跟不上大家期待？](http://www.movie.hkepx.cn/movie/0216360.htm)
+- [如何看待特朗普回应中国公民在美国遇害案称「不在乎凶手是12岁还是100岁，他简直是禽兽必须付出代价」？](http://www.play.hengshemaoyi.cn/xiju/6111090.htm)
+- [甲亢哥被中国美女机器人吓一跳](http://www.daogukj.com/edzpadjo/)
+- [如何评价凡人修仙传动漫导演对“这般田地”的解释？](http://www.movie.hkepx.cn/xiju/6105250.htm)
+- [甲亢哥学耍金箍棒](http://www.play.hengshemaoyi.cn/kongbu/1070558.htm)
+- [女婿能被丈母娘宠成啥样](http://www.play.hengshemaoyi.cn/kongbu/7084010.htm)
+- [陈翔六点半：有人卖炒饭，有人在“炒饭”](http://www.play.hengshemaoyi.cn/kongbu/6978620.htm)
+- [《阴阳师》刻世命CG丨命局无归（CV：小野友树）](http://www.daogukj.com/ydopnvwq/)
+- [马航 MH370 于 12 月 6 日重启搜寻，哪些信息值得关注？](http://www.daogukj.com/ikvvgoqn/)
+- [为什么学霸不能直接拿着高考成绩找工作，必须要等到有毕业证？](http://www.play.hengshemaoyi.cn/xiju/4780278.htm)
+- [殷若宁为遇害华人厨师捐款5万美元](http://www.play.hengshemaoyi.cn/kongbu/1667187.htm)
+- [云南人为什么每年都要办杀猪饭？杀猪饭最让你破防的瞬间又是什么？](http://www.daogukj.com/ruryuczo/)
+- [笑点狼人杀](http://www.play.hengshemaoyi.cn/xiju/2905183.htm)
+- [VOGUE编辑辣堡被曝遭开除且被MCN公司解约，其曾称副业收入是主业5倍，传媒圈这种收入倒挂常见吗？](http://www.play.hengshemaoyi.cn/xiju/5729760.htm)
+- [如何评价「车企排队找宁德做换电」？2027年换电风起云涌，会彻底改变用户心智吗？](http://www.play.hengshemaoyi.cn/kongbu/8964859.htm)
+- [《归环》「再日谈测试」招募实机PV](http://www.movie.hkepx.cn/xiju/2546414.htm)
+- [一张薄膜有望解决全球变暖](http://www.movie.hkepx.cn/movie/4824208.htm)
+- [中方回应“已要求2027具备攻台能力”](http://www.daogukj.com/9789170)
+- [刘亦菲 永远怀念Jacky](http://www.play.hengshemaoyi.cn/xiju/2235964.htm)
+- [在《西游记》中，为什么孙悟空可以使唤土地公，而猪八戒却不可以？](http://www.play.hengshemaoyi.cn/kongbu/0944708.htm)
+- [小乔 小小乔 小小小乔](http://www.daogukj.com/1702919)
+- [Super idol 又见面了🤣🫂](http://www.movie.hkepx.cn/xiju/7626642.htm)
+- [香菇滑鸡焖饭！巨好吃，滑嫩q弹～又简单(〃'▽'〃)](http://www.play.hengshemaoyi.cn/xiju/6504158.htm)
+- [南北最大温差已超60度](http://www.play.hengshemaoyi.cn/kongbu/0276729.htm)
+- [曝纽约法官当庭安慰涉嫌围殴致死华人厨师的少年嫌犯，称这只是指控而已，是真的吗？该做法是否符合司法规范？](http://www.play.hengshemaoyi.cn/xiju/8604336.htm)
+- [卷！接着卷！](http://www.play.hengshemaoyi.cn/xiju/9791973.htm)
+- [王楚钦和周星驰吃饭](http://www.movie.hkepx.cn/movie/0865243.htm)
+- [林书豪为梁杰财发声](http://www.daogukj.com/2187991)
+- [如果恐龙还存在，人类应该如何对付恐龙？](http://www.daogukj.com/awimddvt/)
+- [学生盛两碗米饭被批“重大违纪”](http://www.movie.hkepx.cn/xiju/8479317.htm)
+- [官方回应学生盛2碗米饭被批违纪](http://www.daogukj.com/8710264)
+- [MTJJ木头 剧透](http://www.movie.hkepx.cn/xiju/7852987.htm)
+- [Key社发布麻枝准讣告，如何评价他的一生？](http://www.daogukj.com/9527639)
+- [警惕虚假天气信息、事故谣言](http://www.movie.hkepx.cn/xiju/5317341.htm)
+- [一中国公民日本横滨遇袭](http://www.daogukj.com/rfjzvnft/)
+- [586元实体店买的衣服直播间仅售499元](http://www.play.hengshemaoyi.cn/kongbu/0835531.htm)
+- [鸿星尔克零重力跑鞋引热议](http://www.play.hengshemaoyi.cn/kongbu/5783653.htm)
+- [李子柒当选省文联副主席意味着什么](http://www.movie.hkepx.cn/movie/2541017.htm)
+- [中俄一致认为要制止日本再武装图谋](http://www.daogukj.com/tdbkadsz/)
+- [中国生产了全球约 90% 的烟花，为什么这个行业却几乎跑不出一家稳健的上市公司？](http://www.movie.hkepx.cn/movie/8640580.htm)
+- [多家车企宣布智驾开启收费，支持按月订阅或一次性买断，如何看待这种模式？你愿意为智驾付费吗？](http://www.daogukj.com/5453849)
+- [智驾不再是免费午餐](http://www.play.hengshemaoyi.cn/xiju/3894345.htm)
+- [沈佳润一声姐姐给田曦薇听美了](http://www.daogukj.com/hayaidza/)
+- [黑人法官宽慰梁杰财案嫌犯被要求撤职](http://www.daogukj.com/ppbihxts/)
+- [2026中国经济高频词](http://www.play.hengshemaoyi.cn/kongbu/7747218.htm)
+- [AI短剧女主把内娱标准拉高了](http://www.daogukj.com/8988221)
+- [别被 R 星骗了！GTA6 抢车现实里根本不可能实现！](http://www.play.hengshemaoyi.cn/xiju/0659400.htm)
+- [阿里巴巴新一代视频生成大模型 HappyWan 正式发布，该产品有哪些值得关注的技术亮点？](http://www.movie.hkepx.cn/xiju/3713545.htm)
+- [这份外贸“成绩单”背后有哪些亮点](http://www.play.hengshemaoyi.cn/xiju/1948140.htm)
+- [黑人法官宽慰梁杰财案嫌犯引众怒](http://www.movie.hkepx.cn/xiju/3130950.htm)
+- [11 月电影总票房 7.17 亿元，同比下降近 80%，传统电影正在失去观众吗？背后的原因是啥？](http://www.movie.hkepx.cn/movie/0216360.htm)
 
 </details>
 
 ## 原始来源
 
-- [华人厨师在纽约地铁遇袭身亡后，特朗普喊话称可帮助纽约摆脱犯罪，释放了什么信号？这是在避重就轻吗？](https://www.zhihu.com/question/2113205883715055769)
+- [曾经的「最快女护士」张水华，近8周8赛6冠2亚、奖金超34万元，算不算国内最强劳模跑者？](https://www.zhihu.com/question/2112945099562932091)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: f6be1e3cfdd1cb65ba20 -->
+<!-- content-fingerprint: 379c5035d0db7347058f -->
