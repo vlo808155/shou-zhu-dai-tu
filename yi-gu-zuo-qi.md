@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）
+# “178厘米儿子不满14岁还得挂儿科”
 
-> 来源：哔哩哔哩热门 · 排名：第 8 位 · 热度：253991 · 分类：乐评盘点 · 更新：2026-12-09T06:34:27+08:00
+> 来源：百度热搜 · 排名：第 7 位 · 热度：7137964 · 分类：新 · 更新：2026-12-09T15:07:29+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）”位列第 8 位，公开热度指标为 253991，榜单分类为“乐评盘点”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，““178厘米儿子不满14岁还得挂儿科””位列第 7 位，公开热度指标为 7137964，榜单分类为“新”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：2026年12月8日下午 小千代得知喜欢的音乐家麻枝准去世的消息，悲痛万分，故作此视频。
+百度热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `乐评盘点`
+`百度热搜` `实时热搜` `热点资讯` `新`
 
 ## 相关热点
 
-- [一批算力金属从美国运抵中国](yi-zi-qian-jin.md)
-- [颖儿付辛博女儿拉丁舞比赛第一名](yi-fan-feng-shun.md)
-- [海军舰艇心愿墙写收复台湾祖国统一](yi-ming-jing-ren.md)
-- [国外网友送修华硕游戏本后 4TBSSD 被调包为 1TB，这类维修纠纷该如何举证维权？](yi-jian-shuang-diao.md)
+- [王子璇当了6天领队留下1100块钱](yi-zi-qian-jin.md)
+- [永远不要低估军迷们想看航展的决心](yi-fan-feng-shun.md)
+- [教育部提出将扩大 2027 届硕士研究生招生规模，哪些专业和领域有望成为扩招重点？此举将带来哪些影响？](yi-ming-jing-ren.md)
+- [被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】](yi-jian-shuang-diao.md)
 
 ## 站内推荐
 
-- [机票跌成“地板价”](https://github.com/vlo808155/hua-she-tian-zu/blob/main/liu-shen-wu-zhu.md)
-- [政治局会议定调2027楼市](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/bei-shui-yi-zhan.md)
-- [麻了英国想公投入欧](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/lan-yu-chong-shu.md)
-- [他只想回家 美国却没能让他活着回家](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shou-bu-shi-juan.md)
-- [6人挖坟盗走陪葬品瓜分41000元获刑](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/shen-mou-yuan-lv.md)
+- [“卖导弹的小姐姐”又来中国航展了](https://github.com/vlo808155/hua-she-tian-zu/blob/main/liu-shen-wu-zhu.md)
+- [《流浪地球3》首支片段发布](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/bei-shui-yi-zhan.md)
+- [钢铁侠演员歧视亚裔被怼：别来上海了](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/lan-yu-chong-shu.md)
+- [饲养员转移小狮子像玩接力往返跑](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shou-bu-shi-juan.md)
+- [山东就阳谷县供暖问题成立联合调查组](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/shen-mou-yuan-lv.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [银行利息一降再降该存钱还是还贷](http://www.movie.hkepx.cn/xiju/6552474.htm)
-- [国外网友送修华硕游戏本后 4TBSSD 被调包为 1TB，这类维修纠纷该如何举证维权？](http://www.movie.hkepx.cn/movie/8544791.htm)
-- [开局出兵，吃水果回血！这就是维京人从黑暗时代开始的黑暗战术！【帝国时代4】](http://www.daogukj.com/3711177)
-- [谷爱凌称催发声是霸凌](http://www.play.hengshemaoyi.cn/kongbu/1559298.htm)
-- [多地仍可一次性补缴居民养老金](http://www.daogukj.com/vxwjdfib/)
-- [颖儿付辛博女儿拉丁舞比赛第一名](http://www.movie.hkepx.cn/movie/6409275.htm)
-- [《癫佬外传2》季终【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/2772698.htm)
-- [中国女性在日被殴打画面曝光](http://www.daogukj.com/dwkhbexl/)
-- [多部门介入顺丰货到付款乱象](http://www.daogukj.com/7336913)
-- [中国厨师遇害后纽约再现袭华人事件，在美华人应该如何保护自己免受不法侵害？](http://www.daogukj.com/7257814)
-- [老鼠闯入沙特足球场乱窜被球员踢飞，裁判将球员红牌罚下，这判罚合理吗？](http://www.movie.hkepx.cn/xiju/4522982.htm)
-- [【独家稿件】航展上的国际法冷知识](http://www.movie.hkepx.cn/movie/5611897.htm)
-- [海军舰艇心愿墙写收复台湾祖国统一](http://www.play.hengshemaoyi.cn/xiju/0281070.htm)
-- [中国前 11 个月贸易顺差达 1.16 万亿美元，进口激增下顺差为何还在扩大？](http://www.movie.hkepx.cn/movie/2873114.htm)
-- [萌马删微信这事被低估了](http://www.play.hengshemaoyi.cn/xiju/7985573.htm)
-- [梁杰财案12岁嫌疑人现状](http://www.daogukj.com/1201346)
-- [女子列车上霸座自称养128个人](http://www.play.hengshemaoyi.cn/xiju/9868547.htm)
-- [女婿能被丈母娘宠成啥样](http://www.play.hengshemaoyi.cn/xiju/4472820.htm)
-- [《无限大》游戏内容介绍](http://www.daogukj.com/6717907)
-- [政治局会议定调2027楼市](http://www.daogukj.com/smbgijxm/)
-- [警惕虚假天气信息、事故谣言](http://www.daogukj.com/ttaxgjnj/)
-- [北京大雪“温太医”拎包暴走](http://www.movie.hkepx.cn/movie/2477961.htm)
-- [音乐平台疯狂收费的代价](http://www.movie.hkepx.cn/movie/7906581.htm)
-- [《归环》「再日谈测试」招募实机PV](http://www.play.hengshemaoyi.cn/xiju/2898700.htm)
-- [梁杰财案15岁女嫌犯面带微笑出庭](http://www.daogukj.com/8209027)
-- [为什么说2027年日子会明显好起来](http://www.play.hengshemaoyi.cn/kongbu/8768079.htm)
-- [怎么看Google 宣布Gemini 4引入 SSD 持久化 KV Cache，全球缓存未命中量减半？](http://www.movie.hkepx.cn/movie/0482312.htm)
-- [退休金流向网课直播间](http://www.play.hengshemaoyi.cn/xiju/9281018.htm)
-- [华裔店主商店遭暴力袭击，袭击者大喊种族主义口号，纽约连续数天发生针对华裔暴力事件，问题出在哪？](http://www.play.hengshemaoyi.cn/xiju/2910980.htm)
-- [被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】](http://www.movie.hkepx.cn/xiju/6292361.htm)
-- [中国外贸彰显制造业大国硬核实力](http://www.play.hengshemaoyi.cn/xiju/0614862.htm)
-- [【纪录片】蓝色星球 第三季 06 未来海洋](http://www.daogukj.com/9979795)
-- [九成美胜诉了](http://www.play.hengshemaoyi.cn/kongbu/1433199.htm)
-- [二战中苏德战争有多可怕？](http://www.movie.hkepx.cn/xiju/7129841.htm)
-- [四川简阳一茶楼发生持刀伤人案致2死4伤，目前具体情况如何？犯罪嫌疑人会面临哪些法律处罚？](http://www.play.hengshemaoyi.cn/xiju/9779871.htm)
-- [郑州一30多年老店提前俩月放假过年](http://www.play.hengshemaoyi.cn/kongbu/0816683.htm)
-- [6组数据 看懂2026中国经济新态势](http://www.movie.hkepx.cn/movie/2013477.htm)
-- [11 月电影总票房 7.17 亿元，同比下降近 80%，传统电影正在失去观众吗？背后的原因是啥？](http://www.play.hengshemaoyi.cn/xiju/7205858.htm)
-- [多部门介入调查顺丰“货到付款”乱象](http://www.play.hengshemaoyi.cn/kongbu/7066491.htm)
-- [11月销量前十仅一款燃油车](http://www.movie.hkepx.cn/movie/8012853.htm)
-- [全南罐车调查过程，从广东到江西从10月到12月，涉及多个点位](http://www.daogukj.com/6669739)
-- [云南两名儿童被胡蜂蜇亡，养蜂人犯过失致人死亡罪一审被判四年，孩子父亲称将申请抗诉，判决结果还会改变吗？](http://www.play.hengshemaoyi.cn/xiju/7115036.htm)
-- [【扎啤小镇】我的世界以村民的的视角看玩家，玩家会不会很奇怪？](http://www.movie.hkepx.cn/xiju/8116216.htm)
-- [多家车企宣布智驾开启收费，支持按月订阅或一次性买断，如何看待这种模式？你愿意为智驾付费吗？](http://www.play.hengshemaoyi.cn/xiju/4734993.htm)
-- [纽约亚裔女子讨论梁杰财案时遭袭击](http://www.daogukj.com/lwpbikmi/)
-- [71岁张海迪出席作代会并发文](http://www.movie.hkepx.cn/movie/6992838.htm)
-- [学生因多吃一碗米饭遭三名老师当众围堵质问，被批「重大违纪」，涉事教师已被停职调离，怎样看待这一结果？](http://www.movie.hkepx.cn/xiju/0832634.htm)
-- [苹果糖怎么突然火了](http://www.play.hengshemaoyi.cn/kongbu/7290198.htm)
-- [老人掌掴空姐后因高龄不适暂未问询](http://www.daogukj.com/jolmznpt/)
-- [用一台电脑开网吧！32人一机大挑战！](http://www.play.hengshemaoyi.cn/xiju/2833298.htm)
+- [台积电、三星暂停部分中国大陆客户先进制程车规芯片项目，哪些车企受到的影响最大？买智能电车要等等吗？](http://www.movie.hkepx.cn/xiju/6552474.htm)
+- [被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】](http://www.movie.hkepx.cn/movie/8544791.htm)
+- [法官法庭安抚凶手 总统怒斥禽兽 亚裔怒火终点燃](http://www.daogukj.com/3711177)
+- [国防部回应解放军2027年攻台](http://www.play.hengshemaoyi.cn/kongbu/1559298.htm)
+- [小米汽车挖走特斯拉一员猛将](http://www.daogukj.com/vxwjdfib/)
+- [永远不要低估军迷们想看航展的决心](http://www.movie.hkepx.cn/movie/6409275.htm)
+- [钢铁侠演员外网被大规模声讨](http://www.play.hengshemaoyi.cn/xiju/2772698.htm)
+- [大风天吊装玻璃砸破业主弧形窗](http://www.daogukj.com/dwkhbexl/)
+- [腾讯音乐被曝流失 6400 万月活，是真的吗？为啥用户流失了这么多？](http://www.daogukj.com/7336913)
+- [如何评价《流浪地球 3》首支片段？](http://www.daogukj.com/7257814)
+- [大众理想小米三足鼎立](http://www.movie.hkepx.cn/xiju/4522982.htm)
+- [西门子冰箱严重质量问题，3-5年变频器海量故障，售后推诿不作为，坚称五年损坏是正常现象，如何看待？](http://www.movie.hkepx.cn/movie/5611897.htm)
+- [教育部提出将扩大 2027 届硕士研究生招生规模，哪些专业和领域有望成为扩招重点？此举将带来哪些影响？](http://www.play.hengshemaoyi.cn/xiju/0281070.htm)
+- [全新剧情《分歧点》宣传片正式上线！](http://www.movie.hkepx.cn/movie/2873114.htm)
+- [【自制ai动画】聊斋系列之《陆判》（上）](http://www.play.hengshemaoyi.cn/xiju/7985573.htm)
+- [民警帮女孩追回生活费还奖励五元](http://www.daogukj.com/1201346)
+- [黑龙江一地冰面打鹌鹑蛋很快变冰蛋](http://www.play.hengshemaoyi.cn/xiju/9868547.htm)
+- [曝400多万红果粉丝顶流罢工](http://www.play.hengshemaoyi.cn/xiju/4472820.htm)
+- [《原神》达妮卡角色PV——「冰锋海」](http://www.daogukj.com/6717907)
+- [《流浪地球3》首支片段发布](http://www.daogukj.com/smbgijxm/)
+- [全美多地抗议地铁暴力](http://www.daogukj.com/ttaxgjnj/)
+- [“养了128个人”不是霸座的理由](http://www.movie.hkepx.cn/movie/2477961.htm)
+- [许飞 厉娜](http://www.movie.hkepx.cn/movie/7906581.htm)
+- [现在的馒头界早已是nextlevel](http://www.play.hengshemaoyi.cn/xiju/2898700.htm)
+- [顺丰被曝明知骗局仍配合发货](http://www.daogukj.com/8209027)
+- [美众院议员集体为遇害中国厨师默哀](http://www.play.hengshemaoyi.cn/kongbu/8768079.htm)
+- [【扎啤小镇】我的世界以村民的的视角看玩家，玩家会不会很奇怪？](http://www.movie.hkepx.cn/movie/0482312.htm)
+- [全角色免费！游戏币也能买皮肤，二游圈最大冲击还是冲击波！？新二游真空期无限大真的要来了](http://www.play.hengshemaoyi.cn/xiju/9281018.htm)
+- [上海多家银行大额存单开售即秒空](http://www.play.hengshemaoyi.cn/xiju/2910980.htm)
+- [【流浪地球3丨「蚂蚁」片段】「蚂蚁」搬家了，我们春节见！](http://www.movie.hkepx.cn/xiju/6292361.htm)
+- [服务业就业新机会来了](http://www.play.hengshemaoyi.cn/xiju/0614862.htm)
+- [在美遇害的中国公民梁杰财已获捐 630 多万美元，杨紫琼吴彦祖相继发声，怎么看待海外华人的集体声援？](http://www.daogukj.com/9979795)
+- [A股收评：创业板指缩量跌超1%](http://www.play.hengshemaoyi.cn/kongbu/1433199.htm)
+- [中国游客赴越人次反超泰国](http://www.movie.hkepx.cn/xiju/7129841.htm)
+- [大连一公交雪天打滑，司机指挥全车人一起蹦让车往前出溜，为什么这样会有用？除了全车蹦迪还有其它好办法吗？](http://www.play.hengshemaoyi.cn/xiju/9779871.htm)
+- [农村自建房已经进化到这种程度了吗](http://www.play.hengshemaoyi.cn/kongbu/0816683.htm)
+- [向“新”转型 为世界提供发展新范式](http://www.movie.hkepx.cn/movie/2013477.htm)
+- [如何看待微软AI CEO 表示「我们是故意落后OpenAI和Anthropic的」？](http://www.play.hengshemaoyi.cn/xiju/7205858.htm)
+- [苹果App Store崩了](http://www.play.hengshemaoyi.cn/kongbu/7066491.htm)
+- [两张相隔30年的照片让人绷不住了](http://www.movie.hkepx.cn/movie/8012853.htm)
+- [《癫佬外传2》季终【AI全民制作人】](http://www.daogukj.com/6669739)
+- [长剧营销已死](http://www.play.hengshemaoyi.cn/xiju/7115036.htm)
+- [多部门介入调查顺丰货到付款乱象](http://www.movie.hkepx.cn/xiju/8116216.htm)
+- [毕马威报告估算国内不良资产已超10万亿元，且出现了「银行不愿贱卖、AMC不敢高买」的僵局，如何解读？](http://www.play.hengshemaoyi.cn/xiju/4734993.htm)
+- [黄金饰品价格四年多首次转降](http://www.daogukj.com/lwpbikmi/)
+- [27岁女医师失联多日](http://www.movie.hkepx.cn/movie/6992838.htm)
+- [AI 带来的巨大效率红利，在 2026 年都流向了谁？](http://www.movie.hkepx.cn/xiju/0832634.htm)
+- [如何看待谷爱凌声援梁杰财，称这是一起令人憎恶的暴力行径？](http://www.play.hengshemaoyi.cn/kongbu/7290198.htm)
+- [妈妈辅导儿子做作业双双崩溃](http://www.daogukj.com/jolmznpt/)
+- [流浪地球3发布首支片段](http://www.play.hengshemaoyi.cn/xiju/2833298.htm)
 
 </details>
 
 ## 原始来源
 
-- [天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）](https://b23.tv/BV1XRCFzmEkj)
+- [“178厘米儿子不满14岁还得挂儿科”](https://www.baidu.com/s?wd=%E2%80%9C178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: c1ed80626293dda4a45d -->
+<!-- content-fingerprint: a9e4acd50fdd97baf65b -->
