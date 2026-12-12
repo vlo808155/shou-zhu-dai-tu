@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 中央决定明年继续提高养老金，具体将如何施行？对农村居民养老将产生哪些影响？
+# 尸潮将至｜《喋血复仇2》首曝PV
 
-> 来源：知乎热榜 · 排名：第 8 位 · 热度：164 万热度 · 分类：问答 · 更新：2026-12-12T04:34:50+08:00
+> 来源：哔哩哔哩热门 · 排名：第 8 位 · 热度：4550166 · 分类：单机游戏 · 更新：2026-12-12T18:43:49+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“中央决定明年继续提高养老金，具体将如何施行？对农村居民养老将产生哪些影响？”位列第 8 位，公开热度指标为 164 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“尸潮将至｜《喋血复仇2》首曝PV”位列第 8 位，公开热度指标为 4550166，榜单分类为“单机游戏”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：中央经济工作会议明确，明年继续提高城乡居民和退休人员养老金。在实施扩大内需战略的大背景下，上调养老金不仅是提升老年人的民生保障水平，也是提振消费的加力之举。 12月9日至10日，中央经济工作会议在北京举行。会议在部署明年民生保障工作时提出，适当提高城乡居民基础养老金和退休人员基本养老金，年底前向几类困难群众发放一次性生活补助。 近年来，社会各界非常关注农民养老金水平，纷纷呼吁尽快提高农民养老金。城乡居民养老金从2024年至2026年连续三年每年固定涨20元，投入力度明显加大，今年城乡居民基础养老金月最低标准为163元。按照中央经济工作会议的安排，明年仍将
+来源公开摘要显示：《喋血复仇 2》将于2027 年 5 月 27 日正式上线！ 大崩塌已过 15 年，人类终于打响反击。清道夫冲在最前，直面不断变异、四处肆虐的恶魔蠕虫。 你将成为航母基地「希望号」上的一名新晋清道夫，这艘核动力航空母舰是清道夫们的家。打造你的专属清道夫，搭配专属于你的装备，用千变万化的战斗技巧挡下尸潮——从灾变者手中，把世界夺回来。 即刻前往Steam，搜索“喋血复仇2”并加入愿望单，2027 年 5 月 27 日正式上线我们将第一时间通知你。 我们无比高兴能够重装上阵，已经等不及和你并肩出击，一
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `单机游戏`
 
 ## 相关热点
 
-- [这天气德爷跟贝爷来了也得喊爸爸](yi-jian-shuang-diao.md)
-- [女子衣服被高铁门夹住遭拖行](shou-zhu-dai-tu.md)
-- [声生不息全员串许飞](wang-mei-zhi-ke.md)
-- [女子衣服被车门夹住遭高铁拖行](wen-ji-qi-wu.md)
+- [四大平台 付费AI短剧](yi-jian-shuang-diao.md)
+- [甲亢哥 史上最强闯中态度](shou-zhu-dai-tu.md)
+- [六级作文 没看懂](wang-mei-zhi-ke.md)
+- [张本美和：世界第三与自身实力不符](wen-ji-qi-wu.md)
 
 ## 站内推荐
 
-- [山东阳谷供暖延误超20天，十余万居民受影响，为何迟迟未能供暖？目前当地情况怎么样？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/jiu-niu-yi-mao.md)
-- [女子雨夜驾车在高速上逆行近 50 公里，车速飙至 136 km/h，最终获刑三年，如何从法律角度解读？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wan-bi-gui-zhao.md)
-- [大厂新年礼盒被员工低价转卖，为什么公司和员工对「好福利」的理解不同？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/jing-gong-zhi-niao.md)
-- [【25分钟速通四六级】听读写译⚡️抢分焚决⚡️](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wen-gu-zhi-xin.md)
-- [当寄生虫控制身体，别让妈妈发现你的异常！](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/du-ju-hui-yan.md)
+- [如何看待电影《狂徒末路》伪造公章、违规调用警力，公安部新闻传媒中心严正声明？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/jiu-niu-yi-mao.md)
+- [12月12日12点！《流放之路：降临》1.0正式版永久免费](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wan-bi-gui-zhao.md)
+- [【纪录片】守护解放西·传承季 第4集 角落的微痕](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/jing-gong-zhi-niao.md)
+- [《崩坏：星穹铁道》无名太空狂想：「流萤•末光」](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wen-gu-zhi-xin.md)
+- [《崩坏：星穹铁道》无名底片PV：「终点站：第1场」](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/du-ju-hui-yan.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [吴克群回应被台当局扬言处罚](http://www.daogukj.com/fudrdubx/)
-- [女子衣服被车门夹住遭高铁拖行](http://www.daogukj.com/jnybznkv/)
-- [Anthropic 内部模型 Model 7 能自主研发 AI，官方上调灾难性风险评估，这意味着什么？](http://www.daogukj.com/4844384)
-- [《崩坏：星穹铁道》无名底片PV：「终点站：第1场」](http://www.daogukj.com/sgrsjaxr/)
-- [【oc/手书】【譬如我】生日作](http://www.play.hengshemaoyi.cn/xiju/2709685.htm)
-- [吒宝说suk被素质课开除](http://www.daogukj.com/2157977)
-- [国际金价下跌水贝为何人满为患](http://www.play.hengshemaoyi.cn/kongbu/7420321.htm)
-- [梁杰财案 15 岁嫌犯所受指控降格为袭击未遂，依据是什么？怎样从法律角度解读？](http://www.movie.hkepx.cn/xiju/8620011.htm)
-- [女子衣服被高铁门夹住遭拖行](http://www.play.hengshemaoyi.cn/kongbu/8118071.htm)
-- [【考前一晚速通四六级】蒙题技巧、抢分秘诀](http://www.daogukj.com/ybylltrh/)
-- [如何评价高市早苗被《福布斯》评为「全球最具影响力女性」榜首，却被日媒和日本网友群嘲？](http://www.play.hengshemaoyi.cn/xiju/7207629.htm)
-- [《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」前瞻特别节目](http://www.play.hengshemaoyi.cn/xiju/8320007.htm)
-- [奶茶店出苹果糖引争议](http://www.play.hengshemaoyi.cn/kongbu/8567673.htm)
-- [评论员：普京恨透了欧洲那股优越感](http://www.movie.hkepx.cn/xiju/6034585.htm)
-- [G20迈阿密峰会邀请名单的“门道”](http://www.movie.hkepx.cn/xiju/6364290.htm)
-- [张萌中了肝吸虫连续发烧2周](http://www.movie.hkepx.cn/xiju/0846089.htm)
-- [《 结 婚 》](http://www.daogukj.com/1651835)
-- [很少发烧的人是免疫力好还是差](http://www.daogukj.com/amghneqm/)
-- [国家为何再次强调生育支持](http://www.movie.hkepx.cn/xiju/4371729.htm)
-- [王菲谢霆锋一起从香港返京](http://www.daogukj.com/gzlhbupb/)
-- [“如果不帮 他妈妈会很难过吧”](http://www.daogukj.com/dhxrjyno/)
-- [中方回应“特朗普已就梁杰财案沟通”](http://www.play.hengshemaoyi.cn/kongbu/0642618.htm)
-- [张萌吃鱼生感染肝吸虫](http://www.play.hengshemaoyi.cn/xiju/9001524.htm)
-- [【25分钟速通四六级】听读写译⚡️抢分焚决⚡️](http://www.movie.hkepx.cn/xiju/9522798.htm)
-- [【独家】《镇魂街 第五季》第1集 王国行动【12月国创】](http://www.play.hengshemaoyi.cn/xiju/7270146.htm)
-- [“乌鲁木齐停车费无上限”不实](http://www.movie.hkepx.cn/xiju/6713581.htm)
-- [网友喊话茶百道下架苹果糖](http://www.movie.hkepx.cn/xiju/1107922.htm)
-- [中方回应普京最新涉华表态](http://www.play.hengshemaoyi.cn/kongbu/1709616.htm)
-- [闪婚后丈夫发现妻子患精神分裂症](http://www.daogukj.com/1746327)
-- [梁杰财案13岁嫌疑人首次发声](http://www.movie.hkepx.cn/xiju/9443648.htm)
-- [闲鱼拼多多月入六万](http://www.movie.hkepx.cn/movie/6311095.htm)
-- [“新疆乌鲁木齐停车费无上限”不实](http://www.play.hengshemaoyi.cn/xiju/1238840.htm)
-- [中餐82项申遗里广东只有4项入选，粤菜在这波申遗里为什么掉队了？](http://www.daogukj.com/5649815)
-- [零门槛看懂《复联5》！两万字讲透《复联4》后33部影视剧！进影院前必看！](http://www.movie.hkepx.cn/movie/6082292.htm)
-- [肝吸虫病常被误认为肠胃不适](http://www.daogukj.com/7096702)
-- [女子雨夜驾车在高速上逆行近 50 公里，车速飙至 136 km/h，最终获刑三年，如何从法律角度解读？](http://www.movie.hkepx.cn/xiju/6645727.htm)
-- [这天气德爷跟贝爷来了也得喊爸爸](http://www.play.hengshemaoyi.cn/xiju/6625835.htm)
-- [幼儿园要招2岁娃了](http://www.daogukj.com/qkznereg/)
-- [实拍白内障手术，医生在你的眼球里做了什么？](http://www.movie.hkepx.cn/xiju/8695048.htm)
-- [床单一周不换已经脏到位了](http://www.play.hengshemaoyi.cn/xiju/6994271.htm)
-- [尸潮将至｜《喋血复仇2》首曝PV](http://www.play.hengshemaoyi.cn/kongbu/9150882.htm)
-- [以色列新总理称战争目标尚未实现](http://www.movie.hkepx.cn/xiju/4430995.htm)
-- [异种危机，死亡潜伏 |《穿越火线：潜伏》 TGA 宣传视频](http://www.play.hengshemaoyi.cn/xiju/0984127.htm)
-- [什么是肝吸虫](http://www.play.hengshemaoyi.cn/kongbu/0936148.htm)
-- [王晓东被“双开” 湖北省委表态](http://www.movie.hkepx.cn/xiju/8400822.htm)
-- [谁能不爱这个“胖妞”](http://www.daogukj.com/ogibyscz/)
-- [沙特1万亿美元对美投资承诺恐落空](http://www.daogukj.com/1532292)
-- [娄底南站一女子衣服被夹遭高铁拖行](http://www.movie.hkepx.cn/xiju/9678115.htm)
-- [特朗普就梁杰财案致电中方](http://www.movie.hkepx.cn/movie/0181516.htm)
-- [OpenAI在中国内地首设子公司](http://www.movie.hkepx.cn/movie/7964895.htm)
+- [六级作文](http://www.daogukj.com/fudrdubx/)
+- [张本美和：世界第三与自身实力不符](http://www.daogukj.com/jnybznkv/)
+- [《无礼治无理》1-4合集【AI月月抢位赛】](http://www.daogukj.com/4844384)
+- [《白银之城》角色PV - 灰姑娘：灰烬的童话](http://www.daogukj.com/sgrsjaxr/)
+- [【独家】《凡人修仙传之慕兰之战》第28集【总第204集】](http://www.play.hengshemaoyi.cn/xiju/2709685.htm)
+- [马斯克发Wow成网络热梗](http://www.daogukj.com/2157977)
+- [邵永灵：日本扩军没钱国内民众买单](http://www.play.hengshemaoyi.cn/kongbu/7420321.htm)
+- [太有感觉辣！忍不住画了下来暂不考虑接稿^_^](http://www.movie.hkepx.cn/xiju/8620011.htm)
+- [甲亢哥 史上最强闯中态度](http://www.play.hengshemaoyi.cn/kongbu/8118071.htm)
+- [国家医保局：追回医保基金312亿元](http://www.daogukj.com/ybylltrh/)
+- [凡人修仙传动漫204集观众满意吗？](http://www.play.hengshemaoyi.cn/xiju/7207629.htm)
+- [英伟达复产 RTX3070Ti 显卡仅限中国大陆销售，该卡值得消费者入手吗？](http://www.play.hengshemaoyi.cn/xiju/8320007.htm)
+- [现发4不收官](http://www.play.hengshemaoyi.cn/kongbu/8567673.htm)
+- [珠海航展飞行员帅气登场走路带风](http://www.movie.hkepx.cn/xiju/6034585.htm)
+- [其实冷冻也可以杀菌为什么大家都在喝高温杀菌的水，很少有人喝冷冻杀菌的水？](http://www.movie.hkepx.cn/xiju/6364290.htm)
+- [塞尔维亚爆炸已有700人受伤](http://www.movie.hkepx.cn/xiju/0846089.htm)
+- [博主撞脸迪丽热巴火出圈](http://www.daogukj.com/1651835)
+- [国家电网将重新组织电工类招考](http://www.daogukj.com/amghneqm/)
+- [日本 25 岁自卫队员参加模拟被俘拷打私训后死亡，暴露出自卫队哪些监管漏洞？](http://www.movie.hkepx.cn/xiju/4371729.htm)
+- [英语六级题目 阿黛尔](http://www.daogukj.com/gzlhbupb/)
+- [空军军乐团奏响《射雕英雄传》主题曲](http://www.daogukj.com/dhxrjyno/)
+- [金价60多年来罕见大跌](http://www.play.hengshemaoyi.cn/kongbu/0642618.htm)
+- [网友晒雪景鹅毛大雪具象化了](http://www.play.hengshemaoyi.cn/xiju/9001524.htm)
+- [《崩坏：星穹铁道》无名太空狂想：「流萤•末光」](http://www.movie.hkepx.cn/xiju/9522798.htm)
+- [不是武峰不给面子](http://www.play.hengshemaoyi.cn/xiju/7270146.htm)
+- [各地街头苹果糖悄然走红，改良传统糖葫芦痛点且适合拍照出片，你觉得这种网红甜品能火多久？](http://www.movie.hkepx.cn/xiju/6713581.htm)
+- [六级](http://www.movie.hkepx.cn/xiju/1107922.htm)
+- [塞尔维亚首都郊区多次爆炸](http://www.play.hengshemaoyi.cn/kongbu/1709616.htm)
+- [六级答案](http://www.daogukj.com/1746327)
+- [霍启山娜然大婚](http://www.movie.hkepx.cn/xiju/9443648.htm)
+- [人血白蛋白能增强免疫力？假的](http://www.movie.hkepx.cn/movie/6311095.htm)
+- [霍启山娜然婚礼](http://www.play.hengshemaoyi.cn/xiju/1238840.htm)
+- [蔚来交出史上最好看的季报反而遭遇股价暴跌，背后原因是什么？](http://www.daogukj.com/5649815)
+- [人血白蛋白能增强免疫力？不实](http://www.movie.hkepx.cn/movie/6082292.htm)
+- [湖南局地将迎暴雪](http://www.daogukj.com/7096702)
+- [12月12日12点！《流放之路：降临》1.0正式版永久免费](http://www.movie.hkepx.cn/xiju/6645727.htm)
+- [四大平台 付费AI短剧](http://www.play.hengshemaoyi.cn/xiju/6625835.htm)
+- [黑人画家在纽约街头画整墙梁杰财](http://www.daogukj.com/qkznereg/)
+- [《命运扳机》双生测试现已正式开启！](http://www.movie.hkepx.cn/xiju/8695048.htm)
+- [珠海华发债务逾期后，信用债市场出现多年来最大规模抛售，投资者为何担忧风险蔓延？](http://www.play.hengshemaoyi.cn/xiju/6994271.htm)
+- [在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】](http://www.play.hengshemaoyi.cn/kongbu/9150882.htm)
+- [王俊凯跨年场](http://www.movie.hkepx.cn/xiju/4430995.htm)
+- [你是我带过最差的一届……](http://www.play.hengshemaoyi.cn/xiju/0984127.htm)
+- [白玉兰视帝预测](http://www.play.hengshemaoyi.cn/kongbu/0936148.htm)
+- [何超琼等人现身霍启山娜然婚礼](http://www.movie.hkepx.cn/xiju/8400822.htm)
+- [电影《狂徒末路》剧组违规调用警力](http://www.daogukj.com/ogibyscz/)
+- [美国116岁老妇成在世最长寿老人](http://www.daogukj.com/1532292)
+- [霍启刚为霍启山娜然婚礼迎宾](http://www.movie.hkepx.cn/xiju/9678115.htm)
+- [六级段落匹配](http://www.movie.hkepx.cn/movie/0181516.htm)
+- [国家电网报案](http://www.movie.hkepx.cn/movie/7964895.htm)
 
 </details>
 
 ## 原始来源
 
-- [中央决定明年继续提高养老金，具体将如何施行？对农村居民养老将产生哪些影响？](https://www.zhihu.com/question/2114655610922914531)
+- [尸潮将至｜《喋血复仇2》首曝PV](https://b23.tv/BV16PCiztEJM)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 7da0c74ca17b53d13049 -->
+<!-- content-fingerprint: 5f872ef9252942c32e5f -->
