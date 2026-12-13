@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 假如你一天只需要睡1分钟，会怎样？
+# 医保不再为价高药多付费
 
-> 来源：哔哩哔哩热门 · 排名：第 5 位 · 热度：2566996 · 分类：综合 · 更新：2026-12-13T10:24:27+08:00
+> 来源：百度热搜 · 排名：第 5 位 · 热度：7328443 · 更新：2026-12-14T00:29:56+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“假如你一天只需要睡1分钟，会怎样？”位列第 5 位，公开热度指标为 2566996，榜单分类为“综合”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“医保不再为价高药多付费”位列第 5 位，公开热度指标为 7328443。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：每天睡1分钟就睡饱，你比别人多出7小时59分。第一晚把短视频刷到了底；期末周只有你没有黑眼圈；打游戏24小时在线，被当成工作室封了号。毕业后你一天打五份工：凌晨4点早餐店，白天送外卖、打零工，晚上开网约车，别人睡觉的时候去菜市场卸货，一个月挣到普通打工人的三倍多。后来你出了名，也遇见了她。直到那天凌晨3点40分，整栋楼只有你醒着。 收入按公开报道里的时薪估算。 背景音乐：Flash Funk（英雄联盟 / Marshmello）
+来源公开摘要显示：近日，国家医保局明确用5年实现集采药医保支付标准落地。核心为‌同通用名同标准支付‌，实行‌定额报销‌，不再为‌高价药‌多付费，超基准线由个人承担。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `综合`
+`百度热搜` `实时热搜` `热点资讯`
 
 ## 相关热点
 
-- [全球有记录最长寿老人离世 享年117岁](bei-shui-yi-zhan.md)
-- [南京下半旗](zhi-shang-tan-bing.md)
-- [手机店老板为何不建议买新千元机](wei-wei-jiu-zhao.md)
-- [南京大屠杀惨案 89 周年，12 月 13 日是国家公祭日，我们该如何铭记这段历史？](wan-bi-gui-zhao.md)
+- [现在就出发](bei-shui-yi-zhan.md)
+- [豪车集体大降价](zhi-shang-tan-bing.md)
+- [专家称2027年或成史上最热一年，背后的成因是什么？影响大吗？](wei-wei-jiu-zhao.md)
+- [为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕](wan-bi-gui-zhao.md)
 
 ## 站内推荐
 
-- [【独家】《凡人修仙传之慕兰之战》第28集【总第204集】](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shan-qing-shui-xiu.md)
-- [大肥鱼适合做女朋友吗？（5）](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/ru-huo-ru-tu.md)
-- [在这个小镇上，每个人都玩战争雷霆......](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/chao-san-mu-si.md)
-- [霍启山娜然听到霍启刚催生的反应](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jiao-ta-shi-di.md)
-- [马光远问90%以上散户为何进股市](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/miao-bi-sheng-hua.md)
+- [8省区部分地区有大到暴雪](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shan-qing-shui-xiu.md)
+- [“我是人民警察 不会害你”](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/ru-huo-ru-tu.md)
+- [用GPT-6.3Astra做文旅宣传片](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/chao-san-mu-si.md)
+- [游客冒雪爬老君山冰美式越喝冰越多](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jiao-ta-shi-di.md)
+- [景区回应演员大雪中跳水](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/miao-bi-sheng-hua.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [非洲的资源富国，还能越挖越穷？【东非07丨莫桑比克】](http://www.daogukj.com/1823488)
-- [小狼舔铁管舌头被冻住](http://www.play.hengshemaoyi.cn/xiju/5320894.htm)
-- [网上有不少人把 Levent 捧到了和高斯、黎曼等顶级数学家一样的历史地位，如何看待这类观点？](http://www.movie.hkepx.cn/xiju/9086289.htm)
-- [塞尔维亚全国哀悼三天](http://www.daogukj.com/cskdtjca/)
-- [全球有记录最长寿老人离世 享年117岁](http://www.movie.hkepx.cn/movie/5197885.htm)
-- [许飞 厉娜](http://www.daogukj.com/9392657)
-- [南京！南京！南京！](http://www.movie.hkepx.cn/movie/8565414.htm)
-- [如何看待2026最新自然指数排名，吉林大学位列全球第15？这个榜单的含金量到底如何？](http://www.daogukj.com/6051164)
-- [人血白蛋白能增强免疫力？假的](http://www.daogukj.com/6679975)
-- [《最后の晚餐》](http://www.daogukj.com/2695648)
-- [小米SU7智驾变道撞车 门店回应](http://www.play.hengshemaoyi.cn/xiju/3099726.htm)
-- [李家超现身霍启山婚礼酒会](http://www.movie.hkepx.cn/movie/7889816.htm)
-- [梁靖崑0比3不敌莫什科夫](http://www.play.hengshemaoyi.cn/xiju/3571483.htm)
-- [霍启山娜然接吻霍启刚郭晶晶表情](http://www.play.hengshemaoyi.cn/kongbu/9465250.htm)
-- [河南暴雪预警拉响](http://www.movie.hkepx.cn/xiju/2970345.htm)
-- [如何看待华为昇腾UBL128与某竞品（疑似为英伟达NVL72）的推理效率差距？](http://www.daogukj.com/7120405)
-- [娜然向郭晶晶夫妇敬茶](http://www.play.hengshemaoyi.cn/xiju/4113560.htm)
-- [南京大屠杀惨案 89 周年，12 月 13 日是国家公祭日，我们该如何铭记这段历史？](http://www.daogukj.com/jzelussd/)
-- [我逃离了全世界最恐怖的监狱](http://www.daogukj.com/ajlcnxcx/)
-- [玉皇顶冰封如玉犹如天庭](http://www.daogukj.com/0152970)
-- [霍家三个不同国籍的儿媳同框](http://www.movie.hkepx.cn/movie/9056597.htm)
-- [GPT6.3用5分钟搓出王者荣耀](http://www.play.hengshemaoyi.cn/xiju/9731004.htm)
-- [南京大屠杀](http://www.movie.hkepx.cn/xiju/1868267.htm)
-- [为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕](http://www.play.hengshemaoyi.cn/xiju/1299773.htm)
-- [如何看待一韩国用户因与 Claude 对话时扬言炸Anthropic总部，被FBI 通知韩国警方出动？](http://www.daogukj.com/onyieegy/)
-- [王楚钦回应与孙颖莎配合默契](http://www.play.hengshemaoyi.cn/xiju/0532528.htm)
-- [姐，我们不偷油，有热水吗？【AI整活放映厅】](http://www.movie.hkepx.cn/movie/0256063.htm)
-- [霍启刚致辞郭晶晶帮拿酒杯](http://www.movie.hkepx.cn/movie/9918247.htm)
-- [和学生互扇巴掌老师再发声](http://www.movie.hkepx.cn/movie/8593083.htm)
-- [南京为30余万遇难同胞下半旗](http://www.movie.hkepx.cn/movie/0122390.htm)
-- [“南京大屠杀”正在日本消失](http://www.movie.hkepx.cn/movie/7943713.htm)
-- [国际油价跳水，单日跌超 7%，受哪些因素影响？哪些信息值得关注？](http://www.play.hengshemaoyi.cn/kongbu/5001053.htm)
-- [国家公祭日](http://www.daogukj.com/qcrvnclj/)
-- [WTT香港总决赛混双决赛，孙颖莎/王楚钦3-1林昀儒/郑怡静，首夺总决赛混双冠军，如何评价本场比赛？](http://www.daogukj.com/hwjdrvyl/)
-- [谁把孩子生在巅峰](http://www.movie.hkepx.cn/xiju/3504908.htm)
-- [民航局公开征求意见，拟禁止在飞机上使用充电宝，如何看待这项调整？安全和出行便利该如何平衡？](http://www.daogukj.com/lfqwqkoe/)
-- [消费者称小米SU7智驾实线变道撞车，且碰撞前无任何接管提醒，门店称已上报厂家，哪些信息值得关注？](http://www.daogukj.com/6505376)
-- [第十三个南京大屠杀死难者国家公祭日，请留一分钟](http://www.daogukj.com/mdqmkfar/)
-- [我用10000张卡纸，做星月夜](http://www.play.hengshemaoyi.cn/kongbu/2415448.htm)
-- [只要800块的拯救者无极游戏平板？](http://www.movie.hkepx.cn/xiju/3998678.htm)
-- [45岁男子在公厕去世65小时后被发现](http://www.movie.hkepx.cn/movie/6743699.htm)
-- [培育和激发内需潜力，我们有底气](http://www.daogukj.com/xgmimokd/)
-- [王嘉尔演唱会取消粉丝现状](http://www.play.hengshemaoyi.cn/xiju/7200927.htm)
-- [苏州凭什么一年之内连跨两个万亿台阶](http://www.daogukj.com/0557862)
-- [铁路畅行积分不会12月31日统一清零](http://www.play.hengshemaoyi.cn/kongbu/0604765.htm)
-- [AI影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？](http://www.movie.hkepx.cn/movie/8247300.htm)
-- [这种bug是属于人类的艺术品！把所有人都骗过了的bug？！](http://www.daogukj.com/jcieinjo/)
-- [《猫咪代码解析》](http://www.daogukj.com/1895577)
-- [王楚钦孙颖莎颁奖笑料不断](http://www.play.hengshemaoyi.cn/kongbu/4995743.htm)
-- [国家公祭日：铭记历史 砥砺前行](http://www.play.hengshemaoyi.cn/xiju/5777989.htm)
+- [一个人劝另一个人大度、控制一下情绪，但相同性质的事情发生在自己身上，为什么他就情绪失控，也不大度了？](http://www.daogukj.com/1823488)
+- [第十三个南京大屠杀死难者国家公祭日，请留一分钟](http://www.play.hengshemaoyi.cn/xiju/5320894.htm)
+- [哈尔滨大雪人“更胖了”](http://www.movie.hkepx.cn/xiju/9086289.htm)
+- [孙颖莎夺WTT总决赛女单冠军](http://www.daogukj.com/cskdtjca/)
+- [现在就出发](http://www.movie.hkepx.cn/movie/5197885.htm)
+- [坐飞机带充电宝要求再升级](http://www.daogukj.com/9392657)
+- [青稚PEL第一且唯一二连FMVP](http://www.movie.hkepx.cn/movie/8565414.htm)
+- [陈雨菲领奖时奖金支票不慎滑落](http://www.daogukj.com/6051164)
+- [为什么AI没有帮助游戏像短剧一样爆发？](http://www.daogukj.com/6679975)
+- [名侦探柯南结局是否会烂尾？](http://www.daogukj.com/2695648)
+- [财政部：将适当提高养老金](http://www.play.hengshemaoyi.cn/xiju/3099726.htm)
+- [金晨综艺效果口碑](http://www.movie.hkepx.cn/movie/7889816.htm)
+- [专家提醒这类人最好滴酒不沾](http://www.play.hengshemaoyi.cn/xiju/3571483.htm)
+- [全麻一次记忆力退三年？真相来了](http://www.play.hengshemaoyi.cn/kongbu/9465250.htm)
+- [‌怎样看待蔚来致歉「承认投诉比亚迪漠河充电测试视频属误判‌，系第三方信息分析人员错误预判所致」？](http://www.movie.hkepx.cn/xiju/2970345.htm)
+- [小作文题目看不懂咋办？](http://www.daogukj.com/7120405)
+- [考研政治抄材料（2小时速成大题）](http://www.play.hengshemaoyi.cn/xiju/4113560.htm)
+- [为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕](http://www.daogukj.com/jzelussd/)
+- [60秒看G20峰会举办地迈阿密](http://www.daogukj.com/ajlcnxcx/)
+- [孙颖莎王艺迪握手都笑了](http://www.daogukj.com/0152970)
+- [糕点面包告别重油重糖](http://www.movie.hkepx.cn/movie/9056597.htm)
+- [中国航空航天持续突破](http://www.play.hengshemaoyi.cn/xiju/9731004.htm)
+- [马尔代夫遭遇150年来首个气旋风暴](http://www.movie.hkepx.cn/xiju/1868267.htm)
+- [《癫佬外传2》一口气纯享版【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/1299773.htm)
+- [尔朱荣一生英明神武，为什么却对自己手上的傀儡元子攸毫无防备，被元子攸成功杀害？](http://www.daogukj.com/onyieegy/)
+- [第一个反对苹果糖的是天使吧](http://www.play.hengshemaoyi.cn/xiju/0532528.htm)
+- [OpenAI连发12篇重大数学猜想研究手稿，涉及Claude未公开证明的ABC猜想，怎样看待双方竞争？](http://www.movie.hkepx.cn/movie/0256063.htm)
+- [特朗普施压降息美联储为何不为所动](http://www.movie.hkepx.cn/movie/9918247.htm)
+- [波司登营销部年终奖要没了](http://www.movie.hkepx.cn/movie/8593083.htm)
+- [中央定调2027年继续「国补」，专家建议将家政、养老、文旅纳入补贴范围，补贴范围和力度可能有哪些变化？](http://www.movie.hkepx.cn/movie/0122390.htm)
+- [女生从170斤减到100斤](http://www.movie.hkepx.cn/movie/7943713.htm)
+- [中国航展展期内签订合作协议2980亿元](http://www.play.hengshemaoyi.cn/kongbu/5001053.htm)
+- [2026最具幸福感城市发布](http://www.daogukj.com/qcrvnclj/)
+- [山东邹城市发生3.3级地震](http://www.daogukj.com/hwjdrvyl/)
+- [孙颖莎夺冠](http://www.movie.hkepx.cn/xiju/3504908.htm)
+- [悟空：我留下的证据](http://www.daogukj.com/lfqwqkoe/)
+- [如何造假一件国宝？](http://www.daogukj.com/6505376)
+- [被嫌弃的番茄的一生：它到底背过多少黑锅？](http://www.daogukj.com/mdqmkfar/)
+- [车企在发布会上有些营销话术明显就是夸大事实，为什么还有消费者去相信呢？](http://www.play.hengshemaoyi.cn/kongbu/2415448.htm)
+- [孙颖莎4比3王艺迪夺得女单冠军](http://www.movie.hkepx.cn/xiju/3998678.htm)
+- [一首“睡觉诗”登上省级期刊引争议](http://www.movie.hkepx.cn/movie/6743699.htm)
+- [徐直军表示华为终端明后年可能遇到困难，背后的原因是什么？将如何应对？](http://www.daogukj.com/xgmimokd/)
+- [日本相机在中国卖不动了](http://www.play.hengshemaoyi.cn/xiju/7200927.htm)
+- [人民日报评师生互扇耳光辞退教师](http://www.daogukj.com/0557862)
+- [曝娜然婚纱价格一万多](http://www.play.hengshemaoyi.cn/kongbu/0604765.htm)
+- [【白银之城】公测必看！零基础全方位教学！抽卡价格＋战斗机制＋角色养成＋装备养成＋每日周常 入坑攻略 新手必看](http://www.movie.hkepx.cn/movie/8247300.htm)
+- [徐庶的能力到底如何，他为什么不回刘备身边？](http://www.daogukj.com/jcieinjo/)
+- [“小时候的抽象行为，你还记得几条？”](http://www.daogukj.com/1895577)
+- [山区支教老师早6晚12给学生加餐的一天!看着孩子们大口吃饭、笑容灿烂，这就是我努力的意义吧。](http://www.play.hengshemaoyi.cn/kongbu/4995743.htm)
+- [特朗普：将为G20与会政要举行晚宴](http://www.play.hengshemaoyi.cn/xiju/5777989.htm)
 
 </details>
 
 ## 原始来源
 
-- [假如你一天只需要睡1分钟，会怎样？](https://b23.tv/BV1RoCLzhEJT)
+- [医保不再为价高药多付费](https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 8e42112a9aefc95aa7be -->
+<!-- content-fingerprint: 9dad88dfd6ef2521af6d -->
