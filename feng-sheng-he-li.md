@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 西安一小学家长群接龙驱逐 9 岁转校生，校方被判存在过错，为何会演变至此？哪些环节本可避免矛盾升级？
+# 武汉一公园请五十只「打工鸭」上岗，专吃福寿螺，园方呼吁游客切勿投喂以免鸭群偷懒，效果咋样？能吃干净吗？
 
-> 来源：知乎热榜 · 排名：第 7 位 · 热度：236 万热度 · 分类：问答 · 更新：2026-12-14T14:41:28+08:00
+> 来源：知乎热榜 · 排名：第 7 位 · 热度：205 万热度 · 分类：问答 · 更新：2026-12-15T10:51:50+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“西安一小学家长群接龙驱逐 9 岁转校生，校方被判存在过错，为何会演变至此？哪些环节本可避免矛盾升级？”位列第 7 位，公开热度指标为 236 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“武汉一公园请五十只「打工鸭」上岗，专吃福寿螺，园方呼吁游客切勿投喂以免鸭群偷懒，效果咋样？能吃干净吗？”位列第 7 位，公开热度指标为 205 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：2025年4月28日，西安市一小学B班的体育课上，学生鹿某（化名）踩伤了同学赫某（化名）手指，事后赫某被诊断为指骨骨折。但在后续费用的垫付上，鹿某母亲张女士和赫某母亲杜女士迟迟未能协商一致。这件原本可通过诉讼解决的民事纠纷，却走向失控。杜女士的报警让班主任正常上课节奏被打断，其他家长对此不满，进而引发对杜女士的排斥。 去年5月19日，B班超过30名家长联合签署了一份《关于XX小学某班校园暴力问题的申诉书》，称赫某多次暴力本班同学，扰乱班级秩序，学校和老师解决无果之后仍频繁发生，因此要求教育部门对赫某开除或者转学，否则将全体罢课。在学校的斡旋下，同年赫某转
+来源公开摘要显示：在武汉青山区的江湾湿地公园和和平公园，一群特殊的“员工”正忙碌地穿梭于水面。它们不是普通的观赏鸭，而是公园专门引进的“生态卫士”——50只专治福寿螺的“打工鸭”。 经过连续两年的“打工”，这群鸭子已经取得了显著的成效。江湾湿地公园的福寿螺数量已得到有效控制，水质也明显改善。鸭子们忙碌的身影也成为公园的一道亮丽风景线，吸引不少游客前来观赏。 【1】公园引入“打工鸭”，成为控制福寿螺的“主力军” 12月9日，和平公园管理处工作人员王珂向九派新闻介绍，前几年，江湾湿地公园和和平公园陆续发现福寿螺踪迹，若不及时控制，可能引发水质恶化、本土物种减少等问题。经过研究
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [“福尔摩斯”会不会请神上身？【小约翰】](ru-huo-ru-tu.md)
-- [高市早苗抵美 现场“冷清”没红毯](yi-gu-zuo-qi.md)
-- [熊出没预告称熊大已死10年](yi-zi-qian-jin.md)
-- [伊万卡不考虑担任美驻联合国大使](yi-fan-feng-shun.md)
+- [《复联5》补课像坐牢？0门槛速通16部电影，15部剧集，让你无缝衔接新剧情！](ru-huo-ru-tu.md)
+- [两个最清澈的群体相遇了](yi-gu-zuo-qi.md)
+- [买车买首饰消费税新规来了](yi-zi-qian-jin.md)
+- [存款利率会重走1999年老路吗](yi-fan-feng-shun.md)
 
 ## 站内推荐
 
-- [如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
-- [画家李晨切土豆插画被质疑用 AI 创作，写实画风遭误认，手绘创作者该如何自证？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
-- [那些便宜的自助餐到底是靠什么赚钱的？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
-- [又一害惨中国小孩的“新型神器”，暴露出多少可怕的逆天家长](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
-- [糖丸的故事](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
+- [浙江老伯一晚喝下两瓶无糖可乐，因糖尿病酮症酸中毒进 ICU ，为何无糖可乐也会让血糖 「爆表」？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
+- [携带充电宝乘机新规征求意见，不只要求 3C 认证，还要符合新国标，新规将带来哪些影响？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
+- [如何评价 Deepseek V4.1-Flash-1214？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
+- [如何看待冯骥称当下最重要的社会问题是因AI握有越来越大权力的人，如何看待剩下的全体同胞?](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
+- [为何李逍遥武功会突然变得那么高？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [上周八“虎”被处理](http://www.play.hengshemaoyi.cn/xiju/6111090.htm)
-- [特朗普催泽连斯基“尽快议和”](http://www.daogukj.com/edzpadjo/)
-- [“原来十几年前的动画，就说过纯爱是无敌的！”](http://www.movie.hkepx.cn/xiju/6105250.htm)
-- [许飞没有想到厉娜的底色](http://www.play.hengshemaoyi.cn/kongbu/1070558.htm)
-- [甘肃雪中救出地震被困人员](http://www.play.hengshemaoyi.cn/kongbu/7084010.htm)
-- [悟空：我留下的证据](http://www.play.hengshemaoyi.cn/kongbu/6978620.htm)
-- [《异环》妮夏角色短片丨朋友](http://www.daogukj.com/ydopnvwq/)
-- [母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据？](http://www.daogukj.com/ikvvgoqn/)
-- [b 站 热 度 年 度 总 结 ★【年度套娃2026】](http://www.play.hengshemaoyi.cn/xiju/4780278.htm)
-- [燃油车为何成了车市里的“少数派”](http://www.play.hengshemaoyi.cn/kongbu/1667187.htm)
-- [日军曾给中国人喝氰化钾](http://www.daogukj.com/ruryuczo/)
-- [“福尔摩斯”会不会请神上身？【小约翰】](http://www.play.hengshemaoyi.cn/xiju/2905183.htm)
-- [基辅汽车爆炸致乌功勋将领死亡](http://www.play.hengshemaoyi.cn/xiju/5729760.htm)
-- [甘肃省委书记省长赶赴会宁地震灾区](http://www.play.hengshemaoyi.cn/kongbu/8964859.htm)
-- [《白银之城》公测PV | 破幕时刻](http://www.movie.hkepx.cn/xiju/2546414.htm)
-- [兰州大学发布紧急通知](http://www.movie.hkepx.cn/movie/4824208.htm)
-- [习近平对甘肃5.8级地震作重要指示](http://www.daogukj.com/9789170)
-- [GPT6.3复原圆明园](http://www.play.hengshemaoyi.cn/xiju/2235964.htm)
-- [那些便宜的自助餐到底是靠什么赚钱的？](http://www.play.hengshemaoyi.cn/kongbu/0944708.htm)
-- [古代没有自来水，百万人口的用水问题怎么解决？](http://www.daogukj.com/1702919)
-- [我的乐队不可能那么二次元！【AI全民制作人】](http://www.movie.hkepx.cn/xiju/7626642.htm)
-- [为什么本科生明明没接受过论文写作训练，却被要求写论文？](http://www.play.hengshemaoyi.cn/xiju/6504158.htm)
-- [特朗普迈阿密首个会晤对象是俄外长](http://www.play.hengshemaoyi.cn/kongbu/0276729.htm)
-- [骆驼祥子早餐是油条豆浆，为什么很多老人说他们八十年代才第一次吃上豆浆油条？](http://www.play.hengshemaoyi.cn/xiju/8604336.htm)
-- [被嫌弃的番茄的一生：它到底背过多少黑锅？](http://www.play.hengshemaoyi.cn/xiju/9791973.htm)
-- [甘肃地震救援最新情况](http://www.movie.hkepx.cn/movie/0865243.htm)
-- [2026豆瓣高分剧top](http://www.daogukj.com/2187991)
-- [会宁村民震后自发为救护车铲雪清路](http://www.daogukj.com/awimddvt/)
-- [现在就出发片头疑似抄袭田馥甄](http://www.movie.hkepx.cn/xiju/8479317.htm)
-- [怎么看GPT-6.2在GitHub三家大客户同期支出暴跌 95%，OpenAI紧急推出GPT-6.3？](http://www.daogukj.com/8710264)
-- [文班亚马绝杀超时](http://www.movie.hkepx.cn/xiju/7852987.htm)
-- [如何看待中科院官网撤下陈学思、徐红星两名院士的简历？](http://www.daogukj.com/9527639)
-- [向飞机扔硬币？是祸不是福](http://www.movie.hkepx.cn/xiju/5317341.htm)
-- [云初令](http://www.daogukj.com/rfjzvnft/)
-- [微信新功能上线 可方言转文字](http://www.play.hengshemaoyi.cn/kongbu/0835531.htm)
-- [中国囤的黄金 要世界第三了](http://www.play.hengshemaoyi.cn/kongbu/5783653.htm)
-- [甘肃地震已致61人遇难百余人受伤](http://www.movie.hkepx.cn/movie/2541017.htm)
-- [3年期5年期银行定期存款利率降了](http://www.daogukj.com/tdbkadsz/)
-- [李连江痛批「非升即走」是毁灭人才：为什么国内的预聘制变成了1个坑招20个人？](http://www.movie.hkepx.cn/movie/8640580.htm)
-- [12年花掉近 40 亿美元，贾跃亭宣布不再造车，转攻具身机器人，造车为何做不下去了？新赛道优势有多大？](http://www.daogukj.com/5453849)
-- [3年期和5年期银行定期存款利率降了](http://www.play.hengshemaoyi.cn/xiju/3894345.htm)
-- [Astra内容创作实测](http://www.daogukj.com/hayaidza/)
-- [会宁5.8级地震61遇难121伤](http://www.daogukj.com/ppbihxts/)
-- [一起看今天的G20峰会举办地](http://www.play.hengshemaoyi.cn/kongbu/7747218.htm)
-- [女子称在健身房锻炼时被直播](http://www.daogukj.com/8988221)
-- [为什么三国后期人才凋零？](http://www.play.hengshemaoyi.cn/xiju/0659400.htm)
-- [实测 GPT-6.3Astra 后不少用户称眩晕瘫坐，这款模型实际体验如何？](http://www.movie.hkepx.cn/xiju/3713545.htm)
-- [全球经济治理的中国答卷](http://www.play.hengshemaoyi.cn/xiju/1948140.htm)
-- [特朗普补充习近平专机抵达画面](http://www.movie.hkepx.cn/xiju/3130950.htm)
-- [2026的哪个瞬间，让你重新认识了世界，重新认识了自己？](http://www.movie.hkepx.cn/movie/0216360.htm)
+- [王楚钦发文请别着急](http://www.play.hengshemaoyi.cn/xiju/6111090.htm)
+- [特朗普送给G20领导人的礼物曝光](http://www.daogukj.com/edzpadjo/)
+- [怎么看谷歌 Antigravity 出现疯狂写入 SSD 的 Bug，用户发现累计写入 210 TB？](http://www.movie.hkepx.cn/xiju/6105250.htm)
+- [水均益：刘欢墓碑上8个字是亲笔笔迹](http://www.play.hengshemaoyi.cn/kongbu/1070558.htm)
+- [特朗普给莫迪展示白宫风舞厅](http://www.play.hengshemaoyi.cn/kongbu/7084010.htm)
+- [【勾指起誓】当我把同一套提示词分别交给gpt和claude做动画，谁更胜一筹？](http://www.play.hengshemaoyi.cn/kongbu/6978620.htm)
+- [【劳动消息018】咱妈喊你连休九天假！九天超长连假来了！](http://www.daogukj.com/ydopnvwq/)
+- [许飞：我身上流着中国人的血](http://www.daogukj.com/ikvvgoqn/)
+- [如何看待饶议科学重新解封，并发表隐形文字？](http://www.play.hengshemaoyi.cn/xiju/4780278.htm)
+- [吴彤拿病危通知单后暂停工作](http://www.play.hengshemaoyi.cn/kongbu/1667187.htm)
+- [早知道她能成为明星我就多冻她一会儿](http://www.daogukj.com/ruryuczo/)
+- [《复联5》补课像坐牢？0门槛速通16部电影，15部剧集，让你无缝衔接新剧情！](http://www.play.hengshemaoyi.cn/xiju/2905183.htm)
+- [巴菲特遗嘱曝光](http://www.play.hengshemaoyi.cn/xiju/5729760.htm)
+- [电影明天会更好官宣定档](http://www.play.hengshemaoyi.cn/kongbu/8964859.htm)
+- [来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。](http://www.movie.hkepx.cn/xiju/2546414.htm)
+- [甘肃会宁5.8级地震为何伤亡较重](http://www.movie.hkepx.cn/movie/4824208.htm)
+- [G20领导人晚宴特朗普亲自安排座次](http://www.daogukj.com/9789170)
+- [王菲发布新专辑](http://www.play.hengshemaoyi.cn/xiju/2235964.htm)
+- [如何评价 Deepseek V4.1-Flash-1214？](http://www.play.hengshemaoyi.cn/kongbu/0944708.htm)
+- [巴菲特巨额遗嘱细节曝光](http://www.daogukj.com/1702919)
+- [国模不会死，但开源模式必死，你们怎么看？](http://www.movie.hkepx.cn/xiju/7626642.htm)
+- [黑龙江伊春一单元门被厚霜覆盖](http://www.play.hengshemaoyi.cn/xiju/6504158.htm)
+- [普京：当总统期间仅一次“勃然大怒”](http://www.play.hengshemaoyi.cn/kongbu/0276729.htm)
+- [如何看待AI每次推出新模型都有人要眩晕瘫坐这种现象?](http://www.play.hengshemaoyi.cn/xiju/8604336.htm)
+- [美国新版甲状腺癌指南遭154位中国专家质疑，体检查出 1 厘米以下的可疑甲状腺结节，到底要不要做穿刺？](http://www.play.hengshemaoyi.cn/xiju/9791973.htm)
+- [从深圳打卡车直奔喀什，司机觉得我疯了？](http://www.movie.hkepx.cn/movie/0865243.htm)
+- [1.3万件中央救灾物资运抵灾区](http://www.daogukj.com/2187991)
+- [花花 第一章回国](http://www.daogukj.com/awimddvt/)
+- [微信公告：3名主播永久禁播](http://www.movie.hkepx.cn/xiju/8479317.htm)
+- [铁路畅行积分31日统一清零？不实](http://www.daogukj.com/8710264)
+- [现在就出发5 原班人马](http://www.movie.hkepx.cn/xiju/7852987.htm)
+- [G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？](http://www.daogukj.com/9527639)
+- [“铁路畅行积分12月31日清零”不实](http://www.movie.hkepx.cn/xiju/5317341.htm)
+- [沈腾综艺口碑](http://www.daogukj.com/rfjzvnft/)
+- [抗日神剧惊现全妆女弓箭手！300米开外一箭射死鬼子大佐！看呆了！](http://www.play.hengshemaoyi.cn/kongbu/0835531.htm)
+- [19岁少年开直播枪击清真寺，遭持枪保安反杀“倒地哀嚎”！EP431](http://www.play.hengshemaoyi.cn/kongbu/5783653.htm)
+- [片仔癀对渐冻症有疗效？公司回应](http://www.movie.hkepx.cn/movie/2541017.htm)
+- [特朗普亲自安排G20晚宴座次](http://www.daogukj.com/tdbkadsz/)
+- [男子捡到边牧后合拍视频成网红，两年后原主人来讨要，还起诉索要自媒体收益，原主人有权分享收益吗？](http://www.movie.hkepx.cn/movie/8640580.htm)
+- [如何看待中芯国际谢志峰称：中国不需要千百家AI芯片公司，华为寒武纪足矣?](http://www.daogukj.com/5453849)
+- [武汉暴雪](http://www.play.hengshemaoyi.cn/xiju/3894345.htm)
+- [又一产品翻车 有人用后肾功能异常](http://www.daogukj.com/hayaidza/)
+- [黑人男子挑衅亚裔老兵挨回旋踢](http://www.daogukj.com/ppbihxts/)
+- [中央经济工作会议权威解读](http://www.play.hengshemaoyi.cn/kongbu/7747218.htm)
+- [断眉劝你别读博](http://www.daogukj.com/8988221)
+- [甘肃震区夜晚救援车流点亮了路](http://www.play.hengshemaoyi.cn/xiju/0659400.htm)
+- [特朗普开玩笑要和莫迪竞选](http://www.movie.hkepx.cn/xiju/3713545.htm)
+- [中国与贸发会议联合发布报告](http://www.play.hengshemaoyi.cn/xiju/1948140.htm)
+- [特朗普：俄乌同意圣诞节短暂停火](http://www.movie.hkepx.cn/xiju/3130950.htm)
+- [我的超能力是一次性收集周围半径3km内遗失无主的钞票（冷却时间一个月），我可以财富自由吗？](http://www.movie.hkepx.cn/movie/0216360.htm)
 
 </details>
 
 ## 原始来源
 
-- [西安一小学家长群接龙驱逐 9 岁转校生，校方被判存在过错，为何会演变至此？哪些环节本可避免矛盾升级？](https://www.zhihu.com/question/2115590852017927909)
+- [武汉一公园请五十只「打工鸭」上岗，专吃福寿螺，园方呼吁游客切勿投喂以免鸭群偷懒，效果咋样？能吃干净吗？](https://www.zhihu.com/question/2114771688718193209)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 54ae708ba70cdcd6fb6b -->
+<!-- content-fingerprint: 6d296af80d22fac49a03 -->
