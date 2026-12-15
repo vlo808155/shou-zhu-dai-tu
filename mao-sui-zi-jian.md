@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# G20欢迎晚宴菜单
+# 花80元打车只送2瓶水暗藏猫腻
 
-> 来源：百度热搜 · 排名：第 6 位 · 热度：7238812 · 分类：新 · 更新：2026-12-15T10:51:50+08:00
+> 来源：百度热搜 · 排名：第 6 位 · 热度：7238610 · 更新：2026-12-16T06:47:50+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“G20欢迎晚宴菜单”位列第 6 位，公开热度指标为 7238812，榜单分类为“新”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“花80元打车只送2瓶水暗藏猫腻”位列第 6 位，公开热度指标为 7238610。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：当地时间12月14日，特朗普夫妇在海湖庄园欢迎G20晚宴宾客，马斯克、奥尔特曼、库克等科技企业高管计划出席。晚宴采用非正式长桌聚餐形式，菜单包括蟹肉鸡尾酒、牛柳海鲈鱼及苹果慕斯。
+来源公开摘要显示：10月17日，上海一网约车司机接80元运水订单起疑报警，警方查出藏于纸巾内的19张涉诈电话卡，7名办卡人被处罚。同月，重庆陈女士陷“假军官”炒黄金连环骗局，不仅被骗4万还沦为洗钱工具，被警方及时拦截买黄金并暂扣涉案财物。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯` `新`
+`百度热搜` `实时热搜` `热点资讯`
 
 ## 相关热点
 
-- [沈腾综艺口碑](san-gu-mao-lu.md)
-- [特朗普亲自安排G20晚宴座次](cao-mu-jie-bing.md)
-- [武汉一公园请五十只「打工鸭」上岗，专吃福寿螺，园方呼吁游客切勿投喂以免鸭群偷懒，效果咋样？能吃干净吗？](feng-sheng-he-li.md)
-- [《复联5》补课像坐牢？0门槛速通16部电影，15部剧集，让你无缝衔接新剧情！](ru-huo-ru-tu.md)
+- [王楚然刮彩票中20万第一想法](san-gu-mao-lu.md)
+- [-30℃露天市场商户一站就是一天](cao-mu-jie-bing.md)
+- [追光动画电影《林冲：风雪山神庙》定档 12 月 31 日上映，看完预告你有哪些期待？](feng-sheng-he-li.md)
+- [《大通透时代》《看完视频整个人都通透了》](ru-huo-ru-tu.md)
 
 ## 站内推荐
 
-- [G20领导人晚宴特朗普亲自安排座次](https://github.com/vlo808155/hua-she-tian-zu/blob/main/hua-she-tian-zu.md)
-- [片仔癀对渐冻症有疗效？公司回应](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/shou-zhu-dai-tu.md)
-- [致敬风雪夜的守护者](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ke-zhou-qiu-jian.md)
-- [不是流感 这种病毒来势汹汹](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wang-yang-bu-lao.md)
-- [结婚四年发现“妻子”另有丈夫](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jing-di-zhi-wa.md)
+- [习近平在G20关于“创新”议题的讲话](https://github.com/vlo808155/hua-she-tian-zu/blob/main/hua-she-tian-zu.md)
+- [武汉教育局：12月16日再停课一天](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/shou-zhu-dai-tu.md)
+- [各方物资持续运抵会宁地震灾区](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ke-zhou-qiu-jian.md)
+- [每股仅剩1.02元 华谊兄弟股价创新低](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wang-yang-bu-lao.md)
+- [特斯拉员工工作10年的奖励](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jing-di-zhi-wa.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [大雪天仍要演“天女散花” 景区回应](http://www.play.hengshemaoyi.cn/kongbu/4103764.htm)
-- [女子因嫖资被害求救电话打给另一嫖客](http://www.play.hengshemaoyi.cn/xiju/4162063.htm)
-- [微信公告：3名主播永久禁播](http://www.daogukj.com/hiiwohqb/)
-- [许飞：我身上流着中国人的血](http://www.play.hengshemaoyi.cn/kongbu/8090782.htm)
-- [苹果国行AI接入千问](http://www.daogukj.com/2806482)
-- [普京：当总统期间仅一次“勃然大怒”](http://www.play.hengshemaoyi.cn/xiju/1603953.htm)
-- [儿子400元帽子被亲妈给牛犊戴上了](http://www.daogukj.com/9832220)
-- [早知道她能成为明星我就多冻她一会儿](http://www.movie.hkepx.cn/xiju/4624070.htm)
-- [b 站 热 度 年 度 总 结 ★【年度套娃2026】](http://www.movie.hkepx.cn/movie/0841033.htm)
-- [特朗普说跟大家介绍我的好朋友](http://www.movie.hkepx.cn/movie/4609262.htm)
-- [普京：绝不能发动核战争](http://www.play.hengshemaoyi.cn/xiju/3517768.htm)
-- [G20迈阿密峰会合影](http://www.daogukj.com/1127111)
-- [1.5万印度精英被美退货薪资腰斩](http://www.daogukj.com/pldvwggd/)
-- [中央经济工作会议权威解读](http://www.movie.hkepx.cn/xiju/1287269.htm)
-- [特朗普亲自安排G20晚宴座次](http://www.daogukj.com/unklghpc/)
-- [花花 第一章回国](http://www.daogukj.com/4404570)
-- [结婚四年发现“妻子”另有丈夫](http://www.daogukj.com/wfqplasc/)
-- [《原神》角色预告-「安娜丝塔夏：破晓」](http://www.daogukj.com/grgritvr/)
-- [王菲发布新专辑](http://www.play.hengshemaoyi.cn/xiju/5771532.htm)
-- [来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。](http://www.movie.hkepx.cn/movie/3539496.htm)
-- [突发：DeepSeek 正式发布新模型 DeepSeek-V4.1-Flash-1214](http://www.play.hengshemaoyi.cn/kongbu/3079129.htm)
-- [1.3万件中央救灾物资运抵灾区](http://www.movie.hkepx.cn/xiju/3922759.htm)
-- [中央气象台发布暴雪、冰冻双黄色预警，湖北多地紧急通知停课，目前情况如何？](http://www.daogukj.com/ynpujsgi/)
-- [如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？](http://www.movie.hkepx.cn/movie/2603972.htm)
-- [GPT6.3复原圆明园](http://www.daogukj.com/9238608)
-- [男子捡到边牧后合拍视频成网红，两年后原主人来讨要，还起诉索要自媒体收益，原主人有权分享收益吗？](http://www.daogukj.com/xdtzeasn/)
-- [战机飞越致敬 欢迎二十国集团领导人](http://www.daogukj.com/2229169)
-- [为何李逍遥武功会突然变得那么高？](http://www.daogukj.com/pnnlzznp/)
-- [如何看待中芯国际谢志峰称：中国不需要千百家AI芯片公司，华为寒武纪足矣?](http://www.movie.hkepx.cn/movie/1141317.htm)
-- [浙江老伯一晚喝下两瓶无糖可乐，因糖尿病酮症酸中毒进 ICU ，为何无糖可乐也会让血糖 「爆表」？](http://www.daogukj.com/3669738)
-- [中国与贸发会议联合发布报告](http://www.play.hengshemaoyi.cn/xiju/2376292.htm)
-- [铁路畅行积分31日统一清零？不实](http://www.movie.hkepx.cn/xiju/8333303.htm)
-- [《复联5》补课像坐牢？0门槛速通16部电影，15部剧集，让你无缝衔接新剧情！](http://www.play.hengshemaoyi.cn/kongbu/1768746.htm)
-- [特朗普开玩笑要和莫迪竞选](http://www.play.hengshemaoyi.cn/kongbu/6639276.htm)
-- [DeepSeek发布V4.1新模型](http://www.play.hengshemaoyi.cn/xiju/1265931.htm)
-- [片仔癀对渐冻症有疗效？公司回应](http://www.play.hengshemaoyi.cn/xiju/9251918.htm)
-- [特朗普送的“东道主礼物”曝光](http://www.play.hengshemaoyi.cn/kongbu/7439264.htm)
-- [“铁路畅行积分12月31日清零”不实](http://www.movie.hkepx.cn/movie/7218961.htm)
-- [晚 婚](http://www.movie.hkepx.cn/xiju/0034458.htm)
-- [巴菲特遗嘱曝光](http://www.movie.hkepx.cn/movie/1373526.htm)
-- [买车买首饰消费税新规来了](http://www.movie.hkepx.cn/movie/8174344.htm)
-- [存款利率会重走1999年老路吗](http://www.movie.hkepx.cn/xiju/7049500.htm)
-- [战机飞越G20峰会现场](http://www.play.hengshemaoyi.cn/kongbu/5673936.htm)
-- [甘肃会宁5.8级地震为何伤亡较重](http://www.daogukj.com/1670030)
-- [G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？](http://www.daogukj.com/4917906)
-- [假如你每年增长一岁，会怎样？](http://www.daogukj.com/jjbeajdp/)
-- [王楚钦发文请别着急](http://www.play.hengshemaoyi.cn/xiju/7553203.htm)
-- [武汉暴雪](http://www.daogukj.com/2644309)
-- [巴菲特巨额遗嘱细节曝光](http://www.daogukj.com/2520362)
-- [王菲发新专辑了](http://www.daogukj.com/4354347)
+- [霍启山娜然伴手礼对比奚梦瑶](http://www.play.hengshemaoyi.cn/kongbu/4103764.htm)
+- [张亮终于原谅张亮麻辣烫了](http://www.play.hengshemaoyi.cn/xiju/4162063.htm)
+- [英国接棒成G20新一任轮值主席国](http://www.daogukj.com/hiiwohqb/)
+- [重庆铜梁龙投资人称欧洲十七八岁已踢顶级联赛，中超为何不敢重用年轻球员？](http://www.play.hengshemaoyi.cn/kongbu/8090782.htm)
+- [红果免广告月费30元](http://www.daogukj.com/2806482)
+- [新疆塔克拉玛干沙漠下雪了](http://www.play.hengshemaoyi.cn/xiju/1603953.htm)
+- [六大行集体发声](http://www.daogukj.com/9832220)
+- [90岁航母专家辅导重孙作业直言崩溃](http://www.movie.hkepx.cn/xiju/4624070.htm)
+- [《卫青传》实机首曝宣传片](http://www.movie.hkepx.cn/movie/0841033.htm)
+- [金晨现在就出发的口碑](http://www.movie.hkepx.cn/movie/4609262.htm)
+- [一家人在院子里打雪仗场面彻底失控](http://www.play.hengshemaoyi.cn/xiju/3517768.htm)
+- [刘亦菲鎏金抹胸礼服造型](http://www.daogukj.com/1127111)
+- [高市早苗求见特朗普为何被拒](http://www.daogukj.com/pldvwggd/)
+- [我国大国重器又刷新世界纪录](http://www.movie.hkepx.cn/xiju/1287269.htm)
+- [-30℃露天市场商户一站就是一天](http://www.daogukj.com/unklghpc/)
+- [坦博尔上市即破发](http://www.daogukj.com/4404570)
+- [特斯拉员工工作10年的奖励](http://www.daogukj.com/wfqplasc/)
+- [本期规则：一人只能说一个字！！！](http://www.daogukj.com/grgritvr/)
+- [景甜非常具象的人间富贵花](http://www.play.hengshemaoyi.cn/xiju/5771532.htm)
+- [b 站 热 度 年 度 总 结 ★【年度套娃2026】](http://www.movie.hkepx.cn/movie/3539496.htm)
+- [因降雪滞留40余名司机收到泡面和热水](http://www.play.hengshemaoyi.cn/kongbu/3079129.htm)
+- [AI或让癌症3年内迎来突破](http://www.movie.hkepx.cn/xiju/3922759.htm)
+- [改画哪有不疯的！（第36期）](http://www.daogukj.com/ynpujsgi/)
+- [假如你每年增长一岁，会怎样？](http://www.movie.hkepx.cn/movie/2603972.htm)
+- [如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？](http://www.daogukj.com/9238608)
+- [大众在印度年利润仅 1 亿元却被追税 80 亿且申诉遭驳回，这一判罚的依据是什么？](http://www.daogukj.com/xdtzeasn/)
+- [消费税新政落地带来哪些变化](http://www.daogukj.com/2229169)
+- [自首无效](http://www.daogukj.com/pnnlzznp/)
+- [贤合庄关联公司被列为失信被执行人，门店从高峰期约800家缩至十几家，曾经的网红餐饮品牌为何走到这一步？](http://www.movie.hkepx.cn/movie/1141317.htm)
+- [G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？](http://www.daogukj.com/3669738)
+- [回顾展望G20贸易投资](http://www.play.hengshemaoyi.cn/xiju/2376292.htm)
+- [水均益辟谣抛妻弃子、被央视开除](http://www.movie.hkepx.cn/xiju/8333303.htm)
+- [《大通透时代》《看完视频整个人都通透了》](http://www.play.hengshemaoyi.cn/kongbu/1768746.htm)
+- [记者爆哈兰德计划跳船转会，离开曼城，你认为他最可能得下家会是谁，曼城未来会如何？](http://www.play.hengshemaoyi.cn/kongbu/6639276.htm)
+- [红果免费模式被指变味](http://www.play.hengshemaoyi.cn/xiju/1265931.htm)
+- [武汉教育局：12月16日再停课一天](http://www.play.hengshemaoyi.cn/xiju/9251918.htm)
+- [遇害母亲被曝近百万存款](http://www.play.hengshemaoyi.cn/kongbu/7439264.htm)
+- [这些降雪天气相关信息都是假的](http://www.movie.hkepx.cn/movie/7218961.htm)
+- [来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。](http://www.movie.hkepx.cn/xiju/0034458.htm)
+- [男子自制空调房放羊一觉睡丢107只羊](http://www.movie.hkepx.cn/movie/1373526.htm)
+- [水均益后悔把孩子送去加拿大读书](http://www.movie.hkepx.cn/movie/8174344.htm)
+- [特朗普亲自安排G20晚宴座次](http://www.movie.hkepx.cn/xiju/7049500.htm)
+- [G20“合照热”](http://www.play.hengshemaoyi.cn/kongbu/5673936.htm)
+- [武汉市委组织部发布最新通知](http://www.daogukj.com/1670030)
+- [GPT-6.3称毁掉一个年轻人就让其对「成为更好的自己」上瘾，有道理吗？如何判断自己的努力是否真有效？](http://www.daogukj.com/4917906)
+- [大国重器又刷新世界纪录](http://www.daogukj.com/jjbeajdp/)
+- [男子自费4万买两头牛赴震区做烩肉](http://www.play.hengshemaoyi.cn/xiju/7553203.htm)
+- [片仔癀回应渐冻症专利：还没获批](http://www.daogukj.com/2644309)
+- [媒体称猪排骨、牛腩等看起来不算肥，脂肪含量却可能很高，是真的吗？日常买肉时如何识别这些「隐形肥肉」？](http://www.daogukj.com/2520362)
+- [曾毅曾是李玉刚领导](http://www.daogukj.com/4354347)
 
 </details>
 
 ## 原始来源
 
-- [G20欢迎晚宴菜单](https://www.baidu.com/s?wd=G20%E6%AC%A2%E8%BF%8E%E6%99%9A%E5%AE%B4%E8%8F%9C%E5%8D%95&sa=fyb_news&rsv_dl=fyb_news)
+- [花80元打车只送2瓶水暗藏猫腻](https://www.baidu.com/s?wd=%E8%8A%B180%E5%85%83%E6%89%93%E8%BD%A6%E5%8F%AA%E9%80%812%E7%93%B6%E6%B0%B4%E6%9A%97%E8%97%8F%E7%8C%AB%E8%85%BB&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: c91c438f2e4c833485be -->
+<!-- content-fingerprint: 65899471acd8f0adfd0c -->

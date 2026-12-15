@@ -1,12 +1,12 @@
 [热点索引](README.md)
 
-# 1.5万印度精英被美退货薪资腰斩
+# 高市早苗求见特朗普为何被拒
 
-> 来源：今日头条热榜 · 排名：第 5 位 · 热度：39273080 · 分类：新事件上榜 · 更新：2026-12-15T10:51:50+08:00
+> 来源：今日头条热榜 · 排名：第 5 位 · 热度：29869452 · 分类：热门事件 · 更新：2026-12-16T06:47:50+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“1.5万印度精英被美退货薪资腰斩”位列第 5 位，公开热度指标为 39273080，榜单分类为“新事件上榜”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据今日头条热榜当前公开榜单，“高市早苗求见特朗普为何被拒”位列第 5 位，公开热度指标为 29869452，榜单分类为“热门事件”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
 今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
@@ -14,85 +14,85 @@
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯` `新事件上榜`
+`今日头条热榜` `实时热搜` `热点资讯` `热门事件`
 
 ## 相关热点
 
-- [携带充电宝乘机新规征求意见，不只要求 3C 认证，还要符合新国标，新规将带来哪些影响？](wo-xin-chang-dan.md)
-- [奶龙：给豆包买瓜子儿去！](po-fu-chen-zhou.md)
-- [甘肃会宁5.8级地震为何伤亡较重](bei-shui-yi-zhan.md)
-- [特朗普亲自安排G20领导人晚宴座次](zhi-shang-tan-bing.md)
+- [如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？](wo-xin-chang-dan.md)
+- [断眉劝你别读博](po-fu-chen-zhou.md)
+- [武汉市委组织部发布最新通知](bei-shui-yi-zhan.md)
+- [娜然不和宾客握手霍启山头都大了](zhi-shang-tan-bing.md)
 
 ## 站内推荐
 
-- [中国与贸发会议联合发布报告](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wan-zi-qian-hong.md)
-- [特朗普亲自安排G20晚宴座次](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/cao-mu-jie-bing.md)
-- [铁路畅行积分31日统一清零？不实](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/han-dan-xue-bu.md)
-- [GPT6.3复原圆明园](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/qu-chang-bu-duan.md)
-- [甘肃震区夜晚救援车流点亮了路](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jin-shang-tian-hua.md)
+- [回顾展望G20贸易投资](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wan-zi-qian-hong.md)
+- [-30℃露天市场商户一站就是一天](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/cao-mu-jie-bing.md)
+- [水均益辟谣抛妻弃子、被央视开除](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/han-dan-xue-bu.md)
+- [如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/qu-chang-bu-duan.md)
+- [因为工作，而导致了长期的失眠，要不要辞职？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jin-shang-tian-hua.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [男子捡到边牧后合拍视频成网红，两年后原主人来讨要，还起诉索要自媒体收益，原主人有权分享收益吗？](http://www.play.hengshemaoyi.cn/kongbu/7294843.htm)
-- [黑人男子挑衅亚裔老兵挨回旋踢](http://www.daogukj.com/5877157)
-- [两个最清澈的群体相遇了](http://www.play.hengshemaoyi.cn/xiju/2592273.htm)
-- [儿子400元帽子被亲妈给牛犊戴上了](http://www.daogukj.com/9658646)
-- [DeepSeek发布V4.1新模型](http://www.play.hengshemaoyi.cn/kongbu/6467235.htm)
-- [【自制ai动画】聊斋系列之《陆判》（下）](http://www.movie.hkepx.cn/movie/5720678.htm)
-- [巴菲特巨额遗嘱细节曝光](http://www.movie.hkepx.cn/xiju/9448943.htm)
-- [现发5 王楚然金晨](http://www.daogukj.com/0197202)
-- [我的超能力是一次性收集周围半径3km内遗失无主的钞票（冷却时间一个月），我可以财富自由吗？](http://www.movie.hkepx.cn/xiju/4364241.htm)
-- [许飞：我身上流着中国人的血](http://www.daogukj.com/llcikavz/)
-- [致敬风雪夜的守护者](http://www.play.hengshemaoyi.cn/xiju/5086822.htm)
-- [甘肃会宁震区最低温将降至零下15℃](http://www.play.hengshemaoyi.cn/kongbu/8842298.htm)
-- [中央经济工作会议权威解读](http://www.play.hengshemaoyi.cn/kongbu/0117505.htm)
-- [从深圳打卡车直奔喀什，司机觉得我疯了？](http://www.play.hengshemaoyi.cn/kongbu/3242935.htm)
-- [何超琼许晋亨离婚18年后再同框](http://www.play.hengshemaoyi.cn/xiju/6702649.htm)
-- [中国与贸发会议联合发布报告](http://www.movie.hkepx.cn/movie/6505872.htm)
-- [水均益：刘欢墓碑上8个字是亲笔笔迹](http://www.play.hengshemaoyi.cn/kongbu/7313764.htm)
-- [如何看待饶议科学重新解封，并发表隐形文字？](http://www.movie.hkepx.cn/xiju/0319414.htm)
-- [携带充电宝乘机新规征求意见，不只要求 3C 认证，还要符合新国标，新规将带来哪些影响？](http://www.play.hengshemaoyi.cn/xiju/7263515.htm)
-- [G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？](http://www.movie.hkepx.cn/movie/2595376.htm)
-- [网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？](http://www.movie.hkepx.cn/movie/9624715.htm)
-- [甘肃会宁 5.8 级地震已致 62 人遇难，为何感觉震级没有很高却有这么多伤亡？](http://www.play.hengshemaoyi.cn/xiju/1136658.htm)
-- [特朗普开玩笑要和莫迪竞选](http://www.play.hengshemaoyi.cn/xiju/2658023.htm)
-- [【劳动消息018】咱妈喊你连休九天假！九天超长连假来了！](http://www.daogukj.com/nftfgfed/)
-- [特朗普亲自安排G20晚宴座次](http://www.play.hengshemaoyi.cn/kongbu/8475568.htm)
-- [特朗普给莫迪展示白宫风舞厅](http://www.daogukj.com/0040402)
-- [美国新版甲状腺癌指南遭154位中国专家质疑，体检查出 1 厘米以下的可疑甲状腺结节，到底要不要做穿刺？](http://www.movie.hkepx.cn/movie/6624217.htm)
-- [甘肃会宁5.8级地震为何伤亡较重](http://www.play.hengshemaoyi.cn/xiju/0968465.htm)
-- [抗日神剧惊现全妆女弓箭手！300米开外一箭射死鬼子大佐！看呆了！](http://www.play.hengshemaoyi.cn/kongbu/6435413.htm)
-- [“铁路畅行积分12月31日清零”不实](http://www.movie.hkepx.cn/movie/8711457.htm)
-- [武汉暴雪](http://www.daogukj.com/aqqtbhyo/)
-- [韩国机构预测：内存下跌66% 闪存下跌79%｜显卡日报12月14日](http://www.movie.hkepx.cn/xiju/9608313.htm)
-- [19岁少年开直播枪击清真寺，遭持枪保安反杀“倒地哀嚎”！EP431](http://www.play.hengshemaoyi.cn/xiju/5253105.htm)
-- [来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。](http://www.movie.hkepx.cn/movie/8956026.htm)
-- [G20欢迎晚宴菜单](http://www.daogukj.com/3326570)
-- [【勾指起誓】当我把同一套提示词分别交给gpt和claude做动画，谁更胜一筹？](http://www.play.hengshemaoyi.cn/xiju/6325667.htm)
-- [黑龙江伊春一单元门被厚霜覆盖](http://www.movie.hkepx.cn/xiju/6760552.htm)
-- [【真人版】假如绝区零里也有短视频](http://www.movie.hkepx.cn/movie/2860858.htm)
-- [电影明天会更好官宣定档](http://www.movie.hkepx.cn/xiju/6768697.htm)
-- [大雪天仍要演“天女散花” 景区回应](http://www.movie.hkepx.cn/movie/1368720.htm)
-- [于立军任全国工商联党组书记](http://www.daogukj.com/wxujlvxp/)
-- [《原神》角色预告-「安娜丝塔夏：破晓」](http://www.daogukj.com/ecksskgl/)
-- [早知道她能成为明星我就多冻她一会儿](http://www.daogukj.com/gnqlfzcs/)
-- [如何看待中芯国际谢志峰称：中国不需要千百家AI芯片公司，华为寒武纪足矣?](http://www.daogukj.com/7612519)
-- [武汉一公园请五十只「打工鸭」上岗，专吃福寿螺，园方呼吁游客切勿投喂以免鸭群偷懒，效果咋样？能吃干净吗？](http://www.movie.hkepx.cn/movie/6496610.htm)
-- [买车买首饰消费税新规来了](http://www.daogukj.com/xdrkvlkv/)
-- [扎啤小镇之我是鸡煲](http://www.daogukj.com/lgfbwscx/)
-- [结婚四年发现“妻子”另有丈夫](http://www.play.hengshemaoyi.cn/kongbu/7734101.htm)
-- [G20迈阿密峰会合影](http://www.daogukj.com/3386325)
-- [花花 第一章回国](http://www.daogukj.com/6385072)
+- [大众在印度年利润仅 1 亿元却被追税 80 亿且申诉遭驳回，这一判罚的依据是什么？](http://www.play.hengshemaoyi.cn/kongbu/7294843.htm)
+- [新国标充电宝卖到400元](http://www.daogukj.com/5877157)
+- [普京：俄罗斯已准备好实现和平](http://www.play.hengshemaoyi.cn/xiju/2592273.htm)
+- [六大行集体发声](http://www.daogukj.com/9658646)
+- [红果免费模式被指变味](http://www.play.hengshemaoyi.cn/kongbu/6467235.htm)
+- [马斯克和比尔盖茨爆发口水战](http://www.movie.hkepx.cn/movie/5720678.htm)
+- [媒体称猪排骨、牛腩等看起来不算肥，脂肪含量却可能很高，是真的吗？日常买肉时如何识别这些「隐形肥肉」？](http://www.movie.hkepx.cn/xiju/9448943.htm)
+- [井柏然没有否认有老婆](http://www.daogukj.com/0197202)
+- [为什么现在宅斗剧这么火，反而宫斗剧不火了？](http://www.movie.hkepx.cn/xiju/4364241.htm)
+- [重庆铜梁龙投资人称欧洲十七八岁已踢顶级联赛，中超为何不敢重用年轻球员？](http://www.daogukj.com/llcikavz/)
+- [各方物资持续运抵会宁地震灾区](http://www.play.hengshemaoyi.cn/xiju/5086822.htm)
+- [随便什么日本人都能去靖国神社吗？](http://www.play.hengshemaoyi.cn/kongbu/8842298.htm)
+- [我国大国重器又刷新世界纪录](http://www.play.hengshemaoyi.cn/kongbu/0117505.htm)
+- [养老“钱袋子”多了哪些新实惠](http://www.play.hengshemaoyi.cn/kongbu/3242935.htm)
+- [孟美岐这五年的代价是什么](http://www.play.hengshemaoyi.cn/xiju/6702649.htm)
+- [回顾展望G20贸易投资](http://www.movie.hkepx.cn/movie/6505872.htm)
+- [1米48妈妈带1米72女儿打针被当小孩](http://www.play.hengshemaoyi.cn/kongbu/7313764.htm)
+- [巴菲特遗嘱公开，分给妻子 1 亿、孩子每人 2000 万、员工数百万，如何看待他的安排？](http://www.movie.hkepx.cn/xiju/0319414.htm)
+- [如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？](http://www.play.hengshemaoyi.cn/xiju/7263515.htm)
+- [GPT-6.3称毁掉一个年轻人就让其对「成为更好的自己」上瘾，有道理吗？如何判断自己的努力是否真有效？](http://www.movie.hkepx.cn/movie/2595376.htm)
+- [假如我是美少女侦探！？丨魔法Zc目录](http://www.movie.hkepx.cn/movie/9624715.htm)
+- [美国黑人男子种族歧视亚裔老兵，遭其现场回击回旋踢赶走，在美国遇种族歧视，当场反击是最好的自卫方式吗？](http://www.play.hengshemaoyi.cn/xiju/1136658.htm)
+- [记者爆哈兰德计划跳船转会，离开曼城，你认为他最可能得下家会是谁，曼城未来会如何？](http://www.play.hengshemaoyi.cn/xiju/2658023.htm)
+- [你管这叫观赏鱼???](http://www.daogukj.com/nftfgfed/)
+- [-30℃露天市场商户一站就是一天](http://www.play.hengshemaoyi.cn/kongbu/8475568.htm)
+- [请演员张亮为何没让张亮麻辣烫更好卖](http://www.daogukj.com/0040402)
+- [悟空：我留下的证据【AI全民制作人】](http://www.movie.hkepx.cn/movie/6624217.htm)
+- [武汉市委组织部发布最新通知](http://www.play.hengshemaoyi.cn/xiju/0968465.htm)
+- [A股再度上演大奇迹日](http://www.play.hengshemaoyi.cn/kongbu/6435413.htm)
+- [这些降雪天气相关信息都是假的](http://www.movie.hkepx.cn/movie/8711457.htm)
+- [片仔癀回应渐冻症专利：还没获批](http://www.daogukj.com/aqqtbhyo/)
+- [全国“堆雪人”预报地图来了](http://www.movie.hkepx.cn/xiju/9608313.htm)
+- [香港将迎历年规模最大跨年烟花汇演](http://www.play.hengshemaoyi.cn/xiju/5253105.htm)
+- [b 站 热 度 年 度 总 结 ★【年度套娃2026】](http://www.movie.hkepx.cn/movie/8956026.htm)
+- [花80元打车只送2瓶水暗藏猫腻](http://www.daogukj.com/3326570)
+- [《原神》角色预告-「达妮卡：锚刃旋游」](http://www.play.hengshemaoyi.cn/xiju/6325667.htm)
+- [马斯克认为人类已进入AI奇点时代，5年到10年内可实现「全民极致高收入」，如何看待这一判断？](http://www.movie.hkepx.cn/xiju/6760552.htm)
+- [💲如果有一天我变得很有钱...💲](http://www.movie.hkepx.cn/movie/2860858.htm)
+- [现在还有人买油车吗](http://www.movie.hkepx.cn/xiju/6768697.htm)
+- [霍启山娜然伴手礼对比奚梦瑶](http://www.movie.hkepx.cn/movie/1368720.htm)
+- [孩子的教育，只靠老师和学校行不行？](http://www.daogukj.com/wxujlvxp/)
+- [本期规则：一人只能说一个字！！！](http://www.daogukj.com/ecksskgl/)
+- [90岁航母专家辅导重孙作业直言崩溃](http://www.daogukj.com/gnqlfzcs/)
+- [贤合庄关联公司被列为失信被执行人，门店从高峰期约800家缩至十几家，曾经的网红餐饮品牌为何走到这一步？](http://www.daogukj.com/7612519)
+- [追光动画电影《林冲：风雪山神庙》定档 12 月 31 日上映，看完预告你有哪些期待？](http://www.movie.hkepx.cn/movie/6496610.htm)
+- [水均益后悔把孩子送去加拿大读书](http://www.daogukj.com/xdrkvlkv/)
+- [沈腾·斯内普在霍格沃茨的第一堂课](http://www.daogukj.com/lgfbwscx/)
+- [特斯拉员工工作10年的奖励](http://www.play.hengshemaoyi.cn/kongbu/7734101.htm)
+- [刘亦菲鎏金抹胸礼服造型](http://www.daogukj.com/3386325)
+- [坦博尔上市即破发](http://www.daogukj.com/6385072)
 
 </details>
 
 ## 原始来源
 
-- [1.5万印度精英被美退货薪资腰斩](https://www.toutiao.com/trending/7719295018292219419/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719295018292219419%22%2C%22hot_board_impr_id%22%3A%2220261215105149A3F87E3D25FA590A7819%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22)
+- [高市早苗求见特朗普为何被拒](https://www.toutiao.com/trending/7719141459600916507/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719141459600916507%22%2C%22hot_board_impr_id%22%3A%222026121606474979AEABA6A0C97D49C000%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 38c376eb0f36f1efe84d -->
+<!-- content-fingerprint: 6534c6e6b3516e536c9d -->
