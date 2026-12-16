@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 雪天有人点外卖存负罪感 外卖员回应
+# 莫言宣布将《檀香刑》改名《甲乙丙丁》
 
-> 来源：百度热搜 · 排名：第 5 位 · 热度：7327577 · 分类：热议 · 更新：2026-12-16T17:58:50+08:00
+> 来源：百度热搜 · 排名：第 4 位 · 热度：7424449 · 更新：2026-12-17T03:51:49+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“雪天有人点外卖存负罪感 外卖员回应”位列第 5 位，公开热度指标为 7327577，榜单分类为“热议”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“莫言宣布将《檀香刑》改名《甲乙丙丁》”位列第 4 位，公开热度指标为 7424449。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：近日，有网友称雪天点外卖有“负罪感” ，呼吁少下单。配送员：想挣钱，希望多点。专家：有负罪感可以打赏红包。
+来源公开摘要显示：近日，莫言在社媒宣布其小说《檀香刑》正式改名为《甲乙丙丁》，称这是其第二次撤退。此前，莫言在创作《檀香刑》时曾称之为向民间撤退，但认为撤退不够到位。此次改名系受读者评论触动，旨在让大时代车轮下的小人物走向台前，向“人”撤退。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯` `热议`
+`百度热搜` `实时热搜` `热点资讯`
 
 ## 相关热点
 
-- [国剧盛典红毯](wang-mei-zhi-ke.md)
-- [湖北5地积雪深度突破12月极值](wen-ji-qi-wu.md)
-- [混乱稀碎！《复联5》看完主观评价！电影到底如何？](wo-xin-chang-dan.md)
-- [毛宁发布中美元首合照](po-fu-chen-zhou.md)
+- [体坛超话](wang-mei-zhi-ke.md)
+- [高市被提醒想想蘑菇云下曾发生过啥](wen-ji-qi-wu.md)
+- [武汉这轮暴雪为什么下得又急又大？](wo-xin-chang-dan.md)
+- [《闺蜜，这瓜保熟？》华强丢瓜摊打架，古风闺蜜接盘！](po-fu-chen-zhou.md)
 
 ## 站内推荐
 
-- [全国用电突破历史 电力供应平稳](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bai-fa-bai-zhong.md)
-- [高市G20合影站最后让日网民破防](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/mao-sui-zi-jian.md)
-- [近4000只个股下跌](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yu-mu-hun-zhu.md)
-- [生二胎心脏停跳丈夫未陪产女子发声](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/rong-hui-guan-tong.md)
-- [李连杰发布《寻找李连杰》](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/qiao-duo-tian-gong.md)
+- [数读消费市场新动向](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bai-fa-bai-zhong.md)
+- [哈尔滨冰雪奇缘来了海量艾莎公主](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/mao-sui-zi-jian.md)
+- [33svan回应](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yu-mu-hun-zhu.md)
+- [博主晒百万捐款截图实际捐一毛](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/rong-hui-guan-tong.md)
+- [咚咚状态](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/qiao-duo-tian-gong.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [特朗普突然结束发言：要和习主席晚宴](http://www.daogukj.com/srmtipfy/)
-- [你管这叫观赏鱼???](http://www.play.hengshemaoyi.cn/kongbu/8420586.htm)
-- [“全球审美大统一”后，我决定向30年前求救……](http://www.daogukj.com/5764219)
-- [郭德纲回应拜干爹争议：是临时起意](http://www.daogukj.com/5051205)
-- [“起初人们以为只是一场普通的雪...”](http://www.play.hengshemaoyi.cn/xiju/9941143.htm)
-- [约基奇莫兰特冲突](http://www.movie.hkepx.cn/movie/3745200.htm)
-- [“未央宫是后来堆的假遗址”系谣言](http://www.daogukj.com/eptgayul/)
-- [第一个90后视后](http://www.daogukj.com/zzzmzdnw/)
-- [11月辟谣榜](http://www.daogukj.com/2895651)
-- [月薪一万每天上班不到两小时](http://www.daogukj.com/bmrafxkl/)
-- [我高先生一尺身，先生高我一昆仑](http://www.movie.hkepx.cn/movie/6678209.htm)
-- [10字辞职信女教师现状](http://www.daogukj.com/2230415)
-- [外交部回应中美贸易休战问题](http://www.play.hengshemaoyi.cn/kongbu/7057077.htm)
-- [《蓝色星原：旅谣》源千代PV | 此身此刃](http://www.play.hengshemaoyi.cn/xiju/0207081.htm)
-- [高市被提醒想想蘑菇云下曾发生什么](http://www.play.hengshemaoyi.cn/kongbu/4747856.htm)
-- [带饭的尽头是不洗碗](http://www.movie.hkepx.cn/xiju/6217864.htm)
-- [白小纯否认恋爱](http://www.movie.hkepx.cn/movie/4778790.htm)
-- [贝儿刚出道就官宣江苏跨年晚会](http://www.movie.hkepx.cn/movie/7470449.htm)
-- [经济全球化仍是时代大势](http://www.movie.hkepx.cn/movie/6111499.htm)
-- [湖北5地积雪深度突破12月极值](http://www.movie.hkepx.cn/xiju/2348853.htm)
-- [巴西锻刀教父暴力炸鱼！《锻刀大赛》从选手干到评委的真神](http://www.daogukj.com/fygnbifa/)
-- [小伙甲状腺术后狂飙英文 医生：正常](http://www.daogukj.com/9070712)
-- [张家齐的工资依旧被妈妈管着](http://www.daogukj.com/hoflukum/)
-- [生二胎心脏停跳丈夫未陪产女子发声](http://www.daogukj.com/3336484)
-- [外交部回应中美元首会晤涉日内容](http://www.movie.hkepx.cn/movie/3675931.htm)
-- [《大通透时代》《看完视频整个人都通透了》](http://www.play.hengshemaoyi.cn/kongbu/9401013.htm)
-- [李连杰发布《寻找李连杰》](http://www.play.hengshemaoyi.cn/xiju/2324917.htm)
-- [特朗普回应为何没在G20峰会批评普京](http://www.daogukj.com/xljzrgjc/)
-- [中方回应巴西拒绝联署G20峰会宣言](http://www.daogukj.com/sfjdsknb/)
-- [高市被提醒想想蘑菇云下曾发生过啥](http://www.movie.hkepx.cn/xiju/0712256.htm)
-- [贾冰路人缘](http://www.daogukj.com/blhofduy/)
-- [民航局回应“充电宝新国标”](http://www.daogukj.com/qdmxuvra/)
-- [近4000只个股下跌](http://www.daogukj.com/3062862)
-- [特朗普G20晚宴语出惊人](http://www.play.hengshemaoyi.cn/xiju/1657238.htm)
-- [苏翊鸣夸全红婵滑雪有天赋](http://www.daogukj.com/4819328)
-- [五六个小时被理解成30个小时](http://www.play.hengshemaoyi.cn/kongbu/6886534.htm)
-- [《异环》妮夏角色PV丨努力](http://www.movie.hkepx.cn/xiju/6449274.htm)
-- [贝儿刚出道就官宣跨年晚会](http://www.play.hengshemaoyi.cn/kongbu/2436843.htm)
+- [特朗普罕见点名台湾地区领导人](http://www.daogukj.com/srmtipfy/)
+- [中方回应巴西拒绝联署G20峰会宣言](http://www.play.hengshemaoyi.cn/kongbu/8420586.htm)
+- [1米63女子花39万断骨增高后坐轮椅](http://www.daogukj.com/5764219)
+- [我高先生一尺身，先生高我一昆仑](http://www.daogukj.com/5051205)
+- [精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】](http://www.play.hengshemaoyi.cn/xiju/9941143.htm)
+- [如何看待《复仇者联盟5》豆瓣开分6.3，系列最低，高了还是低了？实至名归吗？](http://www.movie.hkepx.cn/movie/3745200.htm)
+- [看不见的六张网 托起热气腾腾的日子](http://www.daogukj.com/eptgayul/)
+- [你的家乡有哪些「名人」，本地人却不太知道？](http://www.daogukj.com/zzzmzdnw/)
+- [TEC无缘刺激杯决赛](http://www.daogukj.com/2895651)
+- [男子钓上3斤半大黄鱼3000元卖掉](http://www.daogukj.com/bmrafxkl/)
+- [60万的保时捷卖13万都没人要](http://www.movie.hkepx.cn/movie/6678209.htm)
+- [完美的时间线](http://www.daogukj.com/2230415)
+- [大雪停课日一年级萌娃包场上学](http://www.play.hengshemaoyi.cn/kongbu/7057077.htm)
+- [她每天都来杀我【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/0207081.htm)
+- [马斯克旗下Grok被指生成儿童性虐待及深度伪造色情内容，SpaceX被起诉，股价跳水，具体情况如何？](http://www.play.hengshemaoyi.cn/kongbu/4747856.htm)
+- [《复联5》看完了，失望……](http://www.movie.hkepx.cn/xiju/6217864.htm)
+- [台独遭当头暴击](http://www.movie.hkepx.cn/movie/4778790.htm)
+- [特朗普：美国愿向中国出口更多芯片](http://www.movie.hkepx.cn/movie/7470449.htm)
+- [G20晚宴以蟹肉、牛柳配海鲈鱼、苹果甜点等菜品招待各国领导人，如何评价这份菜单？菜品搭配有哪些讲究？](http://www.movie.hkepx.cn/movie/6111499.htm)
+- [高市被提醒想想蘑菇云下曾发生过啥](http://www.movie.hkepx.cn/xiju/2348853.htm)
+- [龙餐馆进入奥斯卡国际影片短名单](http://www.daogukj.com/fygnbifa/)
+- [复联5 滥用死亡](http://www.daogukj.com/9070712)
+- [高市离开后墨西哥女总统表情亮了](http://www.daogukj.com/hoflukum/)
+- [博主晒百万捐款截图实际捐一毛](http://www.daogukj.com/3336484)
+- [莆田马拉松赛前 5 天封路被指扰民影响送娃上学，赛事管制该如何平衡办赛和民生需求？](http://www.movie.hkepx.cn/movie/3675931.htm)
+- [外卖员回应雪天别点外卖](http://www.play.hengshemaoyi.cn/kongbu/9401013.htm)
+- [咚咚状态](http://www.play.hengshemaoyi.cn/xiju/2324917.htm)
+- [特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动，如何理解这一表态？](http://www.daogukj.com/xljzrgjc/)
+- [孩子小时候是立规矩严管好还是顺其自然好？](http://www.daogukj.com/sfjdsknb/)
+- [民航局回应充电宝新规](http://www.movie.hkepx.cn/xiju/0712256.htm)
+- [车船税将进行调整](http://www.daogukj.com/blhofduy/)
+- [最后一批00后要成年了](http://www.daogukj.com/qdmxuvra/)
+- [33svan回应](http://www.daogukj.com/3062862)
+- [高市早苗G20记者会避谈无核三原则](http://www.play.hengshemaoyi.cn/xiju/1657238.htm)
+- [特朗普点名赖清德 “台独”遭暴击](http://www.daogukj.com/4819328)
+- [网传“河南濮阳地震”不实](http://www.play.hengshemaoyi.cn/kongbu/6886534.htm)
+- [红果免费模式 变味](http://www.movie.hkepx.cn/xiju/6449274.htm)
+- [【零基础学中餐】第一课：刀工入门！厨房小白也能听懂的基本功](http://www.play.hengshemaoyi.cn/kongbu/2436843.htm)
 - [特朗普：不支持台湾地区领导人的举动](http://www.movie.hkepx.cn/xiju/8624591.htm)
-- [11月份经济运行总体平稳](http://www.play.hengshemaoyi.cn/kongbu/4872427.htm)
-- [短发党启蒙！谁才是你心中最美的短发女生？](http://www.daogukj.com/2518516)
-- [以后，人们不再为了效率，去牺牲艺术。](http://www.movie.hkepx.cn/movie/2625646.htm)
-- [混乱稀碎！《复联5》看完主观评价！电影到底如何？](http://www.play.hengshemaoyi.cn/kongbu/9044411.htm)
-- [曾毅曾是李玉刚领导](http://www.play.hengshemaoyi.cn/xiju/2745656.htm)
-- [日本网民惊了：精神注入棒居然还存在](http://www.play.hengshemaoyi.cn/xiju/7644509.htm)
-- [特朗普冒雨离开主会场 不忘握拳示意](http://www.play.hengshemaoyi.cn/xiju/3494466.htm)
-- [元旦休假请4休9，大家怎么都不放啊？](http://www.movie.hkepx.cn/xiju/9162988.htm)
-- [中美元首晚宴现场](http://www.play.hengshemaoyi.cn/xiju/7333509.htm)
-- [鸿蒙这一路走来，连质疑它的方式都更新了](http://www.daogukj.com/xfhybzga/)
-- [兵不厌诈，声东击西，将计就计](http://www.play.hengshemaoyi.cn/xiju/1317427.htm)
+- [我超威！《复联5》49分拉胯开局！真的那么烂？](http://www.play.hengshemaoyi.cn/kongbu/4872427.htm)
+- [甲亢哥弟弟沉迷中式零食吃不停](http://www.daogukj.com/2518516)
+- [雪天有人点外卖存负罪感 外卖员回应](http://www.movie.hkepx.cn/movie/2625646.htm)
+- [武汉这轮暴雪为什么下得又急又大？](http://www.play.hengshemaoyi.cn/kongbu/9044411.htm)
+- [员工非休息时间开空调被罚100元](http://www.play.hengshemaoyi.cn/xiju/2745656.htm)
+- [Suk回应TEC无缘刺激杯决赛](http://www.play.hengshemaoyi.cn/xiju/7644509.htm)
+- [《复联5》无剧透点评！哈哈！](http://www.play.hengshemaoyi.cn/xiju/3494466.htm)
+- [为什么外卖都要二三十分钟才能到?](http://www.movie.hkepx.cn/xiju/9162988.htm)
+- [网红白虎「宫百万」在乌克兰遭举报带走，主人称后续可能把老虎带回中国，具体情况如何？带回中国可行吗？](http://www.play.hengshemaoyi.cn/xiju/7333509.htm)
+- [澳大利亚央行抛售 36 吨黄金，接近该行黄金持仓总量的一半，释放了什么信号？](http://www.daogukj.com/xfhybzga/)
+- [高市早苗G20峰会6个鞠躬被批作秀](http://www.play.hengshemaoyi.cn/xiju/1317427.htm)
 
 </details>
 
 ## 原始来源
 
-- [雪天有人点外卖存负罪感 外卖员回应](https://www.baidu.com/s?wd=%E9%9B%AA%E5%A4%A9%E6%9C%89%E4%BA%BA%E7%82%B9%E5%A4%96%E5%8D%96%E5%AD%98%E8%B4%9F%E7%BD%AA%E6%84%9F+%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94&sa=fyb_news&rsv_dl=fyb_news)
+- [莫言宣布将《檀香刑》改名《甲乙丙丁》](https://www.baidu.com/s?wd=%E8%8E%AB%E8%A8%80%E5%AE%A3%E5%B8%83%E5%B0%86%E3%80%8A%E6%AA%80%E9%A6%99%E5%88%91%E3%80%8B%E6%94%B9%E5%90%8D%E3%80%8A%E7%94%B2%E4%B9%99%E4%B8%99%E4%B8%81%E3%80%8B&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: d0f59cfbd50c10b4b864 -->
+<!-- content-fingerprint: 8cc8c67944838ead3356 -->
