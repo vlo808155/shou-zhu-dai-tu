@@ -1,12 +1,12 @@
 [热点索引](README.md)
 
-# 复仇者联盟5真是塑料感满满
+# 复联5 滥用死亡
 
-> 来源：微博热搜 · 排名：第 8 位 · 热度：52738 · 分类：电影 · 更新：2026-12-17T03:51:49+08:00
+> 来源：微博热搜 · 排名：第 8 位 · 热度：226027 · 分类：电影 · 更新：2026-12-17T09:20:05+08:00
 
 ## 热点正文
 
-根据微博热搜当前公开榜单，“复仇者联盟5真是塑料感满满”位列第 8 位，公开热度指标为 52738，榜单分类为“电影”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“复联5 滥用死亡”位列第 8 位，公开热度指标为 226027，榜单分类为“电影”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
 微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
@@ -18,18 +18,18 @@
 
 ## 相关热点
 
-- [车船税将进行调整](yi-fan-feng-shun.md)
-- [DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？](yi-ming-jing-ren.md)
-- [她每天都来杀我【AI全民制作人】](yi-jian-shuang-diao.md)
-- [莫言宣布将《檀香刑》改名《甲乙丙丁》](shou-zhu-dai-tu.md)
+- [国家将对猪肉价格释放什么组合拳](yi-fan-feng-shun.md)
+- [武汉这轮暴雪为什么下得又急又大？](yi-ming-jing-ren.md)
+- [我超威！《复联5》49分拉胯开局！真的那么烂？](yi-jian-shuang-diao.md)
+- [吴克群、明道等遭威胁 国台办回应](shou-zhu-dai-tu.md)
 
 ## 站内推荐
 
-- [民航局回应充电宝新规](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qi-shang-ba-xia.md)
-- [李雪琴脸没什么变化只有身体瘦了](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/zhi-shang-tan-bing.md)
-- [TEC无缘刺激杯决赛](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/zi-xiang-mao-dun.md)
-- [龙餐馆进入奥斯卡国际影片短名单](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/xue-fu-wu-che.md)
-- [南京一医院1小时接诊5例雪天摔伤者](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/ming-cha-qiu-hao.md)
+- [以军误击致联合国维和人员死亡](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qi-shang-ba-xia.md)
+- [C罗生涯991球](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/zhi-shang-tan-bing.md)
+- [C罗千球倒计时](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/zi-xiang-mao-dun.md)
+- [托比版蜘蛛侠复联5打戏](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/xue-fu-wu-che.md)
+- [5岁孩子疑因流感引发心肌炎去世](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/ming-cha-qiu-hao.md)
 
 ## 相关资讯
 
@@ -37,62 +37,62 @@
 <summary>展开更多相关内容</summary>
 
 - [看不见的六张网 托起热气腾腾的日子](http://www.play.hengshemaoyi.cn/kongbu/9642961.htm)
-- [南京一医院1小时接诊5例雪天摔伤者](http://www.daogukj.com/cmyxzqtz/)
-- [龙餐馆进入奥斯卡国际影片短名单](http://www.play.hengshemaoyi.cn/xiju/6245327.htm)
-- [顺直大改造S2EP4----金牌调解rapper和小蛋糕的世纪争端！](http://www.movie.hkepx.cn/movie/2501356.htm)
-- [混乱稀碎！《复联5》看完主观评价！电影到底如何？](http://www.daogukj.com/ojwknvji/)
-- [刘德华朱丽蒨被偶遇](http://www.daogukj.com/2178083)
-- [你的家乡有哪些「名人」，本地人却不太知道？](http://www.play.hengshemaoyi.cn/xiju/7257639.htm)
-- [问界新 M7 上市 1 小时大定突破 5800 台，该车型热销的核心原因是什么？](http://www.play.hengshemaoyi.cn/xiju/1338838.htm)
-- [大雪停课日一年级萌娃包场上学](http://www.daogukj.com/1763072)
-- [须鲸：独属此生此世的奇观](http://www.daogukj.com/8155971)
-- [莫言宣布将《檀香刑》改名《甲乙丙丁》](http://www.play.hengshemaoyi.cn/xiju/5641606.htm)
-- [武汉这轮暴雪为什么下得又急又大？](http://www.daogukj.com/6164330)
-- [穷人写爽文 VS 穷人写落魄](http://www.movie.hkepx.cn/movie/1564233.htm)
-- [如何看待《原神》7.3版本剧情？](http://www.play.hengshemaoyi.cn/xiju/4361019.htm)
-- [毁灭博士喝大了！非得跟他们打](http://www.daogukj.com/agvcmxmf/)
-- [网传“河南濮阳地震”不实](http://www.daogukj.com/qklffuer/)
-- [孩子小时候是立规矩严管好还是顺其自然好？](http://www.play.hengshemaoyi.cn/xiju/5190915.htm)
-- [车船税将进行调整](http://www.daogukj.com/0737886)
-- [Suk回应TEC无缘刺激杯决赛](http://www.movie.hkepx.cn/xiju/7431665.htm)
+- [5岁孩子疑因流感引发心肌炎去世](http://www.daogukj.com/cmyxzqtz/)
+- [托比版蜘蛛侠复联5打戏](http://www.play.hengshemaoyi.cn/xiju/6245327.htm)
+- [天津靠海，为什么要从别的地方调水?](http://www.movie.hkepx.cn/movie/2501356.htm)
+- [14岁少年反抗霸凌被羁押336天，无罪释放后不接受检方道歉，司法道歉有何标准？道歉之外还应如何纠错？](http://www.daogukj.com/ojwknvji/)
+- [女子带狗吃自助火锅门店永久关停](http://www.daogukj.com/2178083)
+- [证监会再提输入性风险](http://www.play.hengshemaoyi.cn/xiju/7257639.htm)
+- [网传“河南濮阳地震了”不实](http://www.play.hengshemaoyi.cn/xiju/1338838.htm)
+- [那些初中辍学的农村女生的路该往哪里走？【农村青年录】](http://www.daogukj.com/1763072)
+- [DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？](http://www.daogukj.com/8155971)
+- [吴克群、明道等遭威胁 国台办回应](http://www.play.hengshemaoyi.cn/xiju/5641606.htm)
+- [如何看待《复仇者联盟5》开分6.3，系列最低，高了还是低了？实至名归吗？](http://www.daogukj.com/6164330)
+- [毁灭博士准备征服宇宙，灭霸却让他的军团写作业了【复联5平行宇宙】](http://www.movie.hkepx.cn/movie/1564233.htm)
+- [特朗普点名赖清德 “台独”遭暴击](http://www.play.hengshemaoyi.cn/xiju/4361019.htm)
+- [大牙 || 27考研政治——分析题抄材料教程！](http://www.daogukj.com/agvcmxmf/)
+- [完美的时间线](http://www.daogukj.com/qklffuer/)
+- [越南经济起飞 中国机会会被抢走吗](http://www.play.hengshemaoyi.cn/xiju/5190915.htm)
+- [国家将对猪肉价格释放什么组合拳](http://www.daogukj.com/0737886)
+- [好几百块的羊毛衫 洗一次就成了童装](http://www.movie.hkepx.cn/xiju/7431665.htm)
 - [“六张网”托起热气腾腾的日子](http://www.daogukj.com/igpatdfc/)
-- [当姐弟在回家路上偶遇：](http://www.daogukj.com/4475902)
-- [如何看待《复仇者联盟5》豆瓣开分6.3，系列最低，高了还是低了？实至名归吗？](http://www.daogukj.com/6579509)
-- [DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？](http://www.movie.hkepx.cn/xiju/5461514.htm)
-- [【零基础学中餐】第一课：刀工入门！厨房小白也能听懂的基本功](http://www.play.hengshemaoyi.cn/kongbu/6140986.htm)
-- [李雪琴脸没什么变化只有身体瘦了](http://www.daogukj.com/2214905)
-- [男子钓上3斤半大黄鱼3000元卖掉](http://www.play.hengshemaoyi.cn/xiju/7790903.htm)
-- [关晓彤被李佳琦的狗震惊了](http://www.play.hengshemaoyi.cn/xiju/9900701.htm)
-- [最后一批00后要成年了](http://www.daogukj.com/4430972)
-- [甲亢哥弟弟沉迷中式零食吃不停](http://www.movie.hkepx.cn/xiju/8019376.htm)
-- [武汉暴雪后又有暴雪](http://www.movie.hkepx.cn/movie/0123120.htm)
-- [白小纯咚咚最后一把连追14分](http://www.movie.hkepx.cn/xiju/8033346.htm)
-- [华谊兄弟股价跌破1元](http://www.play.hengshemaoyi.cn/xiju/9533426.htm)
-- [红果免费模式 变味](http://www.daogukj.com/8763764)
-- [如何评价《复仇者联盟 5》中的雷神？](http://www.daogukj.com/jqstllvn/)
-- [这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！](http://www.daogukj.com/1298524)
-- [怎么看待deepseek v4.1 flash 1214在AA榜单拿下41分？符合你心理预期吗？](http://www.play.hengshemaoyi.cn/xiju/0911267.htm)
-- [国防部第二位80后发言人来了](http://www.daogukj.com/3314823)
-- [特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动，如何理解这一表态？](http://www.play.hengshemaoyi.cn/kongbu/1318289.htm)
-- [我超威！《复联5》49分拉胯开局！真的那么烂？](http://www.movie.hkepx.cn/xiju/6376636.htm)
-- [特朗普：不支持台湾地区领导人的举动](http://www.play.hengshemaoyi.cn/kongbu/4440369.htm)
-- [吴一把！](http://www.play.hengshemaoyi.cn/kongbu/9214533.htm)
-- [网络辟谣沙龙第四季在西安举行](http://www.daogukj.com/pcyxvqcb/)
-- [网红白虎「宫百万」在乌克兰遭举报带走，主人称后续可能把老虎带回中国，具体情况如何？带回中国可行吗？](http://www.daogukj.com/7344740)
-- [中美元首迈阿密会晤为何规格特殊](http://www.play.hengshemaoyi.cn/xiju/0530695.htm)
-- [为什么外卖都要二三十分钟才能到?](http://www.daogukj.com/okofdfns/)
-- [三甲医院干部被举报接受有偿陪侍](http://www.play.hengshemaoyi.cn/xiju/3879793.htm)
-- [《复联5》看完了，失望……](http://www.play.hengshemaoyi.cn/kongbu/9487452.htm)
-- [大牙 || 27考研政治——分析题抄材料教程！](http://www.movie.hkepx.cn/movie/3905354.htm)
-- [高市早苗G20记者会避谈无核三原则](http://www.play.hengshemaoyi.cn/kongbu/3020824.htm)
-- [博主晒百万捐款截图实际捐一毛](http://www.play.hengshemaoyi.cn/xiju/0734597.htm)
+- [为什么有的说法认为黄瓜和花生是相克的呢？吃了会肚子疼吗？](http://www.daogukj.com/4475902)
+- [如何看待比亚迪与巴西工厂建筑公司取消合同？可能是受哪些因素影响？](http://www.daogukj.com/6579509)
+- [武汉这轮暴雪为什么下得又急又大？](http://www.movie.hkepx.cn/xiju/5461514.htm)
+- [莆田马拉松赛前 5 天封路被指扰民影响送娃上学，赛事管制该如何平衡办赛和民生需求？](http://www.play.hengshemaoyi.cn/kongbu/6140986.htm)
+- [C罗生涯991球](http://www.daogukj.com/2214905)
+- [杨幂手握多部爆剧](http://www.play.hengshemaoyi.cn/xiju/7790903.htm)
+- [中国首次迈入极高人类发展水平](http://www.play.hengshemaoyi.cn/xiju/9900701.htm)
+- [没有新手机，也没有新产品，但要开个万人的盛典？！](http://www.daogukj.com/4430972)
+- [胖东来发布“洗发水”调查报告](http://www.movie.hkepx.cn/xiju/8019376.htm)
+- [明年AI带来的冲击感将是今年的十倍](http://www.movie.hkepx.cn/movie/0123120.htm)
+- [高市早苗被35分钟日美会谈泼冷水](http://www.movie.hkepx.cn/xiju/8033346.htm)
+- [G20落幕： 各国都想要得到什么？](http://www.play.hengshemaoyi.cn/xiju/9533426.htm)
+- [K:吼辣~我要炸了| Au:？！刚刚炸了啥！？我再睡会](http://www.daogukj.com/8763764)
+- [两只A股提前锁定退市](http://www.daogukj.com/jqstllvn/)
+- [毁灭博士喝大了！非得跟他们打](http://www.daogukj.com/1298524)
+- [湖北5地积雪深度突破12月极值](http://www.play.hengshemaoyi.cn/xiju/0911267.htm)
+- [“中原粮仓”韧性足](http://www.daogukj.com/3314823)
+- [胖东来发布「卡蓓诺洗发水阶段调查报告」回应「假洋牌」争论，将暂下架该商品，后续核验工作该如何推进？](http://www.play.hengshemaoyi.cn/kongbu/1318289.htm)
+- [须鲸：独属此生此世的奇观](http://www.movie.hkepx.cn/xiju/6376636.htm)
+- [中央多部门集中增设省部级新闻发言人](http://www.play.hengshemaoyi.cn/kongbu/4440369.htm)
+- [百度文心智能体平台宣布 12 月 31 日停运，背后有何考量？目前各大厂的智能体业务布局有何变化？](http://www.play.hengshemaoyi.cn/kongbu/9214533.htm)
+- [许晋亨有多爱李嘉欣](http://www.daogukj.com/pcyxvqcb/)
+- [怎样看待一年多内充电宝已迎三次标准变化，成了「年抛」，消费者只能被迫反复买单？商家该负责售后吗？](http://www.daogukj.com/7344740)
+- [90岁焦晃再演乾隆](http://www.play.hengshemaoyi.cn/xiju/0530695.htm)
+- [C罗儿子将获首份职业合同](http://www.daogukj.com/okofdfns/)
+- [我和甲亢哥cos 了我最喜欢的角色](http://www.play.hengshemaoyi.cn/xiju/3879793.htm)
+- [如何评价中国足协主席宋凯称「中国足球绝对值得投资，当下是最好时代窗口」？](http://www.play.hengshemaoyi.cn/kongbu/9487452.htm)
+- [穷人写爽文 VS 穷人写落魄](http://www.movie.hkepx.cn/movie/3905354.htm)
+- [甲亢哥弟弟沉迷中式零食吃不停](http://www.play.hengshemaoyi.cn/kongbu/3020824.htm)
+- [山东舰入列七周年](http://www.play.hengshemaoyi.cn/xiju/0734597.htm)
 
 </details>
 
 ## 原始来源
 
-- [复仇者联盟5真是塑料感满满](https://s.weibo.com/weibo?q=%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E7%9C%9F%E6%98%AF%E5%A1%91%E6%96%99%E6%84%9F%E6%BB%A1%E6%BB%A1)
+- [复联5 滥用死亡](https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%20%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: c818805a4da362583ae1 -->
+<!-- content-fingerprint: 0f18efb74676cc402bca -->
