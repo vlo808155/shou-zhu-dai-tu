@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 如果太阳熄灭 1 秒钟的话，地球上会在8分20秒后黑一秒钟吗？
+# 郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？
 
-> 来源：知乎热榜 · 排名：第 5 位 · 热度：229 万热度 · 分类：问答 · 更新：2026-12-20T22:51:49+08:00
+> 来源：知乎热榜 · 排名：第 5 位 · 热度：269 万热度 · 分类：问答 · 更新：2026-12-21T03:08:41+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“如果太阳熄灭 1 秒钟的话，地球上会在8分20秒后黑一秒钟吗？”位列第 5 位，公开热度指标为 229 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？”位列第 5 位，公开热度指标为 269 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：引用大佬的完整描述，即假设整个太阳表面能够在同一时刻完全停止发光，并且在1秒钟之后同时恢复发光
+来源公开摘要显示：终于发出来了 《流浪地球2》观影团映后，博主提问导演郭帆《球3》首支预告片放出来后，对网友们的反应是否有预期？ 郭帆：“之前也剪了两版短预告，但最后直接放了正片片段，原因其实没有大家想那么复杂，也没有那么多的处心积虑。一切都基于我们的视效有没有做完，之前剪的短镜头没有特效就怼不上，怼不上我就发不出来，所以我只能先找一个能发出来的。” 今天（12-18）距离《球3》上映倒计时50天，但是郭帆透露他们还有 38 天就必须要交片了。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [隋坡做菜|一块羊肉五种做法!看完就是羊肉精通！](po-fu-chen-zhou.md)
-- [海关查获爆炸式铆钉100万个](bei-shui-yi-zhan.md)
+- [GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。](po-fu-chen-zhou.md)
+- [林允上台领奖摔倒](bei-shui-yi-zhan.md)
 - [林允摔倒台下艺人的反应](zhi-shang-tan-bing.md)
 - [奥司他韦或增危重流感患者死亡风险](wei-wei-jiu-zhao.md)
 
 ## 站内推荐
 
-- [DeepSeek 3FS 出来了，大伙咋评价？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
+- [现在怎么没有C919的消息了？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
 - [日本上空出现大量乌鸦，网友惊叹宛如末日，可能是受前几日北海道地震影响吗？乌鸦聚群可能还出于哪些原因？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
-- [卢特尼克在国会接受质询后英伟达股价大涨，后续还将面临哪些监管与调查约束？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
-- [男子被录用后辞掉 23 万年薪工作，入职时被新公司拉黑，法院判赔 8.9 万余元，这赔偿能弥补损失吗？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
-- [萝卜有哪些家常烹饪做法？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
+- [歼-20A 完成无战机实现过的垂直环形机动，该动作实战价值体现在哪些方面？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
+- [倘若我分别不用笔、墨、纸、砚、手写字呢？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
+- [GPT6.3 Astra回答“人应该怎样度过一生？”竟然如此感性和通透！](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [如何评价小罗伯特·唐尼在《复仇者联盟 5》中饰演的毁灭博士？](http://www.daogukj.com/epcjcrex/)
-- [单曲循环 | 《call your name》雪化了怎么办？说明东方的太阳升起了。](http://www.movie.hkepx.cn/xiju/7554306.htm)
-- [租客做饭遇燃气爆炸离世 法院判了](http://www.daogukj.com/7098171)
+- [如何评价智谱预计将在12月推出约3万亿参数的GLM-5.5？](http://www.daogukj.com/epcjcrex/)
+- [租客做饭遇燃气爆炸离世 法院判了](http://www.movie.hkepx.cn/xiju/7554306.htm)
+- [花稚](http://www.daogukj.com/7098171)
 - [如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？](http://www.play.hengshemaoyi.cn/kongbu/4641357.htm)
 - [【独家】牧神记 第114集 父与子](http://www.daogukj.com/5595330)
-- [AG领域被禁赛](http://www.movie.hkepx.cn/xiju/4881611.htm)
-- [特朗普夫人发G20合影高市只露头发](http://www.daogukj.com/2794428)
-- [复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】](http://www.movie.hkepx.cn/movie/0220033.htm)
-- [高校要求学生直播带货到晚 10 点，这种「教学改革」真能学到知识吗？会带来哪些问题？](http://www.daogukj.com/3787812)
-- [沈腾听到周深得奖的反应](http://www.movie.hkepx.cn/movie/2410306.htm)
-- [《天下第一刀》【年度动画巡礼】](http://www.movie.hkepx.cn/movie/4961738.htm)
-- [纯稚](http://www.movie.hkepx.cn/xiju/4077836.htm)
-- [网友自制羊年春晚宣传片火了](http://www.play.hengshemaoyi.cn/xiju/0150486.htm)
-- [萝卜有哪些家常烹饪做法？](http://www.daogukj.com/rrqdxtcv/)
+- [PEL 领域](http://www.movie.hkepx.cn/xiju/4881611.htm)
+- [媒体：别把路边车位当“印钞机”](http://www.daogukj.com/2794428)
+- [隋坡做菜|一块羊肉五种做法!看完就是羊肉精通！](http://www.movie.hkepx.cn/movie/0220033.htm)
+- [我们拍到了蓝鲸！](http://www.daogukj.com/3787812)
+- [马思纯星光大赏氛围感拉满](http://www.movie.hkepx.cn/movie/2410306.htm)
+- [老人2.8万丧葬费被10岁孙女充进游戏](http://www.movie.hkepx.cn/movie/4961738.htm)
+- [刘德华演唱会女儿现身捧场](http://www.movie.hkepx.cn/xiju/4077836.htm)
+- [宫百万](http://www.play.hengshemaoyi.cn/xiju/0150486.htm)
+- [GPT6.3 Astra回答“人应该怎样度过一生？”竟然如此感性和通透！](http://www.daogukj.com/rrqdxtcv/)
 - [官方辟谣“长葛市要划给郑州”](http://www.daogukj.com/5407672)
-- [媒体：别把路边车位当“印钞机”](http://www.daogukj.com/9043091)
-- [我们拍到了蓝鲸！](http://www.daogukj.com/9116005)
+- [古代杀死一名重甲兵有多难？](http://www.daogukj.com/9043091)
+- [超人嘘嘘模拟器](http://www.daogukj.com/9116005)
 - [浴帽式保鲜膜增塑剂超标不能用？不实](http://www.play.hengshemaoyi.cn/kongbu/0900890.htm)
-- [马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】](http://www.daogukj.com/eqgomafp/)
-- [GPT6.3 Astra回答“人应该怎样度过一生？”竟然如此感性和通透！](http://www.daogukj.com/7605991)
+- [荣誉都是选手自己打出来的](http://www.daogukj.com/eqgomafp/)
+- [张雪悬赏1000万让孙继海、董路踢一场](http://www.daogukj.com/7605991)
 - [濒死病猪事件60人被采取刑事强制措施](http://www.play.hengshemaoyi.cn/kongbu/3874413.htm)
-- [台舆论称特朗普提中国台湾并非口误](http://www.movie.hkepx.cn/movie/4360714.htm)
-- [张雪悬赏1000万让孙继海、董路踢一场](http://www.daogukj.com/4727961)
-- [妖怪自来也PV及技能初探 | 豪杰物语 妖世新篇](http://www.play.hengshemaoyi.cn/xiju/8316797.htm)
-- [发展AI不是为了让你们做这些神经游戏的啊喂](http://www.movie.hkepx.cn/xiju/3457747.htm)
-- [宫百万](http://www.movie.hkepx.cn/movie/9116389.htm)
-- [养老金明年将适当提高](http://www.play.hengshemaoyi.cn/xiju/0605267.htm)
-- [王楚然嘟嘟嘴可爱值拉满](http://www.movie.hkepx.cn/movie/6275425.htm)
+- [ddr4内存条大概还能用多久？](http://www.movie.hkepx.cn/movie/4360714.htm)
+- [胡先煦截爆星光小赏](http://www.daogukj.com/4727961)
+- [得了癌症，我们医生可能死的最快，因为太过了解，所以对它的恐惧远超普通人](http://www.play.hengshemaoyi.cn/xiju/8316797.htm)
+- [沈腾颁奖黄景瑜憋笑失败](http://www.movie.hkepx.cn/xiju/3457747.htm)
+- [谁在分走网约车司机的钱](http://www.movie.hkepx.cn/movie/9116389.htm)
+- [60人涉宰销病猪被采取强制措施](http://www.play.hengshemaoyi.cn/xiju/0605267.htm)
+- [卢特尼克在国会接受质询后英伟达股价大涨，后续还将面临哪些监管与调查约束？](http://www.movie.hkepx.cn/movie/6275425.htm)
 - [外媒关注中国持续筑牢“三农”发展基础](http://www.daogukj.com/6962158)
-- [喜鹊在颐和园昆明湖冰面行走一直打滑](http://www.movie.hkepx.cn/movie/3536173.htm)
-- [月薪过万的护工岗在等新人入局](http://www.daogukj.com/5602314)
-- [美联储2027年或再加息两次谁将受冲击](http://www.daogukj.com/rhzksqyv/)
-- [女子买苹果18pm被强卖配件当场摔新机](http://www.daogukj.com/ciddvmwp/)
-- [国内电影圈是不是已经迎来它的“雅达利大崩溃”了？](http://www.movie.hkepx.cn/xiju/5158718.htm)
-- [沈腾看台本像老人看报纸](http://www.movie.hkepx.cn/xiju/4192777.htm)
-- [史密斯先生在备考](http://www.movie.hkepx.cn/xiju/6976677.htm)
-- [梅拉尼娅发G20合影高市早苗只露头发](http://www.play.hengshemaoyi.cn/xiju/0342188.htm)
-- [60人涉宰销病猪被采取强制措施](http://www.play.hengshemaoyi.cn/xiju/7995473.htm)
-- [“短剧女王”徐艺真获奖](http://www.play.hengshemaoyi.cn/xiju/7670234.htm)
-- [今年汽车召回记录一百多个](http://www.daogukj.com/3262256)
-- [歼-20A 完成无战机实现过的垂直环形机动，该动作实战价值体现在哪些方面？](http://www.daogukj.com/2924239)
-- [即将年满42岁的詹姆斯在76人还能高效砍下21+7+6，他靠什么保持这种竞技状态？](http://www.play.hengshemaoyi.cn/kongbu/1622084.htm)
-- [海关查获爆炸式铆钉100万个](http://www.play.hengshemaoyi.cn/xiju/9975219.htm)
-- [DeepSeek 3FS 出来了，大伙咋评价？](http://www.daogukj.com/cszxbbqq/)
-- [我在一个县城环球旅行！被狂加微信](http://www.movie.hkepx.cn/movie/9183199.htm)
+- [张凌赫绷不住了](http://www.movie.hkepx.cn/movie/3536173.htm)
+- [马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】](http://www.daogukj.com/5602314)
+- [宝宝看到妈妈输液瓶快空了跑去找护士](http://www.daogukj.com/rhzksqyv/)
+- [明星们看王楚然黄景瑜的表情](http://www.daogukj.com/ciddvmwp/)
+- [DeepSeek 3FS 出来了，大伙咋评价？](http://www.movie.hkepx.cn/xiju/5158718.htm)
+- [你觉得青稚和白小纯应该和好吗？](http://www.movie.hkepx.cn/xiju/4192777.htm)
+- [55岁沈阳保洁大叔关掉打赏不带货](http://www.movie.hkepx.cn/xiju/6976677.htm)
+- [黑龙江提级调查宰销濒死病猪问题](http://www.play.hengshemaoyi.cn/xiju/0342188.htm)
+- [“大睡理论”火到国外](http://www.play.hengshemaoyi.cn/xiju/7995473.htm)
+- [花3万多装的楼梯像满地掉头发](http://www.play.hengshemaoyi.cn/xiju/7670234.htm)
+- [阿森纳vs曼联](http://www.daogukj.com/3262256)
+- [《天下第一刀》【年度动画巡礼】](http://www.daogukj.com/2924239)
+- [约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】](http://www.play.hengshemaoyi.cn/kongbu/1622084.htm)
+- [林允上台领奖摔倒](http://www.play.hengshemaoyi.cn/xiju/9975219.htm)
+- [现在怎么没有C919的消息了？](http://www.daogukj.com/cszxbbqq/)
+- [扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】](http://www.movie.hkepx.cn/movie/9183199.htm)
 - [哈尔滨病猪事件 60 人被采取刑事强制措施，后续将如何调查？涉事者面临哪些责任？](http://www.daogukj.com/zmttmgkb/)
-- [脑婆，你带我走吧带我走吧！！！【泛式】](http://www.movie.hkepx.cn/xiju/7610500.htm)
-- [孙俪自嘲将来是全家最矮的人](http://www.movie.hkepx.cn/xiju/6364739.htm)
+- [《子弹般の拳头》](http://www.movie.hkepx.cn/xiju/7610500.htm)
+- [孙千走得太好看了](http://www.movie.hkepx.cn/xiju/6364739.htm)
 - [冷到超级加“被”！0℃线直抵南岭](http://www.daogukj.com/5178801)
-- [秦海璐斩获年度影响力剧集演员](http://www.play.hengshemaoyi.cn/xiju/7159379.htm)
+- [国内电影圈是不是已经迎来它的“雅达利大崩溃”了？](http://www.play.hengshemaoyi.cn/xiju/7159379.htm)
 
 </details>
 
 ## 原始来源
 
-- [如果太阳熄灭 1 秒钟的话，地球上会在8分20秒后黑一秒钟吗？](https://www.zhihu.com/question/2116914100223604266)
+- [郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？](https://www.zhihu.com/question/2117440171943663079)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 75774010c7c404dca0df -->
+<!-- content-fingerprint: 1d01a6454d9766453812 -->
