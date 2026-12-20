@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 《兰香如故》一晚拿了8个奖
+# 念不雅ID是在消耗职业身份公信力
 
-> 来源：百度热搜 · 排名：第 7 位 · 热度：7142265 · 分类：新 · 更新：2026-12-20T10:26:47+08:00
+> 来源：微博热搜 · 排名：第 8 位 · 热度：489053 · 分类：电竞 · 更新：2026-12-20T16:39:07+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“《兰香如故》一晚拿了8个奖”位列第 7 位，公开热度指标为 7142265，榜单分类为“新”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“念不雅ID是在消耗职业身份公信力”位列第 8 位，公开热度指标为 489053，榜单分类为“电竞”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：第32届金鹅奖颁奖结果公布，古装偶像剧《兰香如故》当晚一举拿下8项大奖，成为全场最大赢家。
+微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯` `新`
+`微博热搜` `实时热搜` `热点资讯` `电竞`
 
 ## 相关热点
 
-- [男友和异性抖音养火花该分吗](yi-gu-zuo-qi.md)
-- [多数985高校已出现本研倒挂现象](yi-zi-qian-jin.md)
-- [你都见过哪些最奇怪的汉字？](yi-fan-feng-shun.md)
-- [保持安静，直到好运来](yi-ming-jing-ren.md)
+- [南宁马拉松实现水果自由](yi-gu-zuo-qi.md)
+- [为什么学校只教going to，而口语中从来都是gonna？](yi-zi-qian-jin.md)
+- [小时候我就这样打架](yi-fan-feng-shun.md)
+- [《复联5》 信息过载](yi-ming-jing-ren.md)
 
 ## 站内推荐
 
-- [扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
-- [《天下第一刀》【年度动画巡礼】](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
-- [刘思慕第一次参加漫威晚宴没人理](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
-- [又一位《中国好声音》歌手去世年仅40岁](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
-- [中央巡查组反馈情况 山西省省长表态](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
+- [《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
+- [人民日报谈发朋友圈幸福者退让](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
+- [奥司他韦或增危重流感患者死亡风险](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
+- [Ming加入WBG](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
+- [腾讯视频星光大赏节目单出炉](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [男友和异性抖音养火花该分吗](http://www.play.hengshemaoyi.cn/kongbu/5269516.htm)
-- [国民舅舅想和我一起评车，这能行吗？](http://www.daogukj.com/pqasrvfj/)
-- [博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？](http://www.play.hengshemaoyi.cn/kongbu/6953634.htm)
-- [朋友说，他在MC复刻了《Call Your name》](http://www.play.hengshemaoyi.cn/xiju/4182468.htm)
-- [如何看待比亚迪在英国硬刚捷豹路虎，正式起诉依法维护自身设计权益？](http://www.daogukj.com/1017431)
-- [酒鬼女神OP｜但是纯手绘亿帧版 【bilibilionly同人扶持计划】](http://www.movie.hkepx.cn/xiju/1919727.htm)
-- [清华博士用AI攻破数学难题为何被封号](http://www.play.hengshemaoyi.cn/kongbu/2389385.htm)
-- [河南爱发钱老板称退休后把企业分员工](http://www.daogukj.com/eczaycvr/)
-- [-30°C中俄边境，东北人vs俄罗斯人，没想到倒霉的是我...](http://www.daogukj.com/yesbcxgy/)
-- [美的已经不是原来的美的了](http://www.play.hengshemaoyi.cn/kongbu/2268821.htm)
-- [广东室友第一次见到大雪不愿进屋](http://www.daogukj.com/1514619)
-- [广东还要冷多久](http://www.daogukj.com/7229320)
-- [单打世界冠军石宇奇2-1险胜羽龙1号机器人，羽毛球机器人现在发展到了什么水平？](http://www.daogukj.com/9862646)
-- [小时候我就这样打架](http://www.play.hengshemaoyi.cn/xiju/2879856.htm)
-- [为什么刘德华始终在香港娱乐圈中心](http://www.movie.hkepx.cn/xiju/0680178.htm)
-- [多地鼓励一周休2.5天](http://www.play.hengshemaoyi.cn/xiju/0371775.htm)
-- [中国以自身发展为世界提供新机遇](http://www.play.hengshemaoyi.cn/xiju/1127717.htm)
-- [脑瘫女孩被帅小伙倒追已结婚怀孕](http://www.daogukj.com/xtnnkhps/)
-- [在这个世界上，满10岁时，你会被锁在门外【AI全民制作人】](http://www.play.hengshemaoyi.cn/kongbu/7644899.htm)
-- [微信马赛克无法被AI还原](http://www.play.hengshemaoyi.cn/xiju/5097167.htm)
-- [李斌穿妻子旗下服饰出席活动](http://www.movie.hkepx.cn/xiju/7245859.htm)
-- [“烂智驾不配收费 好智驾不该免费”](http://www.movie.hkepx.cn/xiju/0748643.htm)
-- [特朗普称中国台湾让台当局气急败坏](http://www.daogukj.com/7402023)
-- [为什么“穷”字是穴宝盖加个力，而“富”字下面有一个口加一个田？](http://www.play.hengshemaoyi.cn/kongbu/5443100.htm)
-- [女歌手伍佳丽病逝年仅40岁](http://www.daogukj.com/aftpkacm/)
-- [刘德华14岁女儿现身演唱会](http://www.movie.hkepx.cn/movie/2312956.htm)
-- [“004型航母”会成为全球史上最大战舰吗？](http://www.play.hengshemaoyi.cn/kongbu/4823974.htm)
-- [新聊斋朱尔旦换心后嫌弃妻子](http://www.daogukj.com/zoxyezyv/)
-- [妈妈回应27岁脑瘫女孩结婚怀孕](http://www.daogukj.com/2322655)
-- [为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？](http://www.movie.hkepx.cn/movie/3668600.htm)
-- [“泽连斯基最忌惮的那个人杀回来了”](http://www.daogukj.com/6111077)
-- [刘思慕第一次参加漫威晚宴没人理](http://www.movie.hkepx.cn/xiju/1768070.htm)
-- [好声音学员伍佳丽离世](http://www.movie.hkepx.cn/xiju/4446306.htm)
-- [中央考核巡查组暗访江苏](http://www.movie.hkepx.cn/movie/3688649.htm)
-- [自媒体称胖东来新乡旧址租金降到 400 万仍无人整体承租，还有盘活机会吗？](http://www.play.hengshemaoyi.cn/kongbu/4226971.htm)
-- [白小纯输了粉丝群发言](http://www.daogukj.com/8802551)
-- [中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？](http://www.play.hengshemaoyi.cn/xiju/6879576.htm)
-- [“三农”发展新图景](http://www.movie.hkepx.cn/movie/3363630.htm)
-- [郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？](http://www.daogukj.com/gflssozy/)
-- [特朗普直接表态台湾属于中国](http://www.daogukj.com/qvclnbfi/)
-- [这几种慢性炎症要格外警惕](http://www.movie.hkepx.cn/movie/5025610.htm)
-- [史泰龙称成名后母亲希望他立即死去](http://www.movie.hkepx.cn/movie/4923761.htm)
-- [唐艺昕瘦成这样了礼服还勒](http://www.play.hengshemaoyi.cn/xiju/3290638.htm)
-- [钟丽缇冻得全程捂着肚子](http://www.play.hengshemaoyi.cn/kongbu/3540195.htm)
-- [巡演，提瓦特！！【原神旅途正长 × bilibilionly】](http://www.daogukj.com/heymhest/)
-- [张亚中：台海唯一现状就是一个中国](http://www.daogukj.com/4552622)
-- [《东方体育日报》称国足非赛时集训只会起反向作用，该观点是否合理？](http://www.play.hengshemaoyi.cn/kongbu/2437413.htm)
-- [《平泽唯vs伏黑甚尔》 根本没有这样的轻音少女！](http://www.daogukj.com/1018065)
-- [《天下第一刀》【年度动画巡礼】](http://www.movie.hkepx.cn/xiju/1684044.htm)
-- [马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】](http://www.movie.hkepx.cn/xiju/3549037.htm)
+- [南宁马拉松实现水果自由](http://www.play.hengshemaoyi.cn/kongbu/5269516.htm)
+- [脑瘫女孩被帅小伙追求已结婚怀孕](http://www.daogukj.com/pqasrvfj/)
+- [结局！假如每过一天，你家附近就会出现一只怪物，第二十天](http://www.play.hengshemaoyi.cn/kongbu/6953634.htm)
+- [36岁文科状元称空气有毒食物有害](http://www.play.hengshemaoyi.cn/xiju/4182468.htm)
+- [在宿舍举办了一场校运会！](http://www.daogukj.com/1017431)
+- [高校要求学生轮流直播带货到晚10点](http://www.movie.hkepx.cn/xiju/1919727.htm)
+- [自媒体称胖东来新乡旧址租金降到 400 万仍无人整体承租，还有盘活机会吗？](http://www.play.hengshemaoyi.cn/kongbu/2389385.htm)
+- [我们拍到了蓝鲸！](http://www.daogukj.com/eczaycvr/)
+- [中通快递暂停涉事网点国际业务](http://www.daogukj.com/yesbcxgy/)
+- [横店暴雪必出爆剧](http://www.play.hengshemaoyi.cn/kongbu/2268821.htm)
+- [妖怪自来也PV及技能初探 | 豪杰物语 妖世新篇](http://www.daogukj.com/1514619)
+- [养老金明年将适当提高](http://www.daogukj.com/7229320)
+- [【独家】牧神记 第114集 父与子](http://www.daogukj.com/9862646)
+- [约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】](http://www.play.hengshemaoyi.cn/xiju/2879856.htm)
+- [如果太阳熄灭 1 秒钟的话，地球上会在8分20秒后黑一秒钟吗？](http://www.movie.hkepx.cn/xiju/0680178.htm)
+- [如何看待 OpenAI 宣称证明 BSD 猜想，2026 年第三个千禧年数学难题有望被 AI 攻克？](http://www.play.hengshemaoyi.cn/xiju/0371775.htm)
+- [一组数据读懂经济脉动新活力](http://www.play.hengshemaoyi.cn/xiju/1127717.htm)
+- [领导要求43秒无删减剪成30秒](http://www.daogukj.com/xtnnkhps/)
+- [这种能“助眠”的水果 正在大量上市](http://www.play.hengshemaoyi.cn/kongbu/7644899.htm)
+- [如何看待比亚迪在英国硬刚捷豹路虎，正式起诉依法维护自身设计权益？](http://www.play.hengshemaoyi.cn/xiju/5097167.htm)
+- [当年看熊出没只顾着笑，根本没看懂熊大的布局](http://www.movie.hkepx.cn/xiju/7245859.htm)
+- [“10万元善款 患者仅能留下1.5万”](http://www.movie.hkepx.cn/xiju/0748643.htm)
+- [全网最爱发钱老板回应避税质疑](http://www.daogukj.com/7402023)
+- [史上最冷广马](http://www.play.hengshemaoyi.cn/kongbu/5443100.htm)
+- [霍启刚接棒霍震霆任香港奥委会会长，将如何推动香港体育发展？](http://www.daogukj.com/aftpkacm/)
+- [宫百万主人连夜回国](http://www.movie.hkepx.cn/movie/2312956.htm)
+- [初一男生不想上学被爸爸带出海打渔](http://www.play.hengshemaoyi.cn/kongbu/4823974.htm)
+- [专家说立春除夕春节连一起不罕见](http://www.daogukj.com/zoxyezyv/)
+- [星光大赏红毯](http://www.daogukj.com/2322655)
+- [“河南最爱发钱老板”回应避税质疑](http://www.movie.hkepx.cn/movie/3668600.htm)
+- [筹10万善款患者仅能留下1.5万](http://www.daogukj.com/6111077)
+- [奥司他韦或增危重流感患者死亡风险](http://www.movie.hkepx.cn/xiju/1768070.htm)
+- [官方辟谣“长葛市要划给郑州”](http://www.movie.hkepx.cn/xiju/4446306.htm)
+- [怎么才能破解bug史上最高的山？什么叫去哪其实都是世界顶端！](http://www.movie.hkepx.cn/movie/3688649.htm)
+- [《鸣潮》共鸣者「安娜」PV | 筹码](http://www.play.hengshemaoyi.cn/kongbu/4226971.htm)
+- [国内电影圈是不是已经迎来它的“雅达利大崩溃”了？](http://www.daogukj.com/8802551)
+- [扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】](http://www.play.hengshemaoyi.cn/xiju/6879576.htm)
+- [如何看待甘肃省博物馆“马踏飞燕”将被国博借走半年？](http://www.movie.hkepx.cn/movie/3363630.htm)
+- [DeepSeek 3FS 出来了，大伙咋评价？](http://www.daogukj.com/gflssozy/)
+- [脑瘫女孩被帅小伙倒追已结婚怀孕](http://www.daogukj.com/qvclnbfi/)
+- [年轻人的冰箱是没有塑料袋的](http://www.movie.hkepx.cn/movie/5025610.htm)
+- [以爆发大规模示威 内塔尼亚胡喊话](http://www.movie.hkepx.cn/movie/4923761.htm)
+- [美国向中国销售次一级芯片有何意图](http://www.play.hengshemaoyi.cn/xiju/3290638.htm)
+- [A股行情展望：向上突破概率偏大](http://www.play.hengshemaoyi.cn/kongbu/3540195.htm)
+- [魅族前高管称烧Token能写出鸿蒙系统](http://www.daogukj.com/heymhest/)
+- [中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？](http://www.daogukj.com/4552622)
+- [天越冷越好吃 这些南方水果正应季](http://www.play.hengshemaoyi.cn/kongbu/2437413.htm)
+- [一刀划开猪肉 竟然掏出一只大金镯](http://www.daogukj.com/1018065)
+- [人民日报谈发朋友圈幸福者退让](http://www.movie.hkepx.cn/xiju/1684044.htm)
+- [今天重温七子之歌](http://www.movie.hkepx.cn/xiju/3549037.htm)
 
 </details>
 
 ## 原始来源
 
-- [《兰香如故》一晚拿了8个奖](https://www.baidu.com/s?wd=%E3%80%8A%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%E3%80%8B%E4%B8%80%E6%99%9A%E6%8B%BF%E4%BA%868%E4%B8%AA%E5%A5%96&sa=fyb_news&rsv_dl=fyb_news)
+- [念不雅ID是在消耗职业身份公信力](https://s.weibo.com/weibo?q=%E5%BF%B5%E4%B8%8D%E9%9B%85ID%E6%98%AF%E5%9C%A8%E6%B6%88%E8%80%97%E8%81%8C%E4%B8%9A%E8%BA%AB%E4%BB%BD%E5%85%AC%E4%BF%A1%E5%8A%9B)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: e053d95e6a9a69419c77 -->
+<!-- content-fingerprint: 1779273fc4171d043a43 -->
