@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 我在一个县城环球旅行！被狂加微信
+# 直接或推动返还群众财物3132.1亿元
 
-> 来源：哔哩哔哩热门 · 排名：第 8 位 · 热度：1278520 · 分类：出行 · 更新：2026-12-21T06:20:34+08:00
+> 来源：百度热搜 · 排名：第 8 位 · 热度：7048129 · 更新：2026-12-21T09:23:49+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“我在一个县城环球旅行！被狂加微信”位列第 8 位，公开热度指标为 1278520，榜单分类为“出行”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“直接或推动返还群众财物3132.1亿元”位列第 8 位，公开热度指标为 7048129。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-哔哩哔哩热门本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：记者从中央纪委国家监委获悉，自2024年开展群众身边不正之风和腐败问题集中整治以来，各级纪检监察机关整改整治群众反映强烈的突出问题822.9万个，直接或推动返还群众被贪占挪用、吃拿卡要等财物3132.1亿元。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `出行`
+`百度热搜` `实时热搜` `热点资讯`
 
 ## 相关热点
 
-- [林允上台领奖摔倒](shou-zhu-dai-tu.md)
-- [PEL按闹分配处罚太傲慢](wang-mei-zhi-ke.md)
-- [养老金明年将适当提高](wen-ji-qi-wu.md)
-- [如何评价 2027 考研计算机 408 的试题难度？真的像大家说的「史上最难」吗？](wo-xin-chang-dan.md)
+- [PEL按闹分配处罚太傲慢](shou-zhu-dai-tu.md)
+- [41岁C罗身体年龄只有28.9岁](wang-mei-zhi-ke.md)
+- [地方政府隐性债务于 2028 年底前清零，意味着什么？如何解读？](wen-ji-qi-wu.md)
+- [【复联5】做实验一定要做好防护！！！【假如...死侍拯救了复联5?】](wo-xin-chang-dan.md)
 
 ## 站内推荐
 
-- [小时候我就这样打架](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shi-quan-shi-mei.md)
-- [我们拍到了蓝鲸！](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/fu-jing-qing-zui.md)
-- [得了癌症，我们医生可能死的最快，因为太过了解，所以对它的恐惧远超普通人](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/hu-jia-hu-wei.md)
-- [沈腾颁奖黄景瑜憋笑失败](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ju-yi-fan-san.md)
-- [55岁沈阳保洁大叔关掉打赏不带货](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/bie-ju-jiang-xin.md)
+- [如何理解“两个更好统筹”](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shi-quan-shi-mei.md)
+- [商场里的新能源车快只剩华为和小米了](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/fu-jing-qing-zui.md)
+- [浴帽式保鲜膜增塑剂超标不能用？不实](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/hu-jia-hu-wei.md)
+- [于和伟星光大赏内场与宋佳热聊](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ju-yi-fan-san.md)
+- [为什么说美国必然“弃台”](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/bie-ju-jiang-xin.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [台舆论称特朗普提中国台湾并非口误](http://www.daogukj.com/ppaxnzva/)
-- [南方小姐姐考到黑龙江鹤岗圈粉全网](http://www.movie.hkepx.cn/xiju/7569728.htm)
-- [外媒关注中国持续筑牢“三农”发展基础](http://www.play.hengshemaoyi.cn/kongbu/1600467.htm)
-- [2627赛季英超联赛英超第16轮阿森纳 3:2 曼联，如何评价这场比赛？](http://www.daogukj.com/4975917)
-- [如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？](http://www.movie.hkepx.cn/movie/7031044.htm)
-- [养老金明年将适当提高](http://www.play.hengshemaoyi.cn/kongbu/8076427.htm)
-- [哈尔滨病猪事件 60 人被采取刑事强制措施，后续将如何调查？涉事者面临哪些责任？](http://www.daogukj.com/zennunfs/)
-- [《天下第一刀》【年度动画巡礼】](http://www.movie.hkepx.cn/xiju/9775845.htm)
-- [花3万多装的楼梯像满地掉头发](http://www.movie.hkepx.cn/movie/9071546.htm)
-- [从暗黑童谣到嘲讽小调！全世界熊孩子共同的BGM，到底是谁发明的？](http://www.play.hengshemaoyi.cn/xiju/4489901.htm)
-- [《子弹般の拳头》](http://www.daogukj.com/yhtegkzz/)
-- [怎么知道自己在哲学领域是否有天赋？](http://www.daogukj.com/fyfonhkf/)
-- [超人嘘嘘模拟器](http://www.play.hengshemaoyi.cn/xiju/6169629.htm)
-- [复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】](http://www.movie.hkepx.cn/xiju/0387228.htm)
-- [2026星光大赏VIP之星](http://www.daogukj.com/qkavfdvz/)
-- [隋坡做菜|一块羊肉五种做法!看完就是羊肉精通！](http://www.play.hengshemaoyi.cn/xiju/0627493.htm)
-- [如何评价 2027 考研计算机 408 的试题难度？真的像大家说的「史上最难」吗？](http://www.movie.hkepx.cn/movie/2449915.htm)
-- [现在怎么没有C919的消息了？](http://www.play.hengshemaoyi.cn/kongbu/8489134.htm)
-- [刘德华演唱会女儿现身捧场](http://www.play.hengshemaoyi.cn/xiju/2205602.htm)
-- [谁在分走网约车司机的钱](http://www.play.hengshemaoyi.cn/kongbu/3633411.htm)
-- [林允摔倒台下艺人的反应](http://www.play.hengshemaoyi.cn/xiju/1772992.htm)
-- [挣2.7亿发1.8亿老板：我来了就发钱](http://www.daogukj.com/4780737)
-- [我们拍到了蓝鲸！](http://www.movie.hkepx.cn/xiju/5267459.htm)
-- [【独家】牧神记 第114集 父与子](http://www.play.hengshemaoyi.cn/kongbu/8508013.htm)
-- [濒死病猪事件60人被采取刑事强制措施](http://www.movie.hkepx.cn/movie/8646163.htm)
-- [过得好本身就得罪人](http://www.daogukj.com/ideyvojn/)
-- [结局！假如每过一天，你家附近就会出现一只怪物，第二十天](http://www.daogukj.com/wbplfych/)
-- [低密度脂蛋白高于多少有危险](http://www.play.hengshemaoyi.cn/xiju/1691587.htm)
-- [孙千走得太好看了](http://www.movie.hkepx.cn/movie/0156354.htm)
-- [55岁沈阳保洁大叔关掉打赏不带货](http://www.movie.hkepx.cn/movie/8759533.htm)
-- [脑瘫女孩被帅小伙倒追已结婚怀孕](http://www.daogukj.com/goeesqox/)
-- [根本没有这样的联动方式！！！！！](http://www.play.hengshemaoyi.cn/kongbu/1605719.htm)
-- [AG领域强硬回应念ID](http://www.play.hengshemaoyi.cn/xiju/0951200.htm)
-- [孙俪自嘲将来是全家最矮的人](http://www.play.hengshemaoyi.cn/kongbu/8124430.htm)
-- [租客做饭遇燃气爆炸离世 法院判了](http://www.play.hengshemaoyi.cn/kongbu/2758868.htm)
-- [脑婆，你带我走吧带我走吧！！！【泛式】](http://www.daogukj.com/3916003)
-- [女子买苹果18pm被强卖配件当场摔新机](http://www.movie.hkepx.cn/movie/6479348.htm)
-- [樊振东年度收官战3比0横扫贝尔佐萨](http://www.movie.hkepx.cn/xiju/4609156.htm)
-- [考研](http://www.play.hengshemaoyi.cn/kongbu/1182405.htm)
-- [马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】](http://www.daogukj.com/uobqircq/)
-- [曼联](http://www.play.hengshemaoyi.cn/kongbu/0355633.htm)
-- [即将年满42岁的詹姆斯在76人还能高效砍下21+7+6，他靠什么保持这种竞技状态？](http://www.play.hengshemaoyi.cn/kongbu/3845867.htm)
-- [女子坐绿皮车劝阻吸烟被列车长驳回](http://www.play.hengshemaoyi.cn/xiju/5922119.htm)
-- [黑龙江提级调查宰销濒死病猪问题](http://www.daogukj.com/7623786)
-- [国内电影圈是不是已经迎来它的“雅达利大崩溃”了？](http://www.play.hengshemaoyi.cn/kongbu/9393809.htm)
-- [PEL 领域](http://www.daogukj.com/9177301)
-- [今年最后一次油价调价有望迎大跌](http://www.daogukj.com/pxvagscl/)
-- [持续筑牢农业农村发展基础](http://www.play.hengshemaoyi.cn/kongbu/6726990.htm)
-- [李楠称几万美金可以重写鸿蒙后改口](http://www.daogukj.com/5743277)
-- [海关查获爆炸式铆钉100万个](http://www.movie.hkepx.cn/xiju/7321735.htm)
+- [脑婆，你带我走吧带我走吧！！！【泛式】](http://www.daogukj.com/ppaxnzva/)
+- [如何看待中科大本科生曾之豪举报北大数院院长刘若川？](http://www.movie.hkepx.cn/xiju/7569728.htm)
+- [宫百万饲主被指撒谎，曝负责抓捕的系基辅警方，该案已刑事立案，到底啥情况？在乌克兰私养白虎到底合不合法？](http://www.play.hengshemaoyi.cn/kongbu/1600467.htm)
+- [全国多地气温创下半年新低 何时回升](http://www.daogukj.com/4975917)
+- [粉色小蛋糕制作中...](http://www.movie.hkepx.cn/movie/7031044.htm)
+- [地方政府隐性债务于 2028 年底前清零，意味着什么？如何解读？](http://www.play.hengshemaoyi.cn/kongbu/8076427.htm)
+- [上海将巡游出租车和网约车纳入统一监管，并清退不合规运力，将带来哪些影响？新规能改善乘客的坐车体验吗？](http://www.daogukj.com/zennunfs/)
+- [英伟达两大重磅消息](http://www.movie.hkepx.cn/xiju/9775845.htm)
+- [冬至三候是什么](http://www.movie.hkepx.cn/movie/9071546.htm)
+- [清退网约车不合规人车没有妥协余地](http://www.play.hengshemaoyi.cn/xiju/4489901.htm)
+- [上海出租车新规](http://www.daogukj.com/yhtegkzz/)
+- [英伟达回应Anthropic限制AI研究](http://www.daogukj.com/fyfonhkf/)
+- [根本没有这样的联动方式！！！！！](http://www.play.hengshemaoyi.cn/xiju/6169629.htm)
+- [黄景瑜问沈腾李宛妲是胡先煦女友吗](http://www.movie.hkepx.cn/xiju/0387228.htm)
+- [87版红楼梦已有多位演员离世](http://www.daogukj.com/qkavfdvz/)
+- [胡先煦李宛妲是圈内公开了吧](http://www.play.hengshemaoyi.cn/xiju/0627493.htm)
+- [【复联5】做实验一定要做好防护！！！【假如...死侍拯救了复联5?】](http://www.movie.hkepx.cn/movie/2449915.htm)
+- [复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】](http://www.play.hengshemaoyi.cn/kongbu/8489134.htm)
+- [得了癌症，我们医生可能死的最快，因为太过了解，所以对它的恐惧远超普通人](http://www.play.hengshemaoyi.cn/xiju/2205602.htm)
+- [小时候我就这样打架](http://www.play.hengshemaoyi.cn/kongbu/3633411.htm)
+- [最爱发钱老板回应辞退嫌母丑员工](http://www.play.hengshemaoyi.cn/xiju/1772992.htm)
+- [隋坡做菜|一块羊肉五种做法!看完就是羊肉精通！](http://www.daogukj.com/4780737)
+- [商场里的新能源车快只剩华为和小米了](http://www.movie.hkepx.cn/xiju/5267459.htm)
+- [上海出租车司机称流水翻倍](http://www.play.hengshemaoyi.cn/kongbu/8508013.htm)
+- [“80后死亡人数”刷屏 背后谁是推手](http://www.movie.hkepx.cn/movie/8646163.htm)
+- [孙悟空既然能大闹天宫，为什么在高老庄和天蓬元帅的猪八戒打了半夜还不分胜负？](http://www.daogukj.com/ideyvojn/)
+- [沈腾这么小的字给谁看呢](http://www.daogukj.com/wbplfych/)
+- [笔记本电脑价格疯涨愁死商家，商家称销量下滑四成，你也会因涨价而延迟购机吗？电脑可能最早何时迎降价？](http://www.play.hengshemaoyi.cn/xiju/1691587.htm)
+- [印度公布军用机器人「塔拉」，可手持步枪行进，这一军用机器人属于什么水平的？](http://www.movie.hkepx.cn/movie/0156354.htm)
+- [为什么说美国必然“弃台”](http://www.movie.hkepx.cn/movie/8759533.htm)
+- [为什么现在越来越少宣传老师这个职业是「园丁」「蜡烛」了？](http://www.daogukj.com/goeesqox/)
+- [“大睡理论”火到国外](http://www.play.hengshemaoyi.cn/kongbu/1605719.htm)
+- [说方言真的影响面相吗？有什么依据？](http://www.play.hengshemaoyi.cn/xiju/0951200.htm)
+- [中国为何需要一个强大的股市](http://www.play.hengshemaoyi.cn/kongbu/8124430.htm)
+- [养老金明年将适当提高](http://www.play.hengshemaoyi.cn/kongbu/2758868.htm)
+- [白小纯粉丝](http://www.daogukj.com/3916003)
+- [佘诗曼母亲离世](http://www.movie.hkepx.cn/movie/6479348.htm)
+- [张嘉益秦海璐获年度影响力剧集演员](http://www.movie.hkepx.cn/xiju/4609156.htm)
+- [AI视频对日本动漫的冲击到底有多大？](http://www.play.hengshemaoyi.cn/kongbu/1182405.htm)
+- [周瑜真的是被诸葛亮气死的吗？为什么正史里说他“性度恢廓”，演义里却成了小气鬼？](http://www.daogukj.com/uobqircq/)
+- [电影里经常会出现，如果宇宙飞船的窗户破了个小洞，会把所有的东西吸出去，人都很难逃脱，这个是真的吗?](http://www.play.hengshemaoyi.cn/kongbu/0355633.htm)
+- [钟丽缇回应-8℃暴雪天穿抹胸走红毯](http://www.play.hengshemaoyi.cn/kongbu/3845867.htm)
+- [《天下第一刀》【年度动画巡礼】](http://www.play.hengshemaoyi.cn/xiju/5922119.htm)
+- [婴儿心脏手术被做肺组织剥离后病逝](http://www.daogukj.com/7623786)
+- [租客做饭遇燃气爆炸离世 法院判了](http://www.play.hengshemaoyi.cn/kongbu/9393809.htm)
+- [梅拉尼娅发G20合影高市早苗只露头发](http://www.daogukj.com/9177301)
+- [我们拍到了蓝鲸！](http://www.daogukj.com/pxvagscl/)
+- [吴宜泽苏格兰公开赛夺冠](http://www.play.hengshemaoyi.cn/kongbu/6726990.htm)
+- [老虎踩塌冰面乱七八糟地跑了](http://www.daogukj.com/5743277)
+- [当你梦见在商场被丧尸包围【第一人称一镜到底】（胆小慎入）【AI全民制作人】](http://www.movie.hkepx.cn/xiju/7321735.htm)
 
 </details>
 
 ## 原始来源
 
-- [我在一个县城环球旅行！被狂加微信](https://b23.tv/BV16qUJzbEb2)
+- [直接或推动返还群众财物3132.1亿元](https://www.baidu.com/s?wd=%E7%9B%B4%E6%8E%A5%E6%88%96%E6%8E%A8%E5%8A%A8%E8%BF%94%E8%BF%98%E7%BE%A4%E4%BC%97%E8%B4%A2%E7%89%A93132.1%E4%BA%BF%E5%85%83&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: ac6384f306ef527cbf64 -->
+<!-- content-fingerprint: 0e3a178695dbb4388083 -->
