@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 不存在的“公车上书”！营销大师康有为卑鄙的一生
+# 沈阳一影院飘出史诗级脚臭味，电影一度中场暂停全场寻大臭脚，脚臭真能这么严重吗？有没有可能是其他异味？
 
-> 来源：哔哩哔哩热门 · 排名：第 6 位 · 热度：575921 · 分类：人文历史 · 更新：2026-12-22T12:16:18+08:00
+> 来源：知乎热榜 · 排名：第 6 位 · 热度：276 万热度 · 分类：问答 · 更新：2026-12-22T19:47:35+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“不存在的“公车上书”！营销大师康有为卑鄙的一生”位列第 6 位，公开热度指标为 575921，榜单分类为“人文历史”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“沈阳一影院飘出史诗级脚臭味，电影一度中场暂停全场寻大臭脚，脚臭真能这么严重吗？有没有可能是其他异味？”位列第 6 位，公开热度指标为 276 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：说实话，小时候上历史课，学到“戊戌变法”这一章，总觉得怪怪的，在课本的叙事里，康有为和梁启超凭借着“公车上书”的功劳，一举从学子进入权力中央呼风唤雨，开启了轰轰烈烈的变法改革，但是实际上呢？你肯定很难相信，课本里的“公车上书”竟是一场顶级营销骗局！茅海建教授翻开清宫档案发现，1895年递给光绪的31件举人上书里，根本没有康有为的万言书，他压根没把折子送进去，而是反手跑到上海印了一本畅销书、在《申报》连着打了几个月广告，让《公车上书记》这本书霸占课本一百年，彻底重构了几代人对戊戌变法的集体记忆。本期视频，让
+来源公开摘要显示：12月20日，有网友发视频称在辽宁沈阳一影院观看电影时，影厅内出现一股明显的脚臭味，该视频引发网友关注。 12月21日，王先生告诉记者，事发于20日下午1时30分左右，该网友称异味从影片开场后就一直存在，期间有观众向工作人员求助，影院一度暂停放映，但最终没有找到异味来源。由于异味始终没有消散，还有观众多次起身喊话，直到散场仍未解决。 随后记者就此事致电该影院，影院方面回应称，确实有此事，异味源头没有找到，但已经做了彻底清洁。 沈阳一影院观影时飘出脚臭味，电影一度暂停，观众喊话“把鞋穿上”，全场寻找来源直到散场仍未解决，影院回应：确有其事，已做彻底清洁_澎
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `人文历史`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [张雪峰女儿入座后仅她脚下有一片雪](fu-jing-qing-zui.md)
-- [青稚杂志](mao-sui-zi-jian.md)
-- [中方将全力支持联合国代理秘书长](san-gu-mao-lu.md)
-- [河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定？](cao-mu-jie-bing.md)
+- [《全自动考试》](fu-jing-qing-zui.md)
+- [周雨被禁赛1年](mao-sui-zi-jian.md)
+- [男生确诊白血病父母紧急冻精](san-gu-mao-lu.md)
+- [京东向追觅科技注资](cao-mu-jie-bing.md)
 
 ## 站内推荐
 
-- [邓炫疯疯、吴半饱等多位百万粉丝级吃播遭禁言，账号内吃播内容已清空，美食内容的流量逻辑要变了吗？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
-- [《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
-- [把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
-- [【冬至】这是我第七年发《葡萄成熟时》了！又是一年冬至](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
-- [这将是你见过最震撼的宝可梦神兽对战！固拉多&盖欧卡VS烈空坐 宝可梦AI二创短片【年度动画巡礼】](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
+- [西安庞大乐欣集团41名员工替公司贷款5000万，公司负责人失联后，员工被银行追债，这些债务该如何处理？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
+- [如何看待许昕在直播中要找官方封网友号，并表示「被普通老百姓这么贬低」「上海队有几个成绩比我好的」？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
+- [黄仁勋发布年终信，再次为出轨事件致歉，称英伟达将从地球上的AI工厂走向太空计算，还有哪些内容值得关注？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
+- [浏阳一烟花厂爆炸致38人死事故调查报告公布，事故直接原因系作业人员违章操作，哪些信息值得关注？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
+- [你认为《复仇者联盟6》的走向会是如何？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [PEL处罚该公开依据](http://www.daogukj.com/3042716)
-- [蝶证官宣开机](http://www.movie.hkepx.cn/movie/2061637.htm)
-- [张雪峰女儿入座后仅她脚下有一片雪](http://www.daogukj.com/whcykmxi/)
-- [A股](http://www.daogukj.com/8289578)
-- [如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？](http://www.movie.hkepx.cn/movie/6917669.htm)
-- [初中生冬天用冷水洗头 校方回应](http://www.daogukj.com/1323195)
-- [新三国up锐评老三国34：这陈琳比华佗英雄十倍！](http://www.play.hengshemaoyi.cn/xiju/3673238.htm)
-- [粉丝破亿只有四人谢娜第一](http://www.play.hengshemaoyi.cn/kongbu/8133630.htm)
-- [陕西小县城冬至千人饺子宴，三口大锅煮饺子，不要钱随便吃吃，会包饺子的动动手，不会包饺子就使劲吃](http://www.movie.hkepx.cn/xiju/7626363.htm)
-- [对适当提高养老金该有怎样预期](http://www.daogukj.com/zbetfxek/)
-- [朋友圈把所有人塞进一个观众席](http://www.daogukj.com/6022603)
-- [杜兰特回应耐克终止近20年合作](http://www.movie.hkepx.cn/xiju/5313504.htm)
-- [成都市民在河道挖铜钱 官方：请上交](http://www.daogukj.com/xdexhduz/)
-- [奥迪A6L销量为何大跳水](http://www.play.hengshemaoyi.cn/xiju/9890301.htm)
-- [中央农村工作会议释放多重信号](http://www.movie.hkepx.cn/movie/6492359.htm)
-- [市民捞鱼发现古钱币 成都：请主动上交](http://www.daogukj.com/6000133)
-- [王菲回复陈奕迅邀请：不了吧](http://www.daogukj.com/ajsfeojq/)
-- [你无意间做过哪些好事？](http://www.movie.hkepx.cn/xiju/4278075.htm)
-- [在这个小镇，所有人都是凑企鹅...](http://www.movie.hkepx.cn/movie/5534562.htm)
-- [宫百万主人被曝放弃认领连夜回国](http://www.daogukj.com/6871213)
-- [把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】](http://www.play.hengshemaoyi.cn/xiju/0505899.htm)
-- [官方呼吁市民主动上交古钱币](http://www.play.hengshemaoyi.cn/xiju/0596643.htm)
-- [冬至大如年 人间小团圆](http://www.movie.hkepx.cn/xiju/4051583.htm)
-- [女子喂一年猪做成腊肉一夜被偷光](http://www.daogukj.com/4848168)
-- [毁灭博士处决复联](http://www.play.hengshemaoyi.cn/xiju/3889513.htm)
-- [冬至](http://www.movie.hkepx.cn/movie/2894342.htm)
-- [你心中封神的饺子馅是哪一款](http://www.play.hengshemaoyi.cn/kongbu/8262316.htm)
-- [公司让41名员工替公司贷款5000万](http://www.play.hengshemaoyi.cn/kongbu/9550345.htm)
-- [医生：三层穿衣比穿厚更管用](http://www.movie.hkepx.cn/xiju/8848024.htm)
-- [《潜伏》中余则成最后学鸡叫为什么不怕被发现？](http://www.play.hengshemaoyi.cn/kongbu/1424777.htm)
-- [胡先煦的喜欢真的偷偷藏不住了](http://www.movie.hkepx.cn/xiju/3438884.htm)
-- [DeepSeek将向普通用户开放付费，按量计费、不必包月，如何看待此事？](http://www.daogukj.com/ieqapfew/)
-- [遭耐克解约 杜兰特：震惊且难过](http://www.daogukj.com/8044050)
-- [突发：OpenAI 推出 Voyager 计划并介绍 GPT-Ada 模型！](http://www.play.hengshemaoyi.cn/xiju/1977775.htm)
-- [从中国足球、男篮牺牲了联赛，搞长期集训、推崇三从一大来看，联赛不比集训质量高吗？这样做合理性是什么？](http://www.movie.hkepx.cn/xiju/0303756.htm)
-- [上海网约车新规首日合规司机收入翻倍，有人日赚千元，乘客却排队数百位打车难，该怎样平衡新规带来的影响？](http://www.daogukj.com/8598756)
-- [伊朗就以色列更换总理表态](http://www.movie.hkepx.cn/movie/4526722.htm)
-- [今年打羽毛球的人是不是大幅下降了？热度过去了吗？](http://www.play.hengshemaoyi.cn/kongbu/0885155.htm)
-- [再次证明了自己](http://www.daogukj.com/0218050)
-- [STN 收钱办事游戏大奖](http://www.play.hengshemaoyi.cn/xiju/7069676.htm)
-- [DeepSeek将向普通用户收费](http://www.daogukj.com/3371192)
-- [恒山手推车](http://www.play.hengshemaoyi.cn/kongbu/1768949.htm)
-- [《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一](http://www.play.hengshemaoyi.cn/xiju/1558732.htm)
-- [不是，谁家宝塔肉这么高啊！！！](http://www.play.hengshemaoyi.cn/xiju/4485443.htm)
-- [东方跨年第一波阵容](http://www.movie.hkepx.cn/movie/1298994.htm)
-- [马光远：中国应下决心提高养老金](http://www.movie.hkepx.cn/movie/6188638.htm)
-- [金正恩：朝鲜进入应对威胁的战备态势](http://www.play.hengshemaoyi.cn/xiju/6581354.htm)
-- [🐧上车前的饺子好吃但不好咽，再多说几句就会露馅🐧](http://www.daogukj.com/4541580)
-- [青稚杂志](http://www.play.hengshemaoyi.cn/kongbu/5521621.htm)
-- [冬至四不做五不吃](http://www.daogukj.com/4450013)
+- [京东宣布向追觅注资](http://www.daogukj.com/3042716)
+- [广式腊肠中检出禁用兽药“氯霉素”](http://www.movie.hkepx.cn/movie/2061637.htm)
+- [《全自动考试》](http://www.daogukj.com/whcykmxi/)
+- [火锅店内一女员工朝男顾客下跪](http://www.daogukj.com/8289578)
+- [中国「大睡理论」走红海外科技圈，从投资自己的角度看，这个理论靠谱吗？](http://www.movie.hkepx.cn/movie/6917669.htm)
+- [【终末地】2.0新版本玩法首曝！模拟经营+破碎协议 |魔法Zc目录](http://www.daogukj.com/1323195)
+- [《万家一巷》第一回｜一根面，三百里](http://www.play.hengshemaoyi.cn/xiju/3673238.htm)
+- [存12万元被点钞机震落1700元](http://www.play.hengshemaoyi.cn/kongbu/8133630.htm)
+- [如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？](http://www.movie.hkepx.cn/xiju/7626363.htm)
+- [京东声明注资追觅](http://www.daogukj.com/zbetfxek/)
+- [花5999元拍婚纱照 成片像素不如手机](http://www.daogukj.com/6022603)
+- [新能源汽车](http://www.movie.hkepx.cn/xiju/5313504.htm)
+- [TF家族真四代同堂了](http://www.daogukj.com/xdexhduz/)
+- [日本年会上女性集体跪拜引争议](http://www.play.hengshemaoyi.cn/xiju/9890301.htm)
+- [我国快递年业务量首超2000亿件](http://www.movie.hkepx.cn/movie/6492359.htm)
+- [湖南烟花厂38死爆炸事故调查报告](http://www.daogukj.com/6000133)
+- [【冬至】这是我第七年发《葡萄成熟时》了！又是一年冬至](http://www.daogukj.com/ajsfeojq/)
+- [泰国一荒岛被曝超200人遭拘禁](http://www.movie.hkepx.cn/xiju/4278075.htm)
+- [曝一汽车品牌方向盘加热功能仅提供两次试用机会，永久使用需要额外付费，是真的吗？这合理吗？](http://www.movie.hkepx.cn/movie/5534562.htm)
+- [烟花厂爆炸37人被立案73人被问责](http://www.daogukj.com/6871213)
+- [黄仁勋发布年终信，再次为出轨事件致歉，称英伟达将从地球上的AI工厂走向太空计算，还有哪些内容值得关注？](http://www.play.hengshemaoyi.cn/xiju/0505899.htm)
+- [男子称结婚17年 分居长达14年](http://www.play.hengshemaoyi.cn/xiju/0596643.htm)
+- [中央农村工作会议释放多重信号](http://www.movie.hkepx.cn/xiju/4051583.htm)
+- [STN 收钱办事游戏大奖](http://www.daogukj.com/4848168)
+- [妈妈，只求你平安喜乐：](http://www.play.hengshemaoyi.cn/xiju/3889513.htm)
+- [饺子店排队超20000桌 黄牛价200元](http://www.movie.hkepx.cn/movie/2894342.htm)
+- [李乃文在暗示谁](http://www.play.hengshemaoyi.cn/kongbu/8262316.htm)
+- [高中生确诊白血病后冻精家人发声](http://www.play.hengshemaoyi.cn/kongbu/9550345.htm)
+- [梁咏琪拒绝刘德华拥抱](http://www.movie.hkepx.cn/xiju/8848024.htm)
+- [中国人吃出近2000亿饺子生意](http://www.play.hengshemaoyi.cn/kongbu/1424777.htm)
+- [上等兵手游平台暴露军人身份被降衔](http://www.movie.hkepx.cn/xiju/3438884.htm)
+- [银行回应存12万点钞机震落1700元](http://www.daogukj.com/ieqapfew/)
+- [再次证明了自己](http://www.daogukj.com/8044050)
+- [2026，你最讨厌哪个网络流行语？](http://www.play.hengshemaoyi.cn/xiju/1977775.htm)
+- [俄罗斯已邀请泽连斯基赴莫斯科](http://www.movie.hkepx.cn/xiju/0303756.htm)
+- [38死爆炸事故多人被问责湖南省委表态](http://www.daogukj.com/8598756)
+- [周雨被禁赛一年](http://www.movie.hkepx.cn/movie/4526722.htm)
+- [冬至这一天成都人吃掉近2万只羊](http://www.play.hengshemaoyi.cn/kongbu/0885155.htm)
+- [苹果Vision Pro多个门店几个月卖不出一台，美国99%门店已无法到店取货，如何评价这一战略收缩？](http://www.daogukj.com/0218050)
+- [如何看待GPT-Ada仅向部分企业、研究机构开放？前沿AI不向个人开放，科研人员和独立研究者该怎么办？](http://www.play.hengshemaoyi.cn/xiju/7069676.htm)
+- [一条街拍10天涨粉620万 当事人回应](http://www.daogukj.com/3371192)
+- [内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动，以色列政局可能如何变动？](http://www.play.hengshemaoyi.cn/kongbu/1768949.htm)
+- [如何看待许昕在直播中要找官方封网友号，并表示「被普通老百姓这么贬低」「上海队有几个成绩比我好的」？](http://www.play.hengshemaoyi.cn/xiju/1558732.htm)
+- [如何评价“GPT6.3眼中的中国游戏制作人TOP100”一文，其内容有多少含金量？](http://www.play.hengshemaoyi.cn/xiju/4485443.htm)
+- [沈阳保洁大叔回应不火了怎么办](http://www.movie.hkepx.cn/movie/1298994.htm)
+- [金谷园 排队2万桌](http://www.movie.hkepx.cn/movie/6188638.htm)
+- [中央定调2027年楼市](http://www.play.hengshemaoyi.cn/xiju/6581354.htm)
+- [发现没，今年的车企越来越少提智驾问题了，是什么原因呢？](http://www.daogukj.com/4541580)
+- [周雨被禁赛1年](http://www.play.hengshemaoyi.cn/kongbu/5521621.htm)
+- [浏阳烟花厂爆炸致38死调查报告公布](http://www.daogukj.com/4450013)
 
 </details>
 
 ## 原始来源
 
-- [不存在的“公车上书”！营销大师康有为卑鄙的一生](https://b23.tv/BV1JxUozaExV)
+- [沈阳一影院飘出史诗级脚臭味，电影一度中场暂停全场寻大臭脚，脚臭真能这么严重吗？有没有可能是其他异味？](https://www.zhihu.com/question/2118725537506124944)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 3fab5dab320dc418cffe -->
+<!-- content-fingerprint: 03623ee13291109837e1 -->

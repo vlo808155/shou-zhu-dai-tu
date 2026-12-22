@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 一杆大枪，练的是周身整劲，￼守的是心底定力
+# 如何看待比亚迪「西安号」4472台新车运抵西班牙港口，卸货6天后遭遇风暴海浪侵袭起火受损严重？
 
-> 来源：哔哩哔哩热门 · 排名：第 5 位 · 热度：894706 · 分类：日常 · 更新：2026-12-22T12:16:18+08:00
+> 来源：知乎热榜 · 排名：第 5 位 · 热度：288 万热度 · 分类：问答 · 更新：2026-12-22T19:47:35+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“一杆大枪，练的是周身整劲，￼守的是心底定力”位列第 5 位，公开热度指标为 894706，榜单分类为“日常”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“如何看待比亚迪「西安号」4472台新车运抵西班牙港口，卸货6天后遭遇风暴海浪侵袭起火受损严重？”位列第 5 位，公开热度指标为 288 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：-
+来源公开摘要显示：比亚迪滚装船西安号一共运载4472台新能源车，12月14日抵达西班牙希洪港。在卸货停放6天之后，风暴带来巨浪冲毁港口挡浪墙，海水涌入车辆堆场，随后引发火情。烧毁、受损数量还在统计，你怎么看？ 据西班牙《新西班牙报》12月20日报道，西班牙北部希洪市埃尔穆塞尔港扩建区一处码头20日凌晨发生火灾。 希洪港务局通报称，风暴“黛安”引发的巨浪冲毁北防波堤约60米长的混凝土挡浪墙，海水越过缺口浸及车辆并引发火灾，混凝土碎块同时坠落到车辆存放区。初步估计约320辆比亚迪汽车受损，其中255辆因火灾受损，约70辆被海水冲移后碰撞受损。事故未造成人员伤亡，也未发现对居民
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `日常`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [需半生还债！员工替公司背贷5000万](po-fu-chen-zhou.md)
-- [朋友圈把所有人塞进一个观众席](bei-shui-yi-zhan.md)
-- [对适当提高养老金该有怎样预期](zhi-shang-tan-bing.md)
-- [如何看待耐克终止与凯文·杜兰特近20年的代言及终身合同？背后有哪些商业考量？](wei-wei-jiu-zhao.md)
+- [2026年，灭霸被车裂](po-fu-chen-zhou.md)
+- [花5999元拍婚纱照 成片像素不如手机](bei-shui-yi-zhan.md)
+- [京东声明注资追觅](zhi-shang-tan-bing.md)
+- [冬至饺子店忙到喊“捞到啥算啥”](wei-wei-jiu-zhao.md)
 
 ## 站内推荐
 
-- [民航局建议「非必要不携带充电宝乘机」，2025 年买的 3C 充电宝，2027 年还能带上飞机吗？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
-- [🐧上车前的饺子好吃但不好咽，再多说几句就会露馅🐧](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
-- [恒山手推车](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
-- [陕西小县城冬至千人饺子宴，三口大锅煮饺子，不要钱随便吃吃，会包饺子的动动手，不会包饺子就使劲吃](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
-- [复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
+- [如何评价：“随便一个医学本科生穿越到古代都能封个医圣当当”？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
+- [发现没，今年的车企越来越少提智驾问题了，是什么原因呢？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
+- [内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动，以色列政局可能如何变动？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
+- [如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
+- [周雨在全锦赛中多次摔拍，被乒协以违反赛风赛纪处罚禁赛一年，对此你怎么看，量刑是否过于严厉？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [突发：OpenAI 推出 Voyager 计划并介绍 GPT-Ada 模型！](http://www.daogukj.com/epcjcrex/)
-- [影院飘出脚臭全场暂停找源头](http://www.movie.hkepx.cn/xiju/7554306.htm)
-- [蝶证官宣开机](http://www.daogukj.com/7098171)
-- [日本东京房价大崩盘，中心二手房挂牌价创21年最大跌幅，为何出现如此明显的降温？这轮房价调整会持续多久？](http://www.play.hengshemaoyi.cn/kongbu/4641357.htm)
-- [妈妈，只求你平安喜乐：](http://www.daogukj.com/5595330)
-- [白小纯芭莎男士开售](http://www.movie.hkepx.cn/xiju/4881611.htm)
-- [正确的养生顺序是什么](http://www.daogukj.com/2794428)
-- [上海 打不到车](http://www.movie.hkepx.cn/movie/0220033.htm)
-- [把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】](http://www.daogukj.com/3787812)
-- [你心中封神的饺子馅是哪一款](http://www.movie.hkepx.cn/movie/2410306.htm)
-- [DeepSeek 按量计费](http://www.movie.hkepx.cn/movie/4961738.htm)
-- [宫百万主人放弃认领连夜回国](http://www.movie.hkepx.cn/xiju/4077836.htm)
-- [官方呼吁市民主动上交古钱币](http://www.play.hengshemaoyi.cn/xiju/0150486.htm)
-- [复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】](http://www.daogukj.com/rrqdxtcv/)
-- [假如不公开毁灭博士的扮演者，让观众和雷神的视角一同看到托尼的脸会不会效果更好？](http://www.daogukj.com/5407672)
-- [如何看待央视辟谣“80后死亡过千万”？](http://www.daogukj.com/9043091)
-- [毁灭博士处决复联](http://www.daogukj.com/9116005)
-- [胡先煦唯一官宣女友刁卓](http://www.play.hengshemaoyi.cn/kongbu/0900890.htm)
-- [初中生冬天用冷水洗头 校方回应](http://www.daogukj.com/eqgomafp/)
-- [克莱 3000记三分](http://www.daogukj.com/7605991)
-- [市民捞鱼发现古钱币 成都：请主动上交](http://www.play.hengshemaoyi.cn/kongbu/3874413.htm)
-- [DeepSeek将向普通用户开放付费，按量计费、不必包月，如何看待此事？](http://www.movie.hkepx.cn/movie/4360714.htm)
-- [粉丝破亿只有四人谢娜第一](http://www.daogukj.com/4727961)
-- [有人拿针头传播艾滋？河南濮阳辟谣](http://www.play.hengshemaoyi.cn/xiju/8316797.htm)
-- [吃播网红5年5死平均年龄25.6岁](http://www.movie.hkepx.cn/xiju/3457747.htm)
-- [医生：三层穿衣比穿厚更管用](http://www.movie.hkepx.cn/movie/9116389.htm)
-- [41名员工替公司贷5000万](http://www.play.hengshemaoyi.cn/xiju/0605267.htm)
-- [上海网约车新规首日合规司机收入翻倍，有人日赚千元，乘客却排队数百位打车难，该怎样平衡新规带来的影响？](http://www.movie.hkepx.cn/movie/6275425.htm)
-- [透视开局之年中国经济韧性答卷](http://www.daogukj.com/6962158)
-- [宫百万现状](http://www.movie.hkepx.cn/movie/3536173.htm)
-- [从中国足球、男篮牺牲了联赛，搞长期集训、推崇三从一大来看，联赛不比集训质量高吗？这样做合理性是什么？](http://www.daogukj.com/5602314)
-- [今年打羽毛球的人是不是大幅下降了？热度过去了吗？](http://www.daogukj.com/rhzksqyv/)
-- [胡先煦的喜欢真的偷偷藏不住了](http://www.daogukj.com/ciddvmwp/)
-- [邓炫疯疯、吴半饱等多位百万粉丝级吃播遭禁言，账号内吃播内容已清空，美食内容的流量逻辑要变了吗？](http://www.movie.hkepx.cn/xiju/5158718.htm)
-- [甲亢哥在国内直播时频频收获热烈回应，在日本直播却鲜有人围观，为啥会出现截然不同的反应？](http://www.movie.hkepx.cn/xiju/4192777.htm)
-- [王菲回复陈奕迅邀请：不了吧](http://www.movie.hkepx.cn/xiju/6976677.htm)
-- [曝杜兰特粗口回复耐克](http://www.play.hengshemaoyi.cn/xiju/0342188.htm)
-- [冬至四不做五不吃](http://www.play.hengshemaoyi.cn/xiju/7995473.htm)
-- [刁卓 刁海明女儿](http://www.play.hengshemaoyi.cn/xiju/7670234.htm)
-- [马光远：中国应下决心提高养老金](http://www.daogukj.com/3262256)
-- [再次证明了自己](http://www.daogukj.com/2924239)
-- [STN 收钱办事游戏大奖](http://www.play.hengshemaoyi.cn/kongbu/1622084.htm)
-- [朋友圈把所有人塞进一个观众席](http://www.play.hengshemaoyi.cn/xiju/9975219.htm)
-- [民航局建议「非必要不携带充电宝乘机」，2025 年买的 3C 充电宝，2027 年还能带上飞机吗？](http://www.daogukj.com/cszxbbqq/)
-- [遭耐克解约 杜兰特：震惊且难过](http://www.movie.hkepx.cn/movie/9183199.htm)
-- [如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？](http://www.daogukj.com/zmttmgkb/)
-- [《万家一巷》第一回｜一根面，三百里](http://www.movie.hkepx.cn/xiju/7610500.htm)
-- [宫百万主人被曝放弃认领连夜回国](http://www.movie.hkepx.cn/xiju/6364739.htm)
-- [金正恩：朝鲜进入应对威胁的战备态势](http://www.daogukj.com/5178801)
-- [媒体谈发朋友圈幸福者退让，称「幸福何须退让，攀比心才该退场」，反映了怎样的心态？你发圈前会反复掂量吗？](http://www.play.hengshemaoyi.cn/xiju/7159379.htm)
+- [2026，你最讨厌哪个网络流行语？](http://www.daogukj.com/epcjcrex/)
+- [印尼“刘”浪记｜03｜白天四处逛，晚上水里浪～](http://www.movie.hkepx.cn/xiju/7554306.htm)
+- [广式腊肠中检出禁用兽药“氯霉素”](http://www.daogukj.com/7098171)
+- [京东集团决定向追觅科技注资，如何看待双方的合作？京东入局能解决追觅面临的问题吗？](http://www.play.hengshemaoyi.cn/kongbu/4641357.htm)
+- [2026最“荒诞”的网红城市，去了一趟我不烧心了](http://www.daogukj.com/5595330)
+- [女子存款少1700元点钞机后找回](http://www.movie.hkepx.cn/xiju/4881611.htm)
+- [京东称追觅确有失误](http://www.daogukj.com/2794428)
+- [《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一](http://www.movie.hkepx.cn/movie/0220033.htm)
+- [黄仁勋发布年终信，再次为出轨事件致歉，称英伟达将从地球上的AI工厂走向太空计算，还有哪些内容值得关注？](http://www.daogukj.com/3787812)
+- [李乃文在暗示谁](http://www.movie.hkepx.cn/movie/2410306.htm)
+- [🐧上车前的饺子好吃但不好咽，再多说几句就会露馅🐧](http://www.movie.hkepx.cn/movie/4961738.htm)
+- [文王](http://www.movie.hkepx.cn/xiju/4077836.htm)
+- [男子称结婚17年 分居长达14年](http://www.play.hengshemaoyi.cn/xiju/0150486.htm)
+- [周雨在全锦赛中多次摔拍，被乒协以违反赛风赛纪处罚禁赛一年，对此你怎么看，量刑是否过于严厉？](http://www.daogukj.com/rrqdxtcv/)
+- [新疆霍尔果斯“运费暴跌”不实](http://www.daogukj.com/5407672)
+- [刘德华梁咏琪牵手合唱《短发》](http://www.daogukj.com/9043091)
+- [妈妈，只求你平安喜乐：](http://www.daogukj.com/9116005)
+- [“霍尔果斯数万车辆滞留”不实](http://www.play.hengshemaoyi.cn/kongbu/0900890.htm)
+- [【终末地】2.0新版本玩法首曝！模拟经营+破碎协议 |魔法Zc目录](http://www.daogukj.com/eqgomafp/)
+- [不存在的“公车上书”！营销大师康有为卑鄙的一生](http://www.daogukj.com/7605991)
+- [湖南烟花厂38死爆炸事故调查报告](http://www.play.hengshemaoyi.cn/kongbu/3874413.htm)
+- [银行回应存12万点钞机震落1700元](http://www.movie.hkepx.cn/movie/4360714.htm)
+- [存12万元被点钞机震落1700元](http://www.daogukj.com/4727961)
+- [追不上风的男人](http://www.play.hengshemaoyi.cn/xiju/8316797.htm)
+- [“"男生不回消息的时候都在干嘛"”](http://www.movie.hkepx.cn/xiju/3457747.htm)
+- [梁咏琪拒绝刘德华拥抱](http://www.movie.hkepx.cn/movie/9116389.htm)
+- [浏阳烟花厂爆炸 73名公职人员被问责](http://www.play.hengshemaoyi.cn/xiju/0605267.htm)
+- [38死爆炸事故多人被问责湖南省委表态](http://www.movie.hkepx.cn/movie/6275425.htm)
+- [“三农”向好传暖意](http://www.daogukj.com/6962158)
+- [吃掉半锅 当晚直接“睁眼到天亮”](http://www.movie.hkepx.cn/movie/3536173.htm)
+- [俄罗斯已邀请泽连斯基赴莫斯科](http://www.daogukj.com/5602314)
+- [冬至这一天成都人吃掉近2万只羊](http://www.daogukj.com/rhzksqyv/)
+- [上等兵手游平台暴露军人身份被降衔](http://www.daogukj.com/ciddvmwp/)
+- [西安庞大乐欣集团41名员工替公司贷款5000万，公司负责人失联后，员工被银行追债，这些债务该如何处理？](http://www.movie.hkepx.cn/xiju/5158718.htm)
+- [上海对网约车平台开罚单总额超5000万](http://www.movie.hkepx.cn/xiju/4192777.htm)
+- [【冬至】这是我第七年发《葡萄成熟时》了！又是一年冬至](http://www.movie.hkepx.cn/xiju/6976677.htm)
+- [商务部：如美方一意孤行中方必反制](http://www.play.hengshemaoyi.cn/xiju/0342188.htm)
+- [浏阳烟花厂爆炸致38死调查报告公布](http://www.play.hengshemaoyi.cn/xiju/7995473.htm)
+- [“捞到什么馅算什么馅的吧”](http://www.play.hengshemaoyi.cn/xiju/7670234.htm)
+- [金谷园 排队2万桌](http://www.daogukj.com/3262256)
+- [苹果Vision Pro多个门店几个月卖不出一台，美国99%门店已无法到店取货，如何评价这一战略收缩？](http://www.daogukj.com/2924239)
+- [如何看待GPT-Ada仅向部分企业、研究机构开放？前沿AI不向个人开放，科研人员和独立研究者该怎么办？](http://www.play.hengshemaoyi.cn/kongbu/1622084.htm)
+- [花5999元拍婚纱照 成片像素不如手机](http://www.play.hengshemaoyi.cn/xiju/9975219.htm)
+- [如何评价：“随便一个医学本科生穿越到古代都能封个医圣当当”？](http://www.daogukj.com/cszxbbqq/)
+- [再次证明了自己](http://www.movie.hkepx.cn/movie/9183199.htm)
+- [中国「大睡理论」走红海外科技圈，从投资自己的角度看，这个理论靠谱吗？](http://www.daogukj.com/zmttmgkb/)
+- [《七界梦谭》公测定档1月8日 | 请神赴会，此生无忧](http://www.movie.hkepx.cn/xiju/7610500.htm)
+- [烟花厂爆炸37人被立案73人被问责](http://www.movie.hkepx.cn/xiju/6364739.htm)
+- [中央定调2027年楼市](http://www.daogukj.com/5178801)
+- [油价将于12月24日24时调整](http://www.play.hengshemaoyi.cn/xiju/7159379.htm)
 
 </details>
 
 ## 原始来源
 
-- [一杆大枪，练的是周身整劲，￼守的是心底定力](https://b23.tv/BV1ccUWzrELR)
+- [如何看待比亚迪「西安号」4472台新车运抵西班牙港口，卸货6天后遭遇风暴海浪侵袭起火受损严重？](https://www.zhihu.com/question/2118424947232093620)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: e9458623345ba7eb264e -->
+<!-- content-fingerprint: 342b4df4da4116a2afd2 -->
