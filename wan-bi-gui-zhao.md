@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 发改委明确虚拟货币「挖矿」活动释义并征求意见，会对相关产业链产生哪些影响？
+# 男子收1300万拆迁款后被抓，羁押 541 天终判无罪，法院瞒着他到村委会宣读道歉公告，该做法合理吗？
 
-> 来源：知乎热榜 · 排名：第 6 位 · 热度：191 万热度 · 分类：问答 · 更新：2026-12-25T09:52:33+08:00
+> 来源：知乎热榜 · 排名：第 6 位 · 热度：194 万热度 · 分类：问答 · 更新：2026-12-25T16:45:12+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“发改委明确虚拟货币「挖矿」活动释义并征求意见，会对相关产业链产生哪些影响？”位列第 6 位，公开热度指标为 191 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“男子收1300万拆迁款后被抓，羁押 541 天终判无罪，法院瞒着他到村委会宣读道歉公告，该做法合理吗？”位列第 6 位，公开热度指标为 194 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月22日，为进一步防范和处置虚拟货币相关风险，国家发展改革委会同有关部门研究起草了《关于明确“虚拟货币‘挖矿’活动”释义的通知》（公开征求意见稿），现向社会公开征求意见。此次公开征求意见的时间为2026年12月22日至2027年1月21日。 关于明确“虚拟货币‘挖矿’活动”释义的通知 为进一步防范和处置虚拟货币相关风险，现对《产业结构调整指导目录（2024年本）》第三类第一条第十九项第六款“虚拟货币‘挖矿’活动”作出如下释义。 虚拟货币“挖矿”活动，是指产生虚拟货币涉及的相关工艺、装备、设备，包括但不限于虚拟货币“矿机”进口、转移、生产、销售、使用、
+来源公开摘要显示：男子收1300万拆迁款后被抓，羁押541天，最终宣判无罪，区法院登报向其赔礼道歉，当事人：亲人接连去世，打击巨大。男子被羁押540天终审判无罪，法院瞒着他在单位和村委会宣读报纸上的道歉公告。男子收1300万拆迁款后被抓，羁押541天，最终宣判无罪，区法院登报向其赔礼道歉，当事人：亲人接连去世，打击巨大
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [搞政变为什么不能砍预算？【奇葩小国54】](fu-jing-qing-zui.md)
-- [蒙古国11个省遭遇“白灾”](mao-sui-zi-jian.md)
-- [卫健局介入15岁少年做CT摔落后身亡](san-gu-mao-lu.md)
-- [普京：希望与乌克兰永久和平](cao-mu-jie-bing.md)
+- [宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】](fu-jing-qing-zui.md)
+- [上海7米C罗雕像连夜拆除](mao-sui-zi-jian.md)
+- [双创指数均跌超2% 全市场近百股跌停](san-gu-mao-lu.md)
+- [如何评价新晋网红文王，她是如何做到一夜爆火，增粉数百万的？](cao-mu-jie-bing.md)
 
 ## 站内推荐
 
 - [杭州小伙花几十元「罩住自己过冬」，用金属架子和透明塑料薄膜自制「保暖房」，保暖性如何？会有安全隐患吗？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
-- [特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
-- [如何评价韩国几十所大学学生联名集会游行抗议韩国总统李在明对韩国大法院院长曹喜大的弹劾和停职处理？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
-- [钱塘区成立工作组进驻娃哈哈下沙基地进行协调，最终可能会怎样收场？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
-- [《复联 5》结尾毁灭博士创造的「斗界」（Battleworld）是什么？它将如何影响《复联 6》？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
+- [也就是说...](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
+- [如果人生可以无限存档【AI整活放映厅】](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
+- [金晨团队让她不要再提节目了](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
+- [男子公共场所裸露身体隐私部位被拘](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [郭二娃被处极刑 纸面服刑难逃清算](http://www.daogukj.com/3042716)
-- [销量或飙升500% 帝王蟹成年夜饭新宠](http://www.movie.hkepx.cn/movie/2061637.htm)
-- [搞政变为什么不能砍预算？【奇葩小国54】](http://www.daogukj.com/whcykmxi/)
-- [特朗普将签署芯片出口管制法案](http://www.daogukj.com/8289578)
-- [如何看待Deepseek拿着最少的卡却被抱着最大的期望？](http://www.movie.hkepx.cn/movie/6917669.htm)
-- [那个天生就不喜欢吵架的朋友：](http://www.daogukj.com/1323195)
+- [微博年度报告](http://www.daogukj.com/3042716)
+- [为什么现在几乎很少听到斜杠青年、交叉学科、复合型人才等话题？](http://www.movie.hkepx.cn/movie/2061637.htm)
+- [宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】](http://www.daogukj.com/whcykmxi/)
+- [专家：对A股走出独立行情有信心](http://www.daogukj.com/8289578)
+- [机车返厂维修 14 天未解决，张雪当场开除技师，如何看待这一管理方式？](http://www.movie.hkepx.cn/movie/6917669.htm)
+- [你有没有那种把自己「吹过的牛」实现了的经历?](http://www.daogukj.com/1323195)
 - [2027春晚小品《心病》- 烂梗篇](http://www.play.hengshemaoyi.cn/xiju/3673238.htm)
-- [男子想迷晕少女却引爆燃 获刑6年半](http://www.play.hengshemaoyi.cn/kongbu/8133630.htm)
-- [如何看待SemiAnalysis实地调研发现，内蒙古数据中心规划规模已达34GW，内蒙古要价值重估吗？](http://www.movie.hkepx.cn/xiju/7626363.htm)
-- [你跟你老公也没血脉关系](http://www.daogukj.com/zbetfxek/)
-- [台上孙悟空专心演出 台下空无一人](http://www.daogukj.com/6022603)
-- [PEL补偿方案](http://www.movie.hkepx.cn/xiju/5313504.htm)
-- [金晨说现在综艺不如从前纯粹](http://www.daogukj.com/xdexhduz/)
-- [吴永辉将离开字节跳动](http://www.play.hengshemaoyi.cn/xiju/9890301.htm)
-- [2026年这些纪录被刷新](http://www.movie.hkepx.cn/movie/6492359.htm)
-- [医保缴费最低年限 男30年女25年](http://www.daogukj.com/6000133)
-- [树 ？！](http://www.daogukj.com/ajsfeojq/)
-- [辛芷蕾发现节目组用自己车的反应](http://www.movie.hkepx.cn/xiju/4278075.htm)
-- [为什么现在年轻人越来越反感公司团建？难道真的是大家不合群了吗？](http://www.movie.hkepx.cn/movie/5534562.htm)
-- [李乃文应该点名吗](http://www.daogukj.com/6871213)
-- [如何评价韩国几十所大学学生联名集会游行抗议韩国总统李在明对韩国大法院院长曹喜大的弹劾和停职处理？](http://www.play.hengshemaoyi.cn/xiju/0505899.htm)
-- [山姆199元控温羽绒马甲又卖爆了](http://www.play.hengshemaoyi.cn/xiju/0596643.htm)
-- [1.6万亿增量市场来了](http://www.movie.hkepx.cn/xiju/4051583.htm)
-- [【景区TV】滚啊！你们到底从哪来的啊！](http://www.daogukj.com/4848168)
-- [这个技艺不能失手，会它的只剩一个70岁老人](http://www.play.hengshemaoyi.cn/xiju/3889513.htm)
-- [老两口贷款买880万元保险后无力续保](http://www.movie.hkepx.cn/movie/2894342.htm)
-- [金晨团队让她不要再提节目了](http://www.play.hengshemaoyi.cn/kongbu/8262316.htm)
-- [美国孕妇吸毒后身体歪曲似丧尸](http://www.play.hengshemaoyi.cn/kongbu/9550345.htm)
-- [村支书婚内出轨起诉抚养3非婚生子女](http://www.movie.hkepx.cn/xiju/8848024.htm)
-- [追觅再获巨额贷款](http://www.play.hengshemaoyi.cn/kongbu/1424777.htm)
-- [牧民救下的“傻狍子”一点不傻](http://www.movie.hkepx.cn/xiju/3438884.htm)
-- [上海给打车“立新规矩”有何考量](http://www.daogukj.com/ieqapfew/)
-- [《假如你是一个破骨细胞》你身上有个细胞，专门啃老？](http://www.daogukj.com/8044050)
-- [你有没有那种把自己「吹过的牛」实现了的经历?](http://www.play.hengshemaoyi.cn/xiju/1977775.htm)
-- [中方抗议持刀闯中国使馆凶犯判决结果](http://www.movie.hkepx.cn/xiju/0303756.htm)
-- [刘德华唱嗨忘了走位被伴舞拽回](http://www.daogukj.com/8598756)
-- [年终奖10万到账](http://www.movie.hkepx.cn/movie/4526722.htm)
-- [数九已开始 为何感觉比之前还暖和](http://www.play.hengshemaoyi.cn/kongbu/0885155.htm)
-- [为什么中国电影再也不会出现像张艺谋、陈凯歌那样能够在一定时期作为行业标杆的好导演了？](http://www.daogukj.com/0218050)
-- [有哪些看似微不足道的科学发现，却挽救了数千万人的生命？](http://www.play.hengshemaoyi.cn/xiju/7069676.htm)
-- [黄霄雲把工作人员脑袋当蛋糕底座](http://www.daogukj.com/3371192)
-- [Claude 被曝对中文降智且官方暗改代码被抓现行，用户该怎么规避这类使用限制？](http://www.play.hengshemaoyi.cn/kongbu/1768949.htm)
-- [特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？](http://www.play.hengshemaoyi.cn/xiju/1558732.htm)
-- [珠海拟联合 48 家银行强化对市属国企的金融支持，哪些信息值得关注？](http://www.play.hengshemaoyi.cn/xiju/4485443.htm)
-- [俄罗斯宣布对日反制](http://www.movie.hkepx.cn/movie/1298994.htm)
-- [易立竞 青稚](http://www.movie.hkepx.cn/movie/6188638.htm)
-- [村支书被情人举报出轨生三胞胎](http://www.play.hengshemaoyi.cn/xiju/6581354.htm)
-- [日本足协正考虑退出亚足联并探索加入其他区域足球组织，该操作可行性有多大？](http://www.daogukj.com/4541580)
-- [蒙古国11个省遭遇“白灾”](http://www.play.hengshemaoyi.cn/kongbu/5521621.htm)
-- [当地通报村支书被举报出轨生三胞胎](http://www.daogukj.com/4450013)
+- [时代峰峻严峻至此了吗](http://www.play.hengshemaoyi.cn/kongbu/8133630.htm)
+- [厉娜哭到崩溃](http://www.movie.hkepx.cn/xiju/7626363.htm)
+- [后会友期下期才是真结局](http://www.daogukj.com/zbetfxek/)
+- [医院通报15岁少年做CT摔落后身亡](http://www.daogukj.com/6022603)
+- [上海司机一天跑3600像回十年前](http://www.movie.hkepx.cn/xiju/5313504.htm)
+- [《猫咪代码开源》](http://www.daogukj.com/xdexhduz/)
+- [李乃文方回应争议：真听、真看、真感受](http://www.play.hengshemaoyi.cn/xiju/9890301.htm)
+- [三十项举措护航民营经济高质量发展](http://www.movie.hkepx.cn/movie/6492359.htm)
+- [外交部：若美芯片法案生效 中方必反制](http://www.daogukj.com/6000133)
+- [新娘姓主父全国仅3000人](http://www.daogukj.com/ajsfeojq/)
+- [我的枕头是荞麦做的 砸进去的眼泪 会在早春发芽!](http://www.movie.hkepx.cn/xiju/4278075.htm)
+- [且行丨燕云×袁娅维TIARAY周年曲——看风纵天地间，长歌流云上！](http://www.movie.hkepx.cn/movie/5534562.htm)
+- [《士兵突击》摄影师拿出压箱底剧照](http://www.daogukj.com/6871213)
+- [如果人生可以无限存档【AI整活放映厅】](http://www.play.hengshemaoyi.cn/xiju/0505899.htm)
+- [布洛芬真的会「挨个上门问器官疼不疼」吗？其止痛原理是什么？](http://www.play.hengshemaoyi.cn/xiju/0596643.htm)
+- [一系列重大工程项目迎关键节点](http://www.movie.hkepx.cn/xiju/4051583.htm)
+- [《后会友期》 烂尾](http://www.daogukj.com/4848168)
+- [鬼畜导演的拍摄日常](http://www.play.hengshemaoyi.cn/xiju/3889513.htm)
+- [许飞厉娜没和好](http://www.movie.hkepx.cn/movie/2894342.htm)
+- [A股弱势下跌问题出在哪](http://www.play.hengshemaoyi.cn/kongbu/8262316.htm)
+- [后会友期 耍我](http://www.play.hengshemaoyi.cn/kongbu/9550345.htm)
+- [【BLG】Diable：用精彩的比赛回报大家](http://www.movie.hkepx.cn/xiju/8848024.htm)
+- [《假如你是一个破骨细胞》你身上有个细胞，专门啃老？](http://www.play.hengshemaoyi.cn/kongbu/1424777.htm)
+- [如何评价韩国几十所大学学生联名集会示威，抗议对韩国大法院院长曹喜大的弹劾和停职处理？](http://www.movie.hkepx.cn/xiju/3438884.htm)
+- [年度报告](http://www.daogukj.com/ieqapfew/)
+- [母亲冒充女儿出境被抓：总被夸长得像](http://www.daogukj.com/8044050)
+- [【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】](http://www.play.hengshemaoyi.cn/xiju/1977775.htm)
+- [新绛涉事项目消防不合格无整改公示](http://www.movie.hkepx.cn/xiju/0303756.htm)
+- [Claude 被曝对中文降智且官方暗改代码被抓现行，用户该怎么规避这类使用限制？](http://www.daogukj.com/8598756)
+- [老人连续33年赴韶山瞻仰伟人铜像](http://www.movie.hkepx.cn/movie/4526722.htm)
+- [《后会友期》大结局许飞、厉娜最终选择不和好，怎样看待她们的选择？](http://www.play.hengshemaoyi.cn/kongbu/0885155.htm)
+- [AI的发展速度被严重低估了](http://www.daogukj.com/0218050)
+- [韩国人为何爱生娃了](http://www.play.hengshemaoyi.cn/xiju/7069676.htm)
+- [嘿嘿 钓鱼真好玩～](http://www.daogukj.com/3371192)
+- [【景区TV】滚啊！你们到底从哪来的啊！](http://www.play.hengshemaoyi.cn/kongbu/1768949.htm)
+- [也就是说...](http://www.play.hengshemaoyi.cn/xiju/1558732.htm)
+- [1.5cm肺结节2年后确诊肺癌](http://www.play.hengshemaoyi.cn/xiju/4485443.htm)
+- [做CT摔落身亡15岁少年患恶性淋巴瘤](http://www.movie.hkepx.cn/movie/1298994.htm)
+- [京东2026年终奖公告](http://www.movie.hkepx.cn/movie/6188638.htm)
+- [地铁AI伪人广告 实在是看吐了](http://www.play.hengshemaoyi.cn/xiju/6581354.htm)
+- [树 ？！](http://www.daogukj.com/4541580)
+- [上海7米C罗雕像连夜拆除](http://www.play.hengshemaoyi.cn/kongbu/5521621.htm)
+- [若美方芯片法案生效 中方必将反制](http://www.daogukj.com/4450013)
 
 </details>
 
 ## 原始来源
 
-- [发改委明确虚拟货币「挖矿」活动释义并征求意见，会对相关产业链产生哪些影响？](https://www.zhihu.com/question/2119094082106680312)
+- [男子收1300万拆迁款后被抓，羁押 541 天终判无罪，法院瞒着他到村委会宣读道歉公告，该做法合理吗？](https://www.zhihu.com/question/2117651947624850518)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: e6189817c14b3ec3150e -->
+<!-- content-fingerprint: 7b8215c815547a52bad1 -->
