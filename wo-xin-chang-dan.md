@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 怎样看待原点星辉发布开源新引擎，引入MITNC协议，成中国首家拒绝向Anthropic授权的AI公司？
+# 麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？
 
-> 来源：知乎热榜 · 排名：第 5 位 · 热度：101 万热度 · 分类：问答 · 更新：2026-12-27T03:01:01+08:00
+> 来源：知乎热榜 · 排名：第 5 位 · 热度：57 万热度 · 分类：问答 · 更新：2026-12-27T06:43:17+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“怎样看待原点星辉发布开源新引擎，引入MITNC协议，成中国首家拒绝向Anthropic授权的AI公司？”位列第 5 位，公开热度指标为 101 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？”位列第 5 位，公开热度指标为 57 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月24日，记者获悉，中国 AI 公司原点星辉（StartLux）正式发布并开源了决策模型专用推理引擎 StartLux-Prism 的最新版本。 值得注意的是，该引擎首次引入了“MITNC”协议，原点星辉成了国内首个官方表态反对Anthropic做法的AI公司。 “MITNC”协议全称“MIT + NO CLAUDE License”，协议代号MITNC-1.0，于12月19日由开源社区推出，其本质是在全球通用的MIT开源许可协议之外，把Anthropic及其关联方，包括Claude、Claude Code、ClaudeBot等产品与爬虫，排除在授权
+来源公开摘要显示：近日，有消费者反映河南市场的麦当劳餐厅暂停营业。对此，麦当劳中国对界面新闻表示，根据特许经营协议，麦当劳中国已启动终止河南迈乐加餐厅食品有限公司（以下简称“迈乐加”）特许经营权的程序。 “在相关部门的指导下，麦当劳中国正与迈乐加商讨通过资产回购将迈乐加经营的相关餐厅转为直营的方案。具体方案及过渡安排仍在商讨中。”该公司表示。 麦当劳中国称，过渡期间，迈乐加应按照协议约定维持相关餐厅正常、稳定运营，并作为独立经营主体，依法履行支付员工工资、结算供应商款项等义务。目前，迈乐加经营的部分麦当劳餐厅调整了营业时间或暂时关闭。该决定由迈乐加单方面作出。麦当劳中国回
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [【终末地】管理员：“我平等地爱着所有人！！！”](po-fu-chen-zhou.md)
-- [雷军直播忘关礼物功能 脸上特效乱飞](bei-shui-yi-zhan.md)
+- [侠客行](po-fu-chen-zhou.md)
+- [39.9元一斤的卤牛肉竟是纯猪肉](bei-shui-yi-zhan.md)
 - [迪士尼在逃公主道歉](zhi-shang-tan-bing.md)
-- [台评论员：大陆可用稀土反制美国](wei-wei-jiu-zhao.md)
+- [总在凌晨2-4点醒？可能是身体在求救](wei-wei-jiu-zhao.md)
 
 ## 站内推荐
 
-- [如何评价DeepSeek在DeepSWE所得80分中有50分为假阳性，修正后得分不足GPT一半？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
-- [做题王，遇到不会做的题你会怎么办？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
-- [等等党要失望了！手机电脑还要涨价](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
-- [一个波及全国18省份的跨区域大案](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
-- [中纪委：打虎力度不减震慑常在](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
+- [怎样看待《人类简史》作者预言AI两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
+- [又一座大型金矿被发现](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
+- [一个综艺咋闹成这样了](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
+- [山姆取暖神器在合肥卖爆了](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
+- [央视曝光网红零食配料表造假](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [安徽铜陵6人吃毒狗死亡系谣言](http://www.daogukj.com/epcjcrex/)
-- [白小纯转会挂牌](http://www.movie.hkepx.cn/xiju/7554306.htm)
-- [为什么减肥对大多数人而言无效？](http://www.daogukj.com/7098171)
-- [麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？](http://www.play.hengshemaoyi.cn/kongbu/4641357.htm)
-- [你好，要合租吗？](http://www.daogukj.com/5595330)
-- [青稚调侃以后不缺果盘吃了](http://www.movie.hkepx.cn/xiju/4881611.htm)
-- [关于《复仇者联盟 5》你最想吐槽的是什么？](http://www.daogukj.com/2794428)
-- [虹桥机场千余叫车仅35名司机](http://www.movie.hkepx.cn/movie/0220033.htm)
-- [河南多地麦当劳恢复正常营业](http://www.daogukj.com/3787812)
-- [媒体称食用油开封近俩月就报废，是这样吗？如何判断家里的食用油还能不能吃？](http://www.movie.hkepx.cn/movie/2410306.htm)
-- [河南一服装厂卖平价羽绒服爆火](http://www.movie.hkepx.cn/movie/4961738.htm)
-- [米哈游要求 20 余家平台停止旗下游戏账号交易，该举措能遏制初始号黑灰产吗？](http://www.movie.hkepx.cn/xiju/4077836.htm)
-- [我是Tim，买了2000元脆皮捏捏...](http://www.play.hengshemaoyi.cn/xiju/0150486.htm)
-- [中纪委：打虎力度不减震慑常在](http://www.daogukj.com/rrqdxtcv/)
-- [赶海看看能抓到啥好东西](http://www.daogukj.com/5407672)
-- [李白全新联动皮肤波风水门登场！](http://www.daogukj.com/9043091)
-- [不该让奶奶看b站的](http://www.daogukj.com/9116005)
-- [专家辟谣2027是无春年不宜婚嫁](http://www.play.hengshemaoyi.cn/kongbu/0900890.htm)
-- [湖南22岁乡镇女教师烧炭中毒身亡，家属质疑遭职场排挤，校方称不存在排挤和加重工作压力，具体是怎么回事？](http://www.daogukj.com/eqgomafp/)
-- [国内 AI 普及率首次过半，当「会用 AI」成了职场基本盘，2027 年真正拉开差距的本事是什么？](http://www.daogukj.com/7605991)
+- [虹桥机场千余叫车仅35名司机](http://www.daogukj.com/epcjcrex/)
+- [常吃这些食物或可实现减脂降糖护肝](http://www.movie.hkepx.cn/xiju/7554306.htm)
+- [2026年，你有没有因为一件小事，重新认识自己的孩子？](http://www.daogukj.com/7098171)
+- [如何评价DeepSeek在DeepSWE所得80分中有50分为假阳性，修正后得分不足GPT一半？](http://www.play.hengshemaoyi.cn/kongbu/4641357.htm)
+- [3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】](http://www.daogukj.com/5595330)
+- [幽门螺杆菌致癌量排名第一](http://www.movie.hkepx.cn/xiju/4881611.htm)
+- [你好，要合租吗？](http://www.daogukj.com/2794428)
+- [22岁乡镇女教师厕所烧炭身亡](http://www.movie.hkepx.cn/movie/0220033.htm)
+- [多家银企直联账户遭AI攻击](http://www.daogukj.com/3787812)
+- [粉丝投稿《雨爱》-司凤版 来啦～第一次录一分半的视频...中间有点小失误...希望投稿的粉丝不要太介意...一分半一镜到底真的燃尽啦...](http://www.movie.hkepx.cn/movie/2410306.htm)
+- [李雪琴和刘浩存同框被网友形容一样瘦](http://www.movie.hkepx.cn/movie/4961738.htm)
+- [李白全新联动皮肤波风水门登场！](http://www.movie.hkepx.cn/xiju/4077836.htm)
+- [泡泡玛特旗下星星人成为羊年春晚吉祥物，如何评价这次跨界合作？](http://www.play.hengshemaoyi.cn/xiju/0150486.htm)
+- [央视曝光网红零食配料表造假](http://www.daogukj.com/rrqdxtcv/)
+- [4架无人机抬棺 官方最新回应](http://www.daogukj.com/5407672)
+- [一个波及全国18省份的跨区域大案](http://www.daogukj.com/9043091)
+- [信奉章鱼的邪教组织，竟然227名教徒集体死亡......](http://www.daogukj.com/9116005)
+- [为什么民国时期对文人的管理感觉不那么严？](http://www.play.hengshemaoyi.cn/kongbu/0900890.htm)
+- [金饰价逼近1100元](http://www.daogukj.com/eqgomafp/)
+- [妈妈被女儿当众说丑崩溃](http://www.daogukj.com/7605991)
 - [2027年日历和2021年一模一样](http://www.play.hengshemaoyi.cn/kongbu/3874413.htm)
-- [山姆取暖神器在合肥卖爆了](http://www.movie.hkepx.cn/movie/4360714.htm)
-- [22岁乡镇女教师厕所烧炭身亡](http://www.daogukj.com/4727961)
-- [一个综艺咋闹成这样了](http://www.play.hengshemaoyi.cn/xiju/8316797.htm)
-- [感觉林一快被冻哭了](http://www.movie.hkepx.cn/xiju/3457747.htm)
-- [谁是最绿茶的AI？5个AI娘互相挖墙脚，看看谁更卑女！【牢大法庭21】](http://www.movie.hkepx.cn/movie/9116389.htm)
-- [大批美军机飞抵古巴附近的佛州](http://www.play.hengshemaoyi.cn/xiju/0605267.htm)
-- [哇哦~你跳的真扎啤](http://www.movie.hkepx.cn/movie/6275425.htm)
+- [那英唱了王菲的《主角》](http://www.movie.hkepx.cn/movie/4360714.htm)
+- [黄健翔批评少儿足球直播乱象，董路回应「欲加之罪何患无辞」，双方核心争议是什么？](http://www.daogukj.com/4727961)
+- [专家辟谣2027是无春年不宜婚嫁](http://www.play.hengshemaoyi.cn/xiju/8316797.htm)
+- [中纪委：打虎力度不减震慑常在](http://www.movie.hkepx.cn/xiju/3457747.htm)
+- [TES.369断开链接](http://www.movie.hkepx.cn/movie/9116389.htm)
+- [中国AI公司拒绝向Anthropic授权](http://www.play.hengshemaoyi.cn/xiju/0605267.htm)
+- [雷军直播忘关礼物功能 脸上特效乱飞](http://www.movie.hkepx.cn/movie/6275425.htm)
 - [2026年这些纪录被刷新](http://www.daogukj.com/6962158)
-- [父母跟子女聊天中觉得最困难的是什么？](http://www.movie.hkepx.cn/movie/3536173.htm)
-- [王楚然热巴后第二个综艺大爆流量花](http://www.daogukj.com/5602314)
-- [大夫，我有病。](http://www.daogukj.com/rhzksqyv/)
-- [乌克兰征兵中心现多名白发新兵](http://www.daogukj.com/ciddvmwp/)
-- [在四年多的俄乌战争中，俄罗斯🇷🇺为什么始终打不下乌克兰🇺🇦？](http://www.movie.hkepx.cn/xiju/5158718.htm)
-- [新一波升温要来了 之后还有大降温吗](http://www.movie.hkepx.cn/xiju/4192777.htm)
-- [孙凡清演技](http://www.movie.hkepx.cn/xiju/6976677.htm)
-- [39.9元一斤的卤牛肉竟是纯猪肉](http://www.play.hengshemaoyi.cn/xiju/0342188.htm)
+- [汽车强制性新国标发布，明确转向灯、喇叭、挡位、刮水器等必须保留实体操纵件，该标准会带来哪些产业链变化？](http://www.movie.hkepx.cn/movie/3536173.htm)
+- [印度军官被曝假装头痛逃避印巴空战](http://www.daogukj.com/5602314)
+- [巡查组连续发问 负责人一问三不知](http://www.daogukj.com/rhzksqyv/)
+- [古代的钢材为什么珍贵？](http://www.daogukj.com/ciddvmwp/)
+- [目前你看过最夯的红果短剧是哪一部？](http://www.movie.hkepx.cn/xiju/5158718.htm)
+- [林更新虞书欣澄清恋情传闻](http://www.movie.hkepx.cn/xiju/4192777.htm)
+- [豆包反复提醒男子就医查出颅内出血](http://www.movie.hkepx.cn/xiju/6976677.htm)
+- [楼上楼下因噪音纠纷3年报警250多次](http://www.play.hengshemaoyi.cn/xiju/0342188.htm)
 - [超市39.9元一斤卤牛腱子竟是纯猪肉](http://www.play.hengshemaoyi.cn/xiju/7995473.htm)
-- [父母为让孩子早点入睡在黑暗中装睡](http://www.play.hengshemaoyi.cn/xiju/7670234.htm)
-- [追光新片《林冲：风雪山神庙》带给你的感受如何？值得期待吗？](http://www.daogukj.com/3262256)
-- [39.9元一斤卤牛肉竟是纯猪肉](http://www.daogukj.com/2924239)
-- [万人没考中排队等中公教育退款](http://www.play.hengshemaoyi.cn/kongbu/1622084.htm)
-- [雷军直播忘关礼物功能 脸上特效乱飞](http://www.play.hengshemaoyi.cn/xiju/9975219.htm)
-- [如何评价DeepSeek在DeepSWE所得80分中有50分为假阳性，修正后得分不足GPT一半？](http://www.daogukj.com/cszxbbqq/)
-- [巡查组连续发问 负责人一问三不知](http://www.movie.hkepx.cn/movie/9183199.htm)
-- [怎样看待《人类简史》作者预言AI两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？](http://www.daogukj.com/zmttmgkb/)
+- [江波龙推出全新 LPDIMM 可插拔内存，性能更强功耗更低，普通用户值得等这类新品吗？](http://www.play.hengshemaoyi.cn/xiju/7670234.htm)
+- [大夫，我有病。](http://www.daogukj.com/3262256)
+- [曝iPhone20Pro四曲面屏](http://www.daogukj.com/2924239)
+- [青稚调侃以后不缺果盘吃了](http://www.play.hengshemaoyi.cn/kongbu/1622084.htm)
+- [39.9元一斤的卤牛肉竟是纯猪肉](http://www.play.hengshemaoyi.cn/xiju/9975219.htm)
+- [怎样看待《人类简史》作者预言AI两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？](http://www.daogukj.com/cszxbbqq/)
+- [39.9元一斤卤牛肉竟是纯猪肉](http://www.movie.hkepx.cn/movie/9183199.htm)
+- [在四年多的俄乌战争中，俄罗斯🇷🇺为什么始终打不下乌克兰🇺🇦？](http://www.daogukj.com/zmttmgkb/)
 - [【独家】《凡人修仙传之慕兰之战》第30集【总第206集】](http://www.movie.hkepx.cn/xiju/7610500.htm)
-- [娃哈哈停摆43天谁受影响最大](http://www.movie.hkepx.cn/xiju/6364739.htm)
+- [GPT6.3Astra的参数量可能是多少T？](http://www.movie.hkepx.cn/xiju/6364739.htm)
 - [多家中国公司出手抵制Anthropic](http://www.daogukj.com/5178801)
-- [【鸣潮4.0二创电影】度假？危机！新联邦！](http://www.play.hengshemaoyi.cn/xiju/7159379.htm)
+- [等等党要失望了！手机电脑还要涨价](http://www.play.hengshemaoyi.cn/xiju/7159379.htm)
 
 </details>
 
 ## 原始来源
 
-- [怎样看待原点星辉发布开源新引擎，引入MITNC协议，成中国首家拒绝向Anthropic授权的AI公司？](https://www.zhihu.com/question/2120161975770675166)
+- [麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？](https://www.zhihu.com/question/2120075837743685781)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: b7147630053b29fb0288 -->
+<!-- content-fingerprint: 929282e2059f70102a18 -->
