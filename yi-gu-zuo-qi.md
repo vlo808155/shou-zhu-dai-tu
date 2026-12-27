@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 打铁花演出演员全身着火跳入湖中
+# 美前防长：对古巴动武或成全面战争
 
-> 来源：百度热搜 · 排名：第 7 位 · 热度：7141684 · 更新：2026-12-27T16:38:25+08:00
+> 来源：百度热搜 · 排名：第 7 位 · 热度：7138458 · 更新：2026-12-27T23:39:08+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“打铁花演出演员全身着火跳入湖中”位列第 7 位，公开热度指标为 7141684。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“美前防长：对古巴动武或成全面战争”位列第 7 位，公开热度指标为 7138458。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月25日，成都东安湖公园第56届灯会“打铁花”表演中，一名演员身上起火后跳入湖中灭火。目前官方确认演员身体无碍，该节目已暂停。
+来源公开摘要显示：美国对古巴施压，前防长帕内塔警告，对古巴动武或引发全面战争。美军在加勒比海开展军演，有议员提醒动武需国会批准。古巴国家主席视察军队，称已做好应对侵略的准备，不会投降。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [TES宣布JackeyLove离队](yi-zi-qian-jin.md)
-- [蔚来推出699元换电站造型桌充](yi-fan-feng-shun.md)
-- [面对美国军事威胁，古巴已进入备战状态，古巴现有军事力量和防御体系能应对来自美国的压力吗？](yi-ming-jing-ren.md)
-- [假如《电锯人》圣诞特辑大放送！！圣诞快乐](yi-jian-shuang-diao.md)
+- [胖东来小羊吊坠每人限购1件](yi-zi-qian-jin.md)
+- [山东魏桥夺乒超男团冠军](yi-fan-feng-shun.md)
+- [娃哈哈下沙基地通知员工返岗，逾期未返按旷工处理，降薪问题未解决，能以旷工为由开除吗？员工能拒绝返岗吗？](yi-ming-jing-ren.md)
+- [偷名状](yi-jian-shuang-diao.md)
 
 ## 站内推荐
 
-- [国家卫健委主任：没想到这句话这么火](https://github.com/vlo808155/hua-she-tian-zu/blob/main/liu-shen-wu-zhu.md)
-- [“我不敢花1000却敢花100个9块9”](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/bei-shui-yi-zhan.md)
-- [林俊杰踩空险摔倒 刘德华一把拽住](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/lan-yu-chong-shu.md)
-- [马斯克预测2035工作成爱好](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shou-bu-shi-juan.md)
-- [胖东来足金小羊吊坠卖爆了](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/shen-mou-yuan-lv.md)
+- [央视暗访企业时一人跑来通风报信](https://github.com/vlo808155/hua-she-tian-zu/blob/main/liu-shen-wu-zhu.md)
+- [深圳100女子冠军因充电线被取消成绩](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/bei-shui-yi-zhan.md)
+- [Tim称影视飓风几乎没人用手剪片](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/lan-yu-chong-shu.md)
+- [去过澳门的人嘴是真严啊](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shou-bu-shi-juan.md)
+- [魏桥夺冠队员紧紧拥抱](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/shen-mou-yuan-lv.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [TES 官宣 Jackeylove 离队，如何评价他在队的七年生涯？未来他还会继续征战赛场吗？](http://www.movie.hkepx.cn/xiju/6552474.htm)
-- [假如《电锯人》圣诞特辑大放送！！圣诞快乐](http://www.movie.hkepx.cn/movie/8544791.htm)
-- [白小纯简介](http://www.daogukj.com/3711177)
-- [打铁花演员全身着火跳入湖中](http://www.play.hengshemaoyi.cn/kongbu/1559298.htm)
-- [大力出奇迹](http://www.daogukj.com/vxwjdfib/)
-- [蔚来推出699元换电站造型桌充](http://www.movie.hkepx.cn/movie/6409275.htm)
-- [AI的工作效率被严重低估了](http://www.play.hengshemaoyi.cn/xiju/2772698.htm)
-- [游客带松花江冰块回苏州放入金鸡湖](http://www.daogukj.com/dwkhbexl/)
-- [哥德巴赫猜想多久会被AI解决？](http://www.daogukj.com/7336913)
-- [上海乘客被上海出租车司机辱骂抢手机，警方已行政立案，司机可能面临哪些处罚？如何真正提升司机服务质量？](http://www.daogukj.com/7257814)
-- [原来郑合惠子任宥纶早就同居了](http://www.movie.hkepx.cn/xiju/4522982.htm)
-- [郑合惠子任宥纶吵着吵着亲上了](http://www.movie.hkepx.cn/movie/5611897.htm)
-- [面对美国军事威胁，古巴已进入备战状态，古巴现有军事力量和防御体系能应对来自美国的压力吗？](http://www.play.hengshemaoyi.cn/xiju/0281070.htm)
-- [「极」将沸腾！极限战场二测实机公开](http://www.movie.hkepx.cn/movie/2873114.htm)
-- [【试炼之塔】第2集 同床异梦](http://www.play.hengshemaoyi.cn/xiju/7985573.htm)
-- [福州马拉松启用钟摆式过街](http://www.daogukj.com/1201346)
-- [花费上万！我做的b站最强网页奥特曼格斗游戏大升级！不限设备还能联机！【B站AI创造公开赛】](http://www.play.hengshemaoyi.cn/xiju/9868547.htm)
-- [中缅泰在妙瓦底抓获478名涉诈犯罪嫌疑人，接下来等待他们的将是哪些处罚？还有哪些信息值得关注？](http://www.play.hengshemaoyi.cn/xiju/4472820.htm)
-- [做题王被困在了那年苦夏【可灵AI动画百万挑战赛】](http://www.daogukj.com/6717907)
-- [“我不敢花1000却敢花100个9块9”](http://www.daogukj.com/smbgijxm/)
-- [请原地结婚](http://www.daogukj.com/ttaxgjnj/)
-- [把你的浏览器，扔了！](http://www.movie.hkepx.cn/movie/2477961.htm)
-- [小米YU7GT二手价逼近新车](http://www.movie.hkepx.cn/movie/7906581.htm)
-- [2届仅150名学生 王树国：太低估年轻人](http://www.play.hengshemaoyi.cn/xiju/2898700.htm)
-- [白小纯 没空](http://www.daogukj.com/8209027)
-- [美国为何60年来极限施压古巴](http://www.play.hengshemaoyi.cn/kongbu/8768079.htm)
-- [孙怡 吴宜泽](http://www.movie.hkepx.cn/movie/0482312.htm)
-- [总在凌晨2-4点醒？可能是身体在求救](http://www.play.hengshemaoyi.cn/xiju/9281018.htm)
-- [产量暴涨1600% 又一产业大爆发](http://www.play.hengshemaoyi.cn/xiju/2910980.htm)
-- [TES.JackeyLove断开连接](http://www.movie.hkepx.cn/xiju/6292361.htm)
-- [硬核智造擦亮大国名片](http://www.play.hengshemaoyi.cn/xiju/0614862.htm)
-- [如何看待前11月20万元以上汽车品牌销量出炉，小米以38.79万辆超过宝马，位居第二，仅次于特斯拉？](http://www.daogukj.com/9979795)
-- [人类明明是顶级杂食动物，胃酸接近食腐动物，为什么连生肉都不敢吃？](http://www.play.hengshemaoyi.cn/kongbu/1433199.htm)
-- [《能不能放过我啊》](http://www.movie.hkepx.cn/xiju/7129841.htm)
-- [做题王，遇到不会做的题你会怎么办？](http://www.play.hengshemaoyi.cn/xiju/9779871.htm)
-- [央视暗访企业时一人跑来通风报信](http://www.play.hengshemaoyi.cn/kongbu/0816683.htm)
-- [明年国家“钱袋子”这样为你花](http://www.movie.hkepx.cn/movie/2013477.htm)
-- [压个纯裸配3-7倍镜M14（50W感谢 也附带装箱～）](http://www.play.hengshemaoyi.cn/xiju/7205858.htm)
-- [《林冲：风雪山神庙》北京首映](http://www.play.hengshemaoyi.cn/kongbu/7066491.htm)
-- [36岁网红小李教练心梗去世](http://www.movie.hkepx.cn/movie/8012853.htm)
-- [感觉孙怡马上又要发文让吴宜泽滚了](http://www.daogukj.com/6669739)
-- [买短途高铁蹭商务座饭将成历史](http://www.play.hengshemaoyi.cn/xiju/7115036.htm)
-- [美军要对古巴动手了吗](http://www.movie.hkepx.cn/xiju/8116216.htm)
-- [A股下周迎来红包雨](http://www.play.hengshemaoyi.cn/xiju/4734993.htm)
-- [郑渊洁自责让许飞蒙受不白之冤](http://www.daogukj.com/lwpbikmi/)
-- [那英唱了王菲的《主角》](http://www.movie.hkepx.cn/movie/6992838.htm)
-- [13岁中国小孩哥夺世界街舞冠军](http://www.movie.hkepx.cn/xiju/0832634.htm)
-- [【MJ微电影】灭霸钢铁侠误入十万人宿舍，大受震撼但回不去了...(上) 【AI全民制作人】](http://www.play.hengshemaoyi.cn/kongbu/7290198.htm)
-- [不该让奶奶看b站的](http://www.daogukj.com/jolmznpt/)
-- [前高官：乌克兰人口较战前减近一半](http://www.play.hengshemaoyi.cn/xiju/2833298.htm)
+- [面对美国军事威胁，古巴已进入备战状态，古巴现有军事力量和防御体系能应对来自美国的压力吗？](http://www.movie.hkepx.cn/xiju/6552474.htm)
+- [偷名状](http://www.movie.hkepx.cn/movie/8544791.htm)
+- [地球已经不能满足“基建狂魔”了](http://www.daogukj.com/3711177)
+- [青稚冠军发言](http://www.play.hengshemaoyi.cn/kongbu/1559298.htm)
+- [TES 官宣 Jackeylove 离队，如何评价他在队的七年生涯？未来他还会继续征战赛场吗？](http://www.daogukj.com/vxwjdfib/)
+- [山东魏桥夺乒超男团冠军](http://www.movie.hkepx.cn/movie/6409275.htm)
+- [天霸刺激杯夺冠](http://www.play.hengshemaoyi.cn/xiju/2772698.htm)
+- [美军大批空中加油机调往佛罗里达](http://www.daogukj.com/dwkhbexl/)
+- [湖北一超市将纯猪肉冒充卤牛腱子，以39.9元一斤出售，猪肉冒充牛肉为何屡禁不止？消费者如何避免被误导？](http://www.daogukj.com/7336913)
+- [蒙古国 79%国土被积雪覆盖遭遇白灾，为什么这次白灾这么严重？可采取哪些针对性减灾措施？](http://www.daogukj.com/7257814)
+- [Alan TC以后不会输了](http://www.movie.hkepx.cn/xiju/4522982.htm)
+- [春晚小品《美队与钢铁侠》-复联5篇](http://www.movie.hkepx.cn/movie/5611897.htm)
+- [娃哈哈下沙基地通知员工返岗，逾期未返按旷工处理，降薪问题未解决，能以旷工为由开除吗？员工能拒绝返岗吗？](http://www.play.hengshemaoyi.cn/xiju/0281070.htm)
+- [做题王被困在了那年苦夏【可灵AI动画百万挑战赛】](http://www.movie.hkepx.cn/movie/2873114.htm)
+- [勇气自心而生，怀着守护的信念抵达神通境界！](http://www.play.hengshemaoyi.cn/xiju/7985573.htm)
+- [有了AI后最大的受益人出现了](http://www.daogukj.com/1201346)
+- [尊界S800高速行驶途中前挡板疑似因风阻脱落，前挡板主要起什么作用？外饰件脱落有哪些安全隐患？](http://www.play.hengshemaoyi.cn/xiju/9868547.htm)
+- [中国车企洗牌谁是最大赢家](http://www.play.hengshemaoyi.cn/xiju/4472820.htm)
+- [手绘785张！跑起来吧鸣人！](http://www.daogukj.com/6717907)
+- [深圳100女子冠军因充电线被取消成绩](http://www.daogukj.com/smbgijxm/)
+- [美国为何60年来极限施压古巴](http://www.daogukj.com/ttaxgjnj/)
+- [哥德巴赫猜想多久会被AI解决？](http://www.movie.hkepx.cn/movie/2477961.htm)
+- [诚C发文](http://www.movie.hkepx.cn/movie/7906581.htm)
+- [乌克兰人口较战前减近一半](http://www.play.hengshemaoyi.cn/xiju/2898700.htm)
+- [16岁女生持刀伤人被抓](http://www.daogukj.com/8209027)
+- [古巴驻法大使：我们会保卫祖国](http://www.play.hengshemaoyi.cn/kongbu/8768079.htm)
+- [少年骑电车超速失控摔倒被碾身亡](http://www.movie.hkepx.cn/movie/0482312.htm)
+- [知名歌手黄宣宣布女儿出生](http://www.play.hengshemaoyi.cn/xiju/9281018.htm)
+- [任珠峰被查 曾因39死火灾被问责](http://www.play.hengshemaoyi.cn/xiju/2910980.htm)
+- [普通人防呆指南](http://www.movie.hkepx.cn/xiju/6292361.htm)
+- [中国空间站有位在轨两年的老员工](http://www.play.hengshemaoyi.cn/xiju/0614862.htm)
+- [有网友发现 2027 年日历和 2021 年一模一样，为啥会出现这种情况？有多罕见？](http://www.daogukj.com/9979795)
+- [黄多多晒弟弟妹妹合照](http://www.play.hengshemaoyi.cn/kongbu/1433199.htm)
+- [如何看待张雪悬赏 1000 万约孙继海与董路踢一场？口头承诺「喝麻了但算数」具备法律效力吗？](http://www.movie.hkepx.cn/xiju/7129841.htm)
+- [鲸 叫 合 集 1-11](http://www.play.hengshemaoyi.cn/xiju/9779871.htm)
+- [后会友期 母带](http://www.play.hengshemaoyi.cn/kongbu/0816683.htm)
+- [外贸蓄能突围的增长答卷](http://www.movie.hkepx.cn/movie/2013477.htm)
+- [「极」将沸腾！极限战场二测实机公开](http://www.play.hengshemaoyi.cn/xiju/7205858.htm)
+- [杨超越春晚 小品](http://www.play.hengshemaoyi.cn/kongbu/7066491.htm)
+- [插座倒装隐患极大](http://www.movie.hkepx.cn/movie/8012853.htm)
+- [全球仍有约6.5亿人无法获得食物](http://www.daogukj.com/6669739)
+- [梁靖崑趴下给王楚钦让位](http://www.play.hengshemaoyi.cn/xiju/7115036.htm)
+- [茅台董事长：少喝酒喝好酒将成主流](http://www.movie.hkepx.cn/xiju/8116216.htm)
+- [科学不存在了？和毕导一起找出AI视频！](http://www.play.hengshemaoyi.cn/xiju/4734993.htm)
+- [HHG都在哭](http://www.daogukj.com/lwpbikmi/)
+- [患者带狗进病房还让狗上病床](http://www.movie.hkepx.cn/movie/6992838.htm)
+- [当我试图驯服AI做一条年终盘点……](http://www.movie.hkepx.cn/xiju/0832634.htm)
+- [一份在课堂上公开播放的教学PPT](http://www.play.hengshemaoyi.cn/kongbu/7290198.htm)
+- [如何看待前11月20万元以上汽车品牌销量出炉，小米以38.79万辆超过宝马，位居第二，仅次于特斯拉？](http://www.daogukj.com/jolmznpt/)
+- [比亚迪为三百万用户免费升级城市领航](http://www.play.hengshemaoyi.cn/xiju/2833298.htm)
 
 </details>
 
 ## 原始来源
 
-- [打铁花演出演员全身着火跳入湖中](https://www.baidu.com/s?wd=%E6%89%93%E9%93%81%E8%8A%B1%E6%BC%94%E5%87%BA%E6%BC%94%E5%91%98%E5%85%A8%E8%BA%AB%E7%9D%80%E7%81%AB%E8%B7%B3%E5%85%A5%E6%B9%96%E4%B8%AD&sa=fyb_news&rsv_dl=fyb_news)
+- [美前防长：对古巴动武或成全面战争](https://www.baidu.com/s?wd=%E7%BE%8E%E5%89%8D%E9%98%B2%E9%95%BF%EF%BC%9A%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%AD%A6%E6%88%96%E6%88%90%E5%85%A8%E9%9D%A2%E6%88%98%E4%BA%89&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 0fb8780f6004e1fe7803 -->
+<!-- content-fingerprint: 31a1ce8cc2581e59e6aa -->
