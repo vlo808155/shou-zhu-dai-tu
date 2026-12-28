@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# “我的孩子只剩两块10厘米碎片”
+# 千万别穿珊瑚绒睡衣做饭了
 
-> 来源：百度热搜 · 排名：第 4 位 · 热度：7425899 · 更新：2026-12-28T07:46:06+08:00
+> 来源：微博热搜 · 排名：第 5 位 · 热度：485292 · 分类：民生新闻 · 更新：2026-12-28T11:26:34+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，““我的孩子只剩两块10厘米碎片””位列第 4 位，公开热度指标为 7425899。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“千万别穿珊瑚绒睡衣做饭了”位列第 5 位，公开热度指标为 485292，榜单分类为“民生新闻”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：今年2月28日，美以伊冲突爆发的第一天，伊朗霍尔木兹甘省一小学遭袭，上百个孩子遇难。如今，当地把印有遇害儿童画像的书包摆在废墟上，一张张稚嫩的脸庞大多定格在10岁上下。一位痛失两名孩子的父亲说：“我的一个孩子，身高大约110到120厘米，但我只有两块10厘米长的碎片可以安葬”。
+微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`微博热搜` `实时热搜` `热点资讯` `民生新闻`
 
 ## 相关热点
 
-- [我一会会会会会计的小李](wang-mei-zhi-ke.md)
-- [幽门螺杆菌致癌量排第一](wen-ji-qi-wu.md)
-- [DeepSeek Harness 0.4.0首个候选版本发布，新增会话全文搜索等，哪些亮点值得关注？](wo-xin-chang-dan.md)
-- [千万人看过的动画短片《一对儿》，拉片视频](po-fu-chen-zhou.md)
+- [特朗普拒签芯片管制法案](wang-mei-zhi-ke.md)
+- [试卷上问「10℃ 的两倍是多少」，侄子写「293.15℃」被老师判「错」，怎么办？](wen-ji-qi-wu.md)
+- [鲸 叫 合 集 1-11](wo-xin-chang-dan.md)
+- [床单换洗别凭感觉](po-fu-chen-zhou.md)
 
 ## 站内推荐
 
-- [外贸蓄能突围的增长答卷](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bai-fa-bai-zhong.md)
-- [全球仍有约6.5亿人无法获得食物](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/mao-sui-zi-jian.md)
-- [洗涤剂泡沫越多效果越好？不实](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yu-mu-hun-zhu.md)
-- [少年骑电车超速失控摔倒被碾身亡](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/rong-hui-guan-tong.md)
-- [深圳100女子冠军因充电线被取消成绩](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/qiao-duo-tian-gong.md)
+- [冬季户外运动释放文旅消费新活力](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bai-fa-bai-zhong.md)
+- [中国室友称马斯克大学就想造电动车](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/mao-sui-zi-jian.md)
+- [如何评价比亚迪天神之眼 C 的准城市领航12 月陆续全量推送，300 万辆老车主这次能真正用上吗？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yu-mu-hun-zhu.md)
+- [假如黄眉如愿以偿吃了唐僧并代替唐僧去取经，到了西天大雷音寺他敢推门进去吗？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/rong-hui-guan-tong.md)
+- [2026最强收官爽文！从楚门的世界全身而退 复盘许飞的【鸿门宴】之旅](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/qiao-duo-tian-gong.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [京沪高铁告别和谐号](http://www.daogukj.com/srmtipfy/)
-- [有了AI后最大的受益人出现了](http://www.play.hengshemaoyi.cn/kongbu/8420586.htm)
-- [马天宇 狠心](http://www.daogukj.com/5764219)
-- [科学不存在了？和毕导一起找出AI视频！](http://www.daogukj.com/5051205)
-- [【纪录片】守护大三巴 01 共处之城](http://www.play.hengshemaoyi.cn/xiju/9941143.htm)
-- [比亚迪于 12 月 27 日 19:00 举行智能化发布会，有哪些值得关注的亮点？](http://www.movie.hkepx.cn/movie/3745200.htm)
-- [外科医生给香肠打手术结利落精准](http://www.daogukj.com/eptgayul/)
-- [中缅泰在妙瓦底抓获478名涉诈犯罪嫌疑人，接下来等待他们的将是哪些处罚？还有哪些信息值得关注？](http://www.daogukj.com/zzzmzdnw/)
-- [杨超越春晚 小品](http://www.daogukj.com/2895651)
-- [李宇春也是苹果充电线受害者](http://www.daogukj.com/bmrafxkl/)
-- [比亚迪副总裁称未来汽车是具身智能](http://www.movie.hkepx.cn/movie/6678209.htm)
-- [鲸 叫 合 集 1-11](http://www.daogukj.com/2230415)
-- [勇气自心而生，怀着守护的信念抵达神通境界！](http://www.play.hengshemaoyi.cn/kongbu/7057077.htm)
-- [做题王被困在了那年苦夏【可灵AI动画百万挑战赛】](http://www.play.hengshemaoyi.cn/xiju/0207081.htm)
-- [如何看待前11月20万元以上汽车品牌销量出炉，小米以38.79万辆超过宝马，位居第二，仅次于特斯拉？](http://www.play.hengshemaoyi.cn/kongbu/4747856.htm)
-- [马斯克明年计划采购2500亿美元的英伟达芯片，全世界买英伟达都要排队，凭什么他可以大量采购？](http://www.movie.hkepx.cn/xiju/6217864.htm)
-- [詹俊谈曼联2比0诺丁汉森林](http://www.movie.hkepx.cn/movie/4778790.htm)
-- [青稚说你们这个通天路我没走](http://www.movie.hkepx.cn/movie/7470449.htm)
-- [上海警方通报 CP33 漫展伤人事件，一未成年因索要周边未果持刀砍摊主，涉事人将面临哪些处罚？](http://www.movie.hkepx.cn/movie/6111499.htm)
-- [幽门螺杆菌致癌量排第一](http://www.movie.hkepx.cn/xiju/2348853.htm)
-- [曝内娱大部分明星都接不到剧本](http://www.daogukj.com/fygnbifa/)
-- [白小纯青稚接下来四天同ip](http://www.daogukj.com/9070712)
-- [央视暗访企业时一人跑来通风报信](http://www.daogukj.com/hoflukum/)
-- [少年骑电车超速失控摔倒被碾身亡](http://www.daogukj.com/3336484)
-- [任泽平：2027经济十大预测](http://www.movie.hkepx.cn/movie/3675931.htm)
-- [任珠峰被查 曾因39死火灾被问责](http://www.play.hengshemaoyi.cn/kongbu/9401013.htm)
-- [深圳100女子冠军因充电线被取消成绩](http://www.play.hengshemaoyi.cn/xiju/2324917.htm)
-- [人类明明是顶级杂食动物，胃酸接近食腐动物，为什么连生肉都不敢吃？](http://www.daogukj.com/xljzrgjc/)
-- [博主评《紫色大丽花》](http://www.daogukj.com/sfjdsknb/)
-- [梁靖崑趴下给王楚钦让位](http://www.movie.hkepx.cn/xiju/0712256.htm)
-- [演员张磊称399元苹果与4元的味道一样](http://www.daogukj.com/blhofduy/)
-- [假如蹦跶 vs 扒手，谁才是最区的？](http://www.daogukj.com/qdmxuvra/)
-- [洗涤剂泡沫越多效果越好？不实](http://www.daogukj.com/3062862)
-- [文王](http://www.play.hengshemaoyi.cn/xiju/1657238.htm)
-- [特朗普：美国有机会“解放古巴”](http://www.daogukj.com/4819328)
-- [【独家】牧神记 第115集 率性所行](http://www.play.hengshemaoyi.cn/kongbu/6886534.htm)
-- [假如玛奇玛是电次养大的？【AI全民制作人】](http://www.movie.hkepx.cn/xiju/6449274.htm)
-- [灭霸看似没有超能力, 为什么能吊打复仇者联盟?](http://www.play.hengshemaoyi.cn/kongbu/2436843.htm)
-- [加共体对美国军事威胁古巴表示关切](http://www.movie.hkepx.cn/xiju/8624591.htm)
-- [一口气了解2026全球经济](http://www.play.hengshemaoyi.cn/kongbu/4872427.htm)
-- [仲景食品、今麦郎等被军采书面警告](http://www.daogukj.com/2518516)
-- [特朗普拒签芯片管制法案](http://www.movie.hkepx.cn/movie/2625646.htm)
-- [DeepSeek Harness 0.4.0首个候选版本发布，新增会话全文搜索等，哪些亮点值得关注？](http://www.play.hengshemaoyi.cn/kongbu/9044411.htm)
-- [偷名状](http://www.play.hengshemaoyi.cn/xiju/2745656.htm)
-- [知名歌手黄宣宣布女儿出生](http://www.play.hengshemaoyi.cn/xiju/7644509.htm)
-- [网传英伟达 2027 年 2 月开售 RTX6090 配 32GB 显存，你会为大显存升级显卡吗？](http://www.play.hengshemaoyi.cn/xiju/3494466.htm)
-- [美联邦航空局对飞往迈阿密航班管制](http://www.movie.hkepx.cn/xiju/9162988.htm)
-- [上海乘客被上海出租车司机辱骂抢手机，警方已行政立案，司机可能面临哪些处罚？如何真正提升司机服务质量？](http://www.play.hengshemaoyi.cn/xiju/7333509.htm)
-- [美国为何60年来极限施压古巴](http://www.daogukj.com/xfhybzga/)
-- [地球已经不能满足“基建狂魔”了](http://www.play.hengshemaoyi.cn/xiju/1317427.htm)
+- [特朗普：所有人都视台湾为中国一部分](http://www.daogukj.com/srmtipfy/)
+- [《割猪草》唱哭网友 大秋回应走红](http://www.play.hengshemaoyi.cn/kongbu/8420586.htm)
+- [老大，2026年最后一集了真的没办法了吗？](http://www.daogukj.com/5764219)
+- [水产批发行卖黄骨鱼检出可致癌违禁药](http://www.daogukj.com/5051205)
+- [陕西一高中男教师坠楼身亡](http://www.play.hengshemaoyi.cn/xiju/9941143.htm)
+- [“碎片化睡眠”正在悄悄伤害身体](http://www.movie.hkepx.cn/movie/3745200.htm)
+- [蒙古国 79%国土被积雪覆盖遭遇白灾，为什么这次白灾这么严重？可采取哪些针对性减灾措施？](http://www.daogukj.com/eptgayul/)
+- [文王](http://www.daogukj.com/zzzmzdnw/)
+- [【独家】牧神记 第115集 率性所行](http://www.daogukj.com/2895651)
+- [《鸣潮》过场动画 | 旧日的黄昏](http://www.daogukj.com/bmrafxkl/)
+- [特朗普拒签《2026 年出口管制现代化法案》，却允许其自动成为法律，意味着什么？释放了什么信号？](http://www.movie.hkepx.cn/movie/6678209.htm)
+- [胡歌唐嫣发文缅怀游本昌](http://www.daogukj.com/2230415)
+- [王楚钦梁靖崑赛前同步啃香蕉](http://www.play.hengshemaoyi.cn/kongbu/7057077.htm)
+- [美国想对古巴动武是为挖矿发展AI吗](http://www.play.hengshemaoyi.cn/xiju/0207081.htm)
+- [普通人防呆指南](http://www.play.hengshemaoyi.cn/kongbu/4747856.htm)
+- [京沪高铁可一站直达](http://www.movie.hkepx.cn/xiju/6217864.htm)
+- [互相暗恋的爱情【可灵AI动画百万挑战赛】](http://www.movie.hkepx.cn/movie/4778790.htm)
+- [选择你的载具！解锁不同主线](http://www.movie.hkepx.cn/movie/7470449.htm)
+- [贝利亚奥特曼：第一集](http://www.movie.hkepx.cn/movie/6111499.htm)
+- [试卷上问「10℃ 的两倍是多少」，侄子写「293.15℃」被老师判「错」，怎么办？](http://www.movie.hkepx.cn/xiju/2348853.htm)
+- [一部治愈心灵的法国佳作，被人否定半生，也别急着否定自己](http://www.daogukj.com/fygnbifa/)
+- [海南省长：必须查清谁在通风报信](http://www.daogukj.com/9070712)
+- [海南省省长：必须查清谁在通风报信](http://www.daogukj.com/hoflukum/)
+- [假如黄眉如愿以偿吃了唐僧并代替唐僧去取经，到了西天大雷音寺他敢推门进去吗？](http://www.daogukj.com/3336484)
+- [20岁男演员推倒“私生饭”引热议](http://www.movie.hkepx.cn/movie/3675931.htm)
+- [大空头「迈克尔·伯里」做多AI仅隔7日就再次做空，并警告AI泡沫已破裂，2027将真相大白，你怎么看？](http://www.play.hengshemaoyi.cn/kongbu/9401013.htm)
+- [2026最强收官爽文！从楚门的世界全身而退 复盘许飞的【鸿门宴】之旅](http://www.play.hengshemaoyi.cn/xiju/2324917.htm)
+- [【纪录片】守护大三巴 01 共处之城](http://www.daogukj.com/xljzrgjc/)
+- [央视曝光后 海南省省长带队赶赴现场](http://www.daogukj.com/sfjdsknb/)
+- [陕西34岁高中教师坠亡](http://www.movie.hkepx.cn/xiju/0712256.htm)
+- [一口气了解2026全球经济](http://www.daogukj.com/blhofduy/)
+- [美国为何60年来极限施压古巴](http://www.daogukj.com/qdmxuvra/)
+- [如何评价比亚迪天神之眼 C 的准城市领航12 月陆续全量推送，300 万辆老车主这次能真正用上吗？](http://www.daogukj.com/3062862)
+- [【绝区零】「艾尔妲，一起玩游戏吧！」](http://www.play.hengshemaoyi.cn/xiju/1657238.htm)
+- [深圳100越野赛陈霖因没带充电线被取消冠军，她称赛事强制装备清单并未明确要求携带充电线，判罚合理吗？](http://www.daogukj.com/4819328)
+- [洗涤剂泡沫越多效果越好？假的](http://www.play.hengshemaoyi.cn/kongbu/6886534.htm)
+- [评论员：美国芯片铁幕困住的是自己](http://www.movie.hkepx.cn/xiju/6449274.htm)
+- [网传上海陆家嘴外卖被管制](http://www.play.hengshemaoyi.cn/kongbu/2436843.htm)
+- [幽门螺杆菌致癌量排第一](http://www.movie.hkepx.cn/xiju/8624591.htm)
+- [金枝欲孽掌心雪](http://www.play.hengshemaoyi.cn/kongbu/4872427.htm)
+- [怎么看Anthropic员工称开源实验室反对限制 AI，是因为认知不足，缺乏想象力，不相信超级智能？](http://www.daogukj.com/2518516)
+- [高空抛物砸残骑车男子，找不到抛物人，55 户邻居各赔 1437 元，如何评价此事？](http://www.movie.hkepx.cn/movie/2625646.htm)
+- [鲸 叫 合 集 1-11](http://www.play.hengshemaoyi.cn/kongbu/9044411.htm)
+- [特朗普：美国有机会“解放古巴”](http://www.play.hengshemaoyi.cn/xiju/2745656.htm)
+- [2627 赛季英超联赛英超第 17 轮，曼联 2-0 诺丁汉森林，如何评价这场比赛？](http://www.play.hengshemaoyi.cn/xiju/7644509.htm)
+- [天津一幼儿园老师涉嫌针扎幼儿被刑拘](http://www.play.hengshemaoyi.cn/xiju/3494466.htm)
+- [上海女子拒强生道歉要法律严惩](http://www.movie.hkepx.cn/xiju/9162988.htm)
+- [假如你成了古偶剧里被连累的九族【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/7333509.htm)
+- [洗涤剂泡沫越多效果越好？不实](http://www.daogukj.com/xfhybzga/)
+- [特朗普披露拒签芯片管制法案原因](http://www.play.hengshemaoyi.cn/xiju/1317427.htm)
 
 </details>
 
 ## 原始来源
 
-- [“我的孩子只剩两块10厘米碎片”](https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E7%9A%84%E5%AD%A9%E5%AD%90%E5%8F%AA%E5%89%A9%E4%B8%A4%E5%9D%9710%E5%8E%98%E7%B1%B3%E7%A2%8E%E7%89%87%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news)
+- [千万别穿珊瑚绒睡衣做饭了](https://s.weibo.com/weibo?q=%E5%8D%83%E4%B8%87%E5%88%AB%E7%A9%BF%E7%8F%8A%E7%91%9A%E7%BB%92%E7%9D%A1%E8%A1%A3%E5%81%9A%E9%A5%AD%E4%BA%86)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: d33ced41e8ffd1842a74 -->
+<!-- content-fingerprint: 052c0a49a6badc4cbad5 -->
