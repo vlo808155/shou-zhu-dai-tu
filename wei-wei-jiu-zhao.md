@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 特朗普拒签《2026 年出口管制现代化法案》，却允许其自动成为法律，意味着什么？释放了什么信号？
+# 第三代回合《代号：齐天》首曝PV｜三界风起，人人皆可齐天
 
-> 来源：知乎热榜 · 排名：第 6 位 · 热度：232 万热度 · 分类：问答 · 更新：2026-12-28T11:26:34+08:00
+> 来源：哔哩哔哩热门 · 排名：第 6 位 · 热度：383373 · 分类：日常 · 更新：2026-12-28T20:12:15+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“特朗普拒签《2026 年出口管制现代化法案》，却允许其自动成为法律，意味着什么？释放了什么信号？”位列第 6 位，公开热度指标为 232 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“第三代回合《代号：齐天》首曝PV｜三界风起，人人皆可齐天”位列第 6 位，公开热度指标为 383373，榜单分类为“日常”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月28日，财闻海外资讯援引路透社报道，美国总统唐纳德·特朗普当地时间周日发帖称，他将允许2026年《出口管制现代化法案》在没有他签署的情况下成为法律，称该法案没有必要，并且对美中关系有害。 “我不会签署2026年出口管制现代化法案，因为它没有必要，而且会严重损害我们与中国的关系，”特朗普在Truth Social上写道。 此前，特朗普曾表示他将签署该法案，该法案旨在加强美国对先进芯片和芯片制造设备的出口管制。特朗普拒签芯片管制法案，却允许其自动成为法律
+来源公开摘要显示：第三代回合RPG《代号：齐天》现已开启全平台预约，首测「西行测试」定档1月7日
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `日常`
 
 ## 相关热点
 
-- [普通人防呆指南](wan-bi-gui-zhao.md)
-- [胡歌唐嫣发文缅怀游本昌](fu-jing-qing-zui.md)
-- [中国室友称马斯克大学就想造电动车](mao-sui-zi-jian.md)
-- [比亚迪匈牙利工厂停产，因组装车间缺乏供暖，从巴西工厂事件到匈牙利工厂停产，如何看待比亚迪出海之路？](san-gu-mao-lu.md)
+- [每天一把“长寿果” 心血管也受益](wan-bi-gui-zhao.md)
+- [美顺与长生](fu-jing-qing-zui.md)
+- [古巴首都哈瓦那上空冒出滚滚白烟](mao-sui-zi-jian.md)
+- [如果每天给你60000块，代价是一辈子要去学校上学，你愿意吗？](san-gu-mao-lu.md)
 
 ## 站内推荐
 
-- [深圳100越野赛陈霖因没带充电线被取消冠军，她称赛事强制装备清单并未明确要求携带充电线，判罚合理吗？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
-- [一口气了解2026全球经济](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
-- [男童疑在幼儿园遭针扎 警方刑事立案](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
-- [“羊了个羊”成被执行人](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
-- [文王](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
+- [高市早苗这下玩大了](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
+- [贝利亚奥特曼：第一集](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
+- [字节86名员工被辞退](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
+- [青稚成立新公司](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
+- [吃花生有啥好处](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [蒋梦婕自曝25岁掏光积蓄解约](http://www.play.hengshemaoyi.cn/xiju/4420977.htm)
-- [互相暗恋的爱情【可灵AI动画百万挑战赛】](http://www.play.hengshemaoyi.cn/kongbu/6290781.htm)
-- [中国室友称马斯克大学就想造电动车](http://www.play.hengshemaoyi.cn/xiju/1162679.htm)
-- [海南省省长要求查清谁在通风报信](http://www.play.hengshemaoyi.cn/xiju/9289380.htm)
-- [华山负债80亿门票钱不归自己](http://www.play.hengshemaoyi.cn/xiju/6272185.htm)
-- [2026一路向前一路收获](http://www.daogukj.com/pjwrhddu/)
-- [特朗普披露拒签芯片管制法案原因](http://www.movie.hkepx.cn/movie/5053706.htm)
-- [特朗普：所有人都视台湾为中国一部分](http://www.movie.hkepx.cn/xiju/7285942.htm)
-- [大空头「迈克尔·伯里」做多AI仅隔7日就再次做空，并警告AI泡沫已破裂，2027将真相大白，你怎么看？](http://www.movie.hkepx.cn/xiju/7103473.htm)
-- [送的4个小弟，开局就被我整死了2个【剑与王国】](http://www.daogukj.com/4576080)
-- [怎么看《Science》发现，患者在反复反驳后，AI 在 83% 的对话中放弃正确医疗建议？](http://www.play.hengshemaoyi.cn/xiju/8196743.htm)
-- [走到哪吃到哪，今天来尝尝价值六七万的蓝鳍金枪鱼，口感怎么样～](http://www.daogukj.com/1630471)
-- [海南省省长：必须查清谁在通风报信](http://www.movie.hkepx.cn/xiju/0613701.htm)
-- [【独家】牧神记 第115集 率性所行](http://www.daogukj.com/7876238)
-- [特朗普：美国有机会“解放古巴”](http://www.daogukj.com/scqpktqq/)
-- [“碎片化睡眠”正在悄悄伤害身体](http://www.movie.hkepx.cn/movie/1554482.htm)
-- [水产批发行卖黄骨鱼检出可致癌违禁药](http://www.play.hengshemaoyi.cn/xiju/0772044.htm)
-- [山姆网红加热马甲热销 专家提示](http://www.movie.hkepx.cn/movie/3835091.htm)
-- [怎么看Anthropic员工称开源实验室反对限制 AI，是因为认知不足，缺乏想象力，不相信超级智能？](http://www.movie.hkepx.cn/movie/1956900.htm)
-- [比亚迪匈牙利工厂停产，因组装车间缺乏供暖，从巴西工厂事件到匈牙利工厂停产，如何看待比亚迪出海之路？](http://www.play.hengshemaoyi.cn/kongbu/9186735.htm)
-- [《割猪草》唱哭网友 大秋回应走红](http://www.movie.hkepx.cn/movie/2541991.htm)
-- [海南省长：必须查清谁在通风报信](http://www.movie.hkepx.cn/movie/5129374.htm)
-- [贝利亚奥特曼：第一集](http://www.play.hengshemaoyi.cn/kongbu/1343141.htm)
-- [“羊了个羊”成被执行人](http://www.daogukj.com/ewserevh/)
-- [古巴国家主席：不寻求但也不怕战争](http://www.movie.hkepx.cn/movie/2272129.htm)
-- [演员杨采钰和丈夫张弘正](http://www.daogukj.com/9822826)
-- [东风日产NX7把冬季出行变舒适区](http://www.daogukj.com/dscmsufj/)
-- [“我的孩子只剩两块10厘米碎片”](http://www.play.hengshemaoyi.cn/kongbu/5951111.htm)
-- [日本网民反思：中国GDP约为日本5倍](http://www.daogukj.com/tnivesrf/)
-- [美前防长：对古巴动武或成全面战争](http://www.play.hengshemaoyi.cn/xiju/4490303.htm)
-- [【绝区零】「艾尔妲，一起玩游戏吧！」](http://www.daogukj.com/1235102)
-- [水果店6个苹果2178元？店方：有玫瑰味](http://www.daogukj.com/rpvaskok/)
-- [胡歌唐嫣发文缅怀游本昌](http://www.daogukj.com/3380276)
-- [上海警方通报 CP33 漫展伤人事件，一未成年因索要周边未果持刀砍摊主，涉事人将面临哪些处罚？](http://www.daogukj.com/delpozze/)
-- [央视曝光后 海南省省长带队赶赴现场](http://www.movie.hkepx.cn/movie/3925230.htm)
-- [萨伊契奇当选塞尔维亚总统](http://www.play.hengshemaoyi.cn/kongbu/7751069.htm)
-- [网传上海陆家嘴外卖被管制](http://www.play.hengshemaoyi.cn/kongbu/6834788.htm)
-- [文王](http://www.movie.hkepx.cn/xiju/6554047.htm)
-- [蒙古国 79%国土被积雪覆盖遭遇白灾，为什么这次白灾这么严重？可采取哪些针对性减灾措施？](http://www.daogukj.com/7914276)
-- [选手冠军成绩被取消 组委会凌晨回应](http://www.movie.hkepx.cn/movie/9563353.htm)
-- [男子为讨吉利在新房放烟花女儿气炸](http://www.movie.hkepx.cn/movie/6888942.htm)
-- [京沪高铁可一站直达](http://www.play.hengshemaoyi.cn/xiju/7362106.htm)
-- [普通人防呆指南](http://www.play.hengshemaoyi.cn/xiju/5372734.htm)
-- [一片雪花撬动万亿产业](http://www.play.hengshemaoyi.cn/kongbu/8641789.htm)
-- [老大，2026年最后一集了真的没办法了吗？](http://www.play.hengshemaoyi.cn/xiju/8026453.htm)
-- [有冬瓜、南瓜和西瓜，那么“北瓜”这个名字为什么没有流传开来？](http://www.daogukj.com/lpbahrjj/)
-- [冬季户外运动释放文旅消费新活力](http://www.play.hengshemaoyi.cn/kongbu/0335371.htm)
-- [千万别穿珊瑚绒睡衣做饭了](http://www.daogukj.com/iomkliqb/)
-- [时代峰峻发严正声明](http://www.daogukj.com/9403181)
-- [许飞 退群](http://www.movie.hkepx.cn/xiju/8965411.htm)
+- [灭霸，你无法回去，也没人会再叫你扎啤](http://www.play.hengshemaoyi.cn/xiju/4420977.htm)
+- [如何评价 Deepseek 刘胜与的年终总结《在这广袤的原野上，在这时代的浪涛中》？](http://www.play.hengshemaoyi.cn/kongbu/6290781.htm)
+- [古巴首都哈瓦那上空冒出滚滚白烟](http://www.play.hengshemaoyi.cn/xiju/1162679.htm)
+- [媒体：演员终将回归普通职业](http://www.play.hengshemaoyi.cn/xiju/9289380.htm)
+- [陕西反强拆致死案代理律师发声](http://www.play.hengshemaoyi.cn/xiju/6272185.htm)
+- [个人所得税 App 更名为「个人税费」，为什么改名？](http://www.daogukj.com/pjwrhddu/)
+- [古巴外交部将举行新闻发布会](http://www.movie.hkepx.cn/movie/5053706.htm)
+- [美国打击古巴](http://www.movie.hkepx.cn/xiju/7285942.htm)
+- [「极」将沸腾！极限战场二测实机公开](http://www.movie.hkepx.cn/xiju/7103473.htm)
+- [三问美国对古巴发动军事打击](http://www.daogukj.com/4576080)
+- [10元到1000元！在中国到底能吃什么样自助餐？](http://www.play.hengshemaoyi.cn/xiju/8196743.htm)
+- [古巴首都居民称“整座城市就像墓地”](http://www.daogukj.com/1630471)
+- [44岁AI公司创始人坠楼身亡](http://www.movie.hkepx.cn/xiju/0613701.htm)
+- [「求你们都去吃水煮蛋」登上社交平台热搜，水煮蛋有什么营养价值？水煮蛋最好该怎么吃？什么时候吃？](http://www.daogukj.com/7876238)
+- [宋朝官员被贬岭南，都说岭南瘴气弥漫,现在广东怎么没有瘴气之说了?](http://www.daogukj.com/scqpktqq/)
+- [古巴国家主席：努力避免军事冲突升级](http://www.movie.hkepx.cn/movie/1554482.htm)
+- [如何看待蔡泽凡称「彻底解决KV Cache问题，KV Cache 缩小了 10 倍」？](http://www.play.hengshemaoyi.cn/xiju/0772044.htm)
+- [孙怡带女儿回娘家奔驰大G停门口](http://www.movie.hkepx.cn/movie/3835091.htm)
+- [取代人类后，AI发明了高级AI，普通AI怎么办？](http://www.movie.hkepx.cn/movie/1956900.htm)
+- [如果每天给你60000块，代价是一辈子要去学校上学，你愿意吗？](http://www.play.hengshemaoyi.cn/kongbu/9186735.htm)
+- [浙大成立天文学系 康熙任系主任](http://www.movie.hkepx.cn/movie/2541991.htm)
+- [美国为何要打击古巴？](http://www.movie.hkepx.cn/movie/5129374.htm)
+- [复联5这么拍！影院炸了我都夸它响！](http://www.play.hengshemaoyi.cn/kongbu/1343141.htm)
+- [青稚成立新公司](http://www.daogukj.com/ewserevh/)
+- [如何理解比亚迪表示，当下销售的 L3 级架构车未来也无法通过 OTA 升级至 L3 级？](http://www.movie.hkepx.cn/movie/2272129.htm)
+- [特朗普拒签芯片法案有何意图](http://www.daogukj.com/9822826)
+- [特朗普：所有人都视台湾为中国一部分](http://www.daogukj.com/dscmsufj/)
+- [44岁AI公司创始人黄斌坠楼身亡](http://www.play.hengshemaoyi.cn/kongbu/5951111.htm)
+- [假如黄眉如愿以偿吃了唐僧并代替唐僧去取经，到了西天大雷音寺他敢推门进去吗？](http://www.daogukj.com/tnivesrf/)
+- [怎么看 Claude 内置加密风控模块，连 Win 有没有激活、代理、5 秒内键鼠操作次数都要检查？](http://www.play.hengshemaoyi.cn/xiju/4490303.htm)
+- [对古巴开战 美国不会是赢家](http://www.daogukj.com/1235102)
+- [宋雨琦竟然和关晓彤看起来差不多高](http://www.daogukj.com/rpvaskok/)
+- [美顺与长生](http://www.daogukj.com/3380276)
+- [换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026](http://www.daogukj.com/delpozze/)
+- [女子3个月不交物业费怼哑物业](http://www.movie.hkepx.cn/movie/3925230.htm)
+- [特朗普绕过国会对古巴动武影响几何](http://www.play.hengshemaoyi.cn/kongbu/7751069.htm)
+- [京沪高铁开进4小时 哪些航司受冲击](http://www.play.hengshemaoyi.cn/kongbu/6834788.htm)
+- [吃花生有啥好处](http://www.movie.hkepx.cn/xiju/6554047.htm)
+- [中国高铁第一大省又易主了](http://www.daogukj.com/7914276)
+- [古巴女孩第一次走进满货架的超市](http://www.movie.hkepx.cn/movie/9563353.htm)
+- [中方强烈谴责美对古巴动武](http://www.movie.hkepx.cn/movie/6888942.htm)
+- [如果诸葛亮骂王朗时，王司徒来一句：我就是厚颜无耻之人，咋滴？会如何？](http://www.play.hengshemaoyi.cn/xiju/7362106.htm)
+- [每天一把“长寿果” 心血管也受益](http://www.play.hengshemaoyi.cn/xiju/5372734.htm)
+- [文旅部发布元旦春节假期出游提示](http://www.play.hengshemaoyi.cn/kongbu/8641789.htm)
+- [古巴国家主席谴责美方发动侵略](http://www.play.hengshemaoyi.cn/xiju/8026453.htm)
+- [鲁比奥正与古巴领导人直接会谈](http://www.daogukj.com/lpbahrjj/)
+- [提升全民科学素质实施方案来了](http://www.play.hengshemaoyi.cn/kongbu/0335371.htm)
+- [44岁AI公司创办人黄斌坠楼身亡](http://www.daogukj.com/iomkliqb/)
+- [古巴：将对美国予以军事回应](http://www.daogukj.com/9403181)
+- [哈利波特](http://www.movie.hkepx.cn/xiju/8965411.htm)
 
 </details>
 
 ## 原始来源
 
-- [特朗普拒签《2026 年出口管制现代化法案》，却允许其自动成为法律，意味着什么？释放了什么信号？](https://www.zhihu.com/question/2120784037061194682)
+- [第三代回合《代号：齐天》首曝PV｜三界风起，人人皆可齐天](https://b23.tv/BV1XgSxzNE1H)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 83f9f565c080ad8b136f -->
+<!-- content-fingerprint: 8a621b43283c8684b76b -->
