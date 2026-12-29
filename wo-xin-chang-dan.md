@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 《动物迷惑行为大赏336》
+# “10万元随便花”和“1亿元但只能花一次”，你选哪个？
 
-> 来源：哔哩哔哩热门 · 排名：第 5 位 · 热度：901122 · 分类：动物二创 · 更新：2026-12-29T12:26:40+08:00
+> 来源：知乎热榜 · 排名：第 5 位 · 热度：336 万热度 · 分类：问答 · 更新：2026-12-29T20:57:13+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“《动物迷惑行为大赏336》”位列第 5 位，公开热度指标为 901122，榜单分类为“动物二创”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，““10万元随便花”和“1亿元但只能花一次”，你选哪个？”位列第 5 位，公开热度指标为 336 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：喜欢请来个三连啊 谢谢啦！
+来源公开摘要显示：大家好，我是橘子味的宵魅玫。 以下是我的问题详情： ≈≈≈≈≈≈≈≈≈≈ 你的面前有两个按钮：红色按钮：按下后，你将直接获得10万元。这10万元的到账方式是银行卡余额增加。这笔钱你拿到后，想怎么花都可以。绿色按钮：按下后，你将直接获得1亿元。但这笔钱不是银行卡余额增加，也不是给现金，而是一张“限额支付凭证”。简单说就是，你在购物时，通过这张凭证，可以使得对方账号里增加对应金额的钱，从而视为你付了钱。不过，这张凭证仅能用1次。比如你买了一台冰箱，花了2000元，可即使这样，只要你用了这张凭证，就不能再次使用了。说白了就是，它只能用来抵扣一次1亿元以下的单笔
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `动物二创`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [特朗普这条短信令美国反华分子破防](po-fu-chen-zhou.md)
-- [婆婆指责产后抑郁儿媳抢孙子](bei-shui-yi-zhan.md)
-- [男子厕所剁雪被邻居误以为分尸](zhi-shang-tan-bing.md)
-- [如何评价黄轩、刘浩存主演的电视剧《美顺与长生》？](wei-wei-jiu-zhao.md)
+- [利维坦：一场跨越十四年的深海重逢](po-fu-chen-zhou.md)
+- [热搜年度报告回望2026](bei-shui-yi-zhan.md)
+- [喜人十大名著诞生](zhi-shang-tan-bing.md)
+- [明年新购新能源乘用车最高补1.3万](wei-wei-jiu-zhao.md)
 
 ## 站内推荐
 
-- [华山旅游集团为何负债 80 多亿？为什么华山索道净利率高达 43.4%，景区经营方却深陷债务压力？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
-- [利维坦：一场跨越十四年的深海重逢](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
-- [【苏星河】一个国产软件里，究竟塞了多少功能？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
-- [致 成 为 神 人 的 你](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
-- [油车降多少你才会弃电选油](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
+- [央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎样的变化？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
+- [校园跑前五名被人工智能学院包揽，有人「日行 5000 公里」，校方称已按作弊处理，如何看待这波操作？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
+- [爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
+- [童年国漫大乱斗【年度动画巡礼】](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
+- [完全是郑合惠子人格和综艺魅力大爆发](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [【剧情】良医 第六季（2022）01【弗莱迪·海默 / 菲奥娜·嘉伯曼】](http://www.daogukj.com/epcjcrex/)
-- [古巴军事设施遭美打击前后卫星照曝光](http://www.movie.hkepx.cn/xiju/7554306.htm)
-- [古巴否认与美国进行任何谈判，宣布与美方断交，本场记者会还有哪些信息值得关注？](http://www.daogukj.com/7098171)
-- [央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎样的变化？](http://www.play.hengshemaoyi.cn/kongbu/4641357.htm)
-- [《██████：████》——哀莫西什](http://www.daogukj.com/5595330)
-- [多地宣布结婚发钱了](http://www.movie.hkepx.cn/xiju/4881611.htm)
-- [古巴国家主席：美企图消灭古巴人民](http://www.daogukj.com/2794428)
-- [日本一女议员穿内衣拍照引争议](http://www.movie.hkepx.cn/movie/0220033.htm)
-- [槟榔区域禁售！大果TV末日将至，没吃的赶紧戒！【神奇组织22】](http://www.daogukj.com/3787812)
-- [特朗普短信令美国反华分子集体破防](http://www.movie.hkepx.cn/movie/2410306.htm)
-- [北京明后天或重启全天冰冻模式](http://www.movie.hkepx.cn/movie/4961738.htm)
-- [王毅：反对美国任意对古巴使用武力](http://www.movie.hkepx.cn/xiju/4077836.htm)
-- [如何评价德国数字化和国家现代化部长称，AI冲击下年轻人可从事手工业？](http://www.play.hengshemaoyi.cn/xiju/0150486.htm)
-- [油车降多少你才会弃电选油](http://www.daogukj.com/rrqdxtcv/)
-- [国力上升期的中国，为什么反而更“不用”武力？](http://www.daogukj.com/5407672)
-- [美国为何要打击古巴？](http://www.daogukj.com/9043091)
-- [我把千问大小姐做到了MC里](http://www.daogukj.com/9116005)
-- [高鑫家庭条件真的尔豪本豪](http://www.play.hengshemaoyi.cn/kongbu/0900890.htm)
-- [万科寻求境内债整体展期，这家曾经的地产龙头债务困局走到了哪一步？](http://www.daogukj.com/eqgomafp/)
-- [中方强烈谴责美对古巴动武](http://www.daogukj.com/7605991)
-- [普京向芬兰总统致歉](http://www.play.hengshemaoyi.cn/kongbu/3874413.htm)
-- [AI再这么发展过2天就到2027了](http://www.movie.hkepx.cn/movie/4360714.htm)
-- [张馨予自曝患松子口综合症](http://www.daogukj.com/4727961)
-- [宁波地铁发生爆炸？官方辟谣](http://www.play.hengshemaoyi.cn/xiju/8316797.htm)
-- [年销17亿 李斌妻子盯上中产衣柜](http://www.movie.hkepx.cn/xiju/3457747.htm)
-- [给你无限枚游戏币，你能把这台推币机推空吗？【B站AI创造公开赛】](http://www.movie.hkepx.cn/movie/9116389.htm)
-- [美国打击古巴的理由站得住吗](http://www.play.hengshemaoyi.cn/xiju/0605267.htm)
-- [7 岁姐姐推倒 2 岁妹妹，致其缝了四针，妈妈崩溃称「已是第二次」，这种情况应该怎么教育引导孩子？](http://www.movie.hkepx.cn/movie/6275425.htm)
-- [守牢安全底线 激发市场活力](http://www.daogukj.com/6962158)
-- [人民日报评某些演员不对词不走戏](http://www.movie.hkepx.cn/movie/3536173.htm)
-- [张云龙张婧仪新剧开机](http://www.daogukj.com/5602314)
-- [老公没和我商量就给他爸买个新手机，还跟他爸说是我让买的，让我博个好名声，我该怎么看待和处理这件事？](http://www.daogukj.com/rhzksqyv/)
-- [易梦玲胖到86斤了](http://www.daogukj.com/ciddvmwp/)
-- [历史上有哪些刚刚发明出来，就被取代或淘汰的东西？](http://www.movie.hkepx.cn/xiju/5158718.htm)
-- [小球以任意角度抛出，均会垂直碰到下方容器，容器的形状应该是什么样?](http://www.movie.hkepx.cn/xiju/4192777.htm)
-- [人民日报：年轻干部不能搞自我设计](http://www.movie.hkepx.cn/xiju/6976677.htm)
-- [演员袁某某偷税致新剧无法上映](http://www.play.hengshemaoyi.cn/xiju/0342188.htm)
-- [2027年元旦将冷冷冷冷开场](http://www.play.hengshemaoyi.cn/xiju/7995473.htm)
-- [张雪峰女儿开文具公司](http://www.play.hengshemaoyi.cn/xiju/7670234.htm)
-- [美军今年已对至少8国动武](http://www.daogukj.com/3262256)
-- [商家称电蚯蚓半小时赚千元](http://www.daogukj.com/2924239)
+- [我把千问大小姐做到了MC里](http://www.daogukj.com/epcjcrex/)
+- [美国对古巴动手后 最尴尬的人出现了](http://www.movie.hkepx.cn/xiju/7554306.htm)
+- [如何评价黄轩、刘浩存主演的电视剧《美顺与长生》？](http://www.daogukj.com/7098171)
+- [美国为什么要这个时间打击古巴？能从古巴获得什么收益？](http://www.play.hengshemaoyi.cn/kongbu/4641357.htm)
+- [《蓝色星原：旅谣》｜冬季特别 PV](http://www.daogukj.com/5595330)
+- [黑客开始偷个人银行账户的钱了](http://www.movie.hkepx.cn/xiju/4881611.htm)
+- [7 岁姐姐推倒 2 岁妹妹，致其缝了四针，妈妈崩溃称「已是第二次」，这种情况应该怎么教育引导孩子？](http://www.daogukj.com/2794428)
+- [韩国空难再现1711块疑似人体遗骸碎片](http://www.movie.hkepx.cn/movie/0220033.htm)
+- [我是王八](http://www.daogukj.com/3787812)
+- [宁波地铁发生爆炸系谣言](http://www.movie.hkepx.cn/movie/2410306.htm)
+- [美军对古巴的军事打击战果如何](http://www.movie.hkepx.cn/movie/4961738.htm)
+- [美国打古巴的代价是什么](http://www.movie.hkepx.cn/xiju/4077836.htm)
+- [如何看待全球大模型周调用量TOP5中国占四席且DeepSeek过半，说明国产模型已经赢在使用量了吗？](http://www.play.hengshemaoyi.cn/xiju/0150486.htm)
+- [完全是郑合惠子人格和综艺魅力大爆发](http://www.daogukj.com/rrqdxtcv/)
+- [普京承认俄制导弹因技术故障偏离航线、进入芬兰领空，可能引发哪些安全风险？相关国家应承担怎样的责任？](http://www.daogukj.com/5407672)
+- [《万家一巷》第四回 ｜就送到门口](http://www.daogukj.com/9043091)
+- [Молчание](http://www.daogukj.com/9116005)
+- [国补](http://www.play.hengshemaoyi.cn/kongbu/0900890.htm)
+- [为何说民主党不会因古巴弹劾特朗普](http://www.daogukj.com/eqgomafp/)
+- [狂犬病发病抬头 暴露分级新增Ⅳ级](http://www.daogukj.com/7605991)
+- [国务院国资委：将加大回购增持力度](http://www.play.hengshemaoyi.cn/kongbu/3874413.htm)
+- [周杰伦《摇滚圣徒》](http://www.movie.hkepx.cn/movie/4360714.htm)
+- [2027国补汽车补贴细则](http://www.daogukj.com/4727961)
+- [辟谣宣传“笃学求实”点亮学子慧眼](http://www.play.hengshemaoyi.cn/xiju/8316797.htm)
+- [2027年国补为啥没有了手机家电](http://www.movie.hkepx.cn/xiju/3457747.htm)
+- [一个人去沈阳搓澡，再战洗浴文化～](http://www.movie.hkepx.cn/movie/9116389.htm)
+- [京东：尽最大努力保住员工岗位](http://www.play.hengshemaoyi.cn/xiju/0605267.htm)
+- [美国国防部将长鑫存储移出「中国军方企业」名单，美国为何调整认定？对长鑫存储有何影响？](http://www.movie.hkepx.cn/movie/6275425.htm)
+- [读懂中国外贸的两个超级角色](http://www.daogukj.com/6962158)
+- [鸿茅药酒事件当事人谭秦东去世，因精神压力患上 PTSD，长期精神创伤是如何一步步摧毁身体的？](http://www.movie.hkepx.cn/movie/3536173.htm)
+- [一次换证发现“世界上另一个自己”](http://www.daogukj.com/5602314)
+- [人民日报评李乃文批一些演员不如AI](http://www.daogukj.com/rhzksqyv/)
+- [特朗普把台湾放进括号里](http://www.daogukj.com/ciddvmwp/)
+- [怎么看待 AI 公司创始人黄斌香港酒店坠楼身亡，生前疑投资亏损 1 亿港元?](http://www.movie.hkepx.cn/xiju/5158718.htm)
+- [最火网红要IPO了](http://www.movie.hkepx.cn/xiju/4192777.htm)
+- [张馨予自曝患松子口综合症](http://www.movie.hkepx.cn/xiju/6976677.htm)
+- [全球多国银行连环失守](http://www.play.hengshemaoyi.cn/xiju/0342188.htm)
+- [中方：美方应立即停止对古巴军事行动](http://www.play.hengshemaoyi.cn/xiju/7995473.htm)
+- [谭秦东医生最后一条朋友圈](http://www.play.hengshemaoyi.cn/xiju/7670234.htm)
+- [抗癌核药关键原料镭226被成功提炼](http://www.daogukj.com/3262256)
+- [2027春晚分会场发布](http://www.daogukj.com/2924239)
 - [《医闹失败》](http://www.play.hengshemaoyi.cn/kongbu/1622084.htm)
-- [婆婆指责产后抑郁儿媳抢孙子](http://www.play.hengshemaoyi.cn/xiju/9975219.htm)
-- [华山旅游集团为何负债 80 多亿？为什么华山索道净利率高达 43.4%，景区经营方却深陷债务压力？](http://www.daogukj.com/cszxbbqq/)
-- [严重或引发胃癌 这些习惯赶快改](http://www.movie.hkepx.cn/movie/9183199.htm)
-- [如何看待海口马拉松鸣枪开跑后，智界 RX 计时车突发故障停在赛道中央，导致选手绕行？](http://www.daogukj.com/zmttmgkb/)
-- [Молчание](http://www.movie.hkepx.cn/xiju/7610500.htm)
-- [PEL运动会](http://www.movie.hkepx.cn/xiju/6364739.htm)
-- [人民日报评李乃文批一些演员不如AI](http://www.daogukj.com/5178801)
-- [为什么在武侠游戏里，刀法、剑法是单独的分类，而枪和棍往往属于同一类呢？](http://www.play.hengshemaoyi.cn/xiju/7159379.htm)
+- [热搜年度报告回望2026](http://www.play.hengshemaoyi.cn/xiju/9975219.htm)
+- [央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎样的变化？](http://www.daogukj.com/cszxbbqq/)
+- [【苏星河】一个国产软件里，究竟塞了多少功能？](http://www.movie.hkepx.cn/movie/9183199.htm)
+- [网传「南大碎尸案」疑告破，91岁男子被捕，警方称以官方通报为准，有哪些已证实信息？这类悬案侦破难在哪？](http://www.daogukj.com/zmttmgkb/)
+- [《原神》安娜丝塔夏 动画MV -「雪落」](http://www.movie.hkepx.cn/xiju/7610500.htm)
+- [肖战直播](http://www.movie.hkepx.cn/xiju/6364739.htm)
+- [被韩国人疯抢的中国主食 贵过车厘子](http://www.daogukj.com/5178801)
+- [老公没和我商量就给他爸买个新手机，还跟他爸说是我让买的，让我博个好名声，我该怎么看待和处理这件事？](http://www.play.hengshemaoyi.cn/xiju/7159379.htm)
 
 </details>
 
 ## 原始来源
 
-- [《动物迷惑行为大赏336》](https://b23.tv/BV1E62EzDE83)
+- [“10万元随便花”和“1亿元但只能花一次”，你选哪个？](https://www.zhihu.com/question/2119545611817112444)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: fb95318e9d3b09eb2a72 -->
+<!-- content-fingerprint: 546e146cadd66742ac82 -->
