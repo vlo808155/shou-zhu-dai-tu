@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 中公教育四连跌停，公司提示退市风险，何以至此？
+# 网友称妈妈在中日友好医院就诊后被大数据筛查出胰腺疾病风险，为什么 AI 能从胸部 CT 发现胰腺问题？
 
-> 来源：知乎热榜 · 排名：第 6 位 · 热度：252 万热度 · 分类：问答 · 更新：2026-12-31T00:34:03+08:00
+> 来源：知乎热榜 · 排名：第 6 位 · 热度：105 万热度 · 分类：问答 · 更新：2026-12-31T06:28:01+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“中公教育四连跌停，公司提示退市风险，何以至此？”位列第 6 位，公开热度指标为 252 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“网友称妈妈在中日友好医院就诊后被大数据筛查出胰腺疾病风险，为什么 AI 能从胸部 CT 发现胰腺问题？”位列第 6 位，公开热度指标为 105 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月27日，中公教育披露《中公教育科技股份有限公司股票交易异常波动公告》。公告显示，公司股票于2026年12月23日、12月24日、12月25日连续三个交易日内，收盘价格涨跌幅偏离值累计达到-23.23%，属于《深圳证券交易所交易规则》规定的股票交易异常波动情形。 从全年表现看，截至12月25日收盘，中公教育股价年内累计下跌62.77%（前复权）。公司股价年内盘中最高价出现在2026年1月14日，为3.49元（前复权）；以此计算，截至12月25日收盘，复权后股价较年内高点的回撤幅度为70.77%。12月23日至25日，公司股价连续三个交易日跌停，收盘价
+来源公开摘要显示：近日，一位网友发帖称，妈妈在中日友好医院做了肺部 CT，医生看完肺结节后说没什么问题，几天后却收到短信，建议她到肝胆胰外科进一步检查。 据评论区杨主任介绍，医院近期部署了阿里达摩院的影像 AI，利用患者做胸腹部 CT 的机会进行筛查。 胸部 CT 到底能拍到多少其他器官？如果连胰腺都没有拍全，AI 又是通过哪些蛛丝马迹发现异常的？还有哪些疾病可以这样「顺便」查出来？ 如果不需要患者额外做一次 CT，这种筛查方式是否有可能成为未来医院的常规操作？
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [细品一下最近的评论区，完全绷不住](fu-jing-qing-zui.md)
-- [黄立行被证实彻底退休且无复出计划](mao-sui-zi-jian.md)
-- [小米机器人洗衣叠衣超25分钟](san-gu-mao-lu.md)
-- [中国第三个800公里地铁城市来了](cao-mu-jie-bing.md)
+- [地球其实是蛋糕做的](fu-jing-qing-zui.md)
+- [女子婚前隐瞒双相 丈夫起诉撤销婚姻](mao-sui-zi-jian.md)
+- [蒙淇淇为孙怡发声](san-gu-mao-lu.md)
+- [上个月刚卸任 “老虎”魏晓奎落马](cao-mu-jie-bing.md)
 
 ## 站内推荐
 
-- [2027年手机退出国补，深圳却宣布购买超 6000 元的手机补贴500元，为什么要专给高端手机发补贴？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
+- [打假网红「铁头」敲诈勒索案二审维持原判获刑八年，该判罚的依据是什么？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
 - [港媒报道香港禁止尊界 V800 入境，召回完成后重启审批，具体是什么情况？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
-- [陈立农 三斤石斑鱼](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
-- [专访吴宜泽](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
-- [渐冻症患者参加新药试验后病情改善](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
+- [在这个小镇上，每个人都必须串康神](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
+- [🔔他予回声StarToU |「PH:X」实机舞台](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
+- [女大学生住青旅 老板称陪睡可减房费](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [沉寂319年的富士山或随时喷发](http://www.daogukj.com/3042716)
-- [想要你开心](http://www.movie.hkepx.cn/movie/2061637.htm)
-- [细品一下最近的评论区，完全绷不住](http://www.daogukj.com/whcykmxi/)
-- [美团外卖、淘宝闪购擅自修改商家价格、上架活动被罚200万，平台为何干预商家经营？普通消费者会受何影响？](http://www.daogukj.com/8289578)
-- [李阳街头下跪致敬环卫工人，网友质疑其博流量，为啥这件事会引起争议？这种 「致敬」算不算消费劳动者？](http://www.movie.hkepx.cn/movie/6917669.htm)
-- [如何评价周杰伦12月30日零点发布的新的单曲《摇滚圣徒》？](http://www.daogukj.com/1323195)
+- [Gucci总裁：我们坑了消费者](http://www.daogukj.com/3042716)
+- [鸿茅药酒产品功效表述长期存在争议](http://www.movie.hkepx.cn/movie/2061637.htm)
+- [地球其实是蛋糕做的](http://www.daogukj.com/whcykmxi/)
+- [前经纪人回应金晨人品](http://www.daogukj.com/8289578)
+- [广东男子在漠河零下 36℃室外露营过夜被民警劝阻，嘴硬称自己能负责，极寒户外露营该注意什么？](http://www.movie.hkepx.cn/movie/6917669.htm)
+- [发朋友圈忘记屏蔽房东](http://www.daogukj.com/1323195)
 - [在你首页上躺一会](http://www.play.hengshemaoyi.cn/xiju/3673238.htm)
-- [多人对追梦和浓眉的交易回应](http://www.play.hengshemaoyi.cn/kongbu/8133630.htm)
-- [蒙淇淇为孙怡发声](http://www.movie.hkepx.cn/xiju/7626363.htm)
-- [越来越多攻击者尝试入侵银行系统](http://www.daogukj.com/zbetfxek/)
-- [20岁医学生五台山徒步遇难](http://www.daogukj.com/6022603)
-- [苏醒夸青稚白小纯](http://www.movie.hkepx.cn/xiju/5313504.htm)
-- [伊媒：伊朗科学家遭以色列暗杀](http://www.daogukj.com/xdexhduz/)
-- [重要排名公布：中美英位居世界前三](http://www.play.hengshemaoyi.cn/xiju/9890301.htm)
-- [一组产业数据读懂中国经济韧性](http://www.movie.hkepx.cn/movie/6492359.htm)
+- [爆料人还在锤孙怡](http://www.play.hengshemaoyi.cn/kongbu/8133630.htm)
+- [根本没有这样的超次元姐妹！！【绝区零×星穹铁道】](http://www.movie.hkepx.cn/xiju/7626363.htm)
+- [董子健评论区现状](http://www.daogukj.com/zbetfxek/)
+- [美团外卖、淘宝闪购被罚款200万元](http://www.daogukj.com/6022603)
+- [美顺与长生作者没等到开播](http://www.movie.hkepx.cn/xiju/5313504.htm)
+- [央视跨年晚会阵容公布](http://www.daogukj.com/xdexhduz/)
+- [临床医学和计算机专业哪个更适合长期职业发展？](http://www.play.hengshemaoyi.cn/xiju/9890301.htm)
+- [2027年这些新规将影响你我](http://www.movie.hkepx.cn/movie/6492359.htm)
 - [央视跨年晚会阵容](http://www.daogukj.com/6000133)
-- [超强厄尔尼诺已进入峰值状态](http://www.daogukj.com/ajsfeojq/)
-- [不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚](http://www.movie.hkepx.cn/xiju/4278075.htm)
-- [大疆前员工跳槽拓竹引发竞业纠纷，拓竹称承担违约金，这笔账双方是怎么算的？新东家替员工付违约金常见吗？](http://www.movie.hkepx.cn/movie/5534562.htm)
-- [婚前隐瞒患双相情感障碍 婚姻被撤销](http://www.daogukj.com/6871213)
-- [陈立农 三斤石斑鱼](http://www.play.hengshemaoyi.cn/xiju/0505899.htm)
-- [舌尖上的中庭【绯铃角魔篇】【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/0596643.htm)
+- [特朗普称其与普京通话 讨论俄乌战事](http://www.daogukj.com/ajsfeojq/)
+- [怎么看 Anthropic 刚道歉下架数据收集，Claude 又被曝藏有两套设备指纹采集系统？](http://www.movie.hkepx.cn/xiju/4278075.htm)
+- [GTA6发售后当地汽车盗窃报警降33%，同期抢劫降一半，游戏真能压住现实犯罪吗？](http://www.movie.hkepx.cn/movie/5534562.htm)
+- [日本85岁独居老太一天只吃一顿饭](http://www.daogukj.com/6871213)
+- [在这个小镇上，每个人都必须串康神](http://www.play.hengshemaoyi.cn/xiju/0505899.htm)
+- [北京国资出手增持京东方](http://www.play.hengshemaoyi.cn/xiju/0596643.htm)
 - [2026 看中国创新滚烫时刻](http://www.movie.hkepx.cn/xiju/4051583.htm)
-- [在这个小镇上，每个人都必须串康神](http://www.daogukj.com/4848168)
-- [地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长](http://www.play.hengshemaoyi.cn/xiju/3889513.htm)
-- [Gucci总裁：我们坑了消费者](http://www.movie.hkepx.cn/movie/2894342.htm)
-- [如何看待演员孙怡回应与吴宜泽恋情，称「我承认对他有过好感，当小三我不认」？](http://www.play.hengshemaoyi.cn/kongbu/8262316.htm)
-- [女子公筷吃散装区面食超市整盆销毁](http://www.play.hengshemaoyi.cn/kongbu/9550345.htm)
-- [香港金管局：攻击者尝试直接入侵银行](http://www.movie.hkepx.cn/xiju/8848024.htm)
-- [美团外卖、淘宝闪购被罚款200万元](http://www.play.hengshemaoyi.cn/kongbu/1424777.htm)
-- [99%AI开发的国产独立游戏《装备大师》发售后卖了5w+份，对此你怎么看？](http://www.movie.hkepx.cn/xiju/3438884.htm)
-- [金价700多专柜1000多的原因](http://www.daogukj.com/ieqapfew/)
-- [🔔他予回声StarToU |「PH:X」实机舞台](http://www.daogukj.com/8044050)
-- [【奥德赛】马特·达蒙又要回家了](http://www.play.hengshemaoyi.cn/xiju/1977775.htm)
-- [三星堆时间管理中](http://www.movie.hkepx.cn/xiju/0303756.htm)
-- [网上下的盗版复仇者联盟4](http://www.daogukj.com/8598756)
-- [英国对美动武公开说不](http://www.movie.hkepx.cn/movie/4526722.htm)
-- [特朗普抱怨自己做什么都得不到认可](http://www.play.hengshemaoyi.cn/kongbu/0885155.htm)
-- [社保参保缴费的5个误区](http://www.daogukj.com/0218050)
-- [新年戏曲晚会在京举行](http://www.play.hengshemaoyi.cn/xiju/7069676.htm)
-- [【剧情】终极三国（2009）01【陈德修 / 胡宇威】](http://www.daogukj.com/3371192)
-- [吴宜泽回应和孙怡恋情](http://www.play.hengshemaoyi.cn/kongbu/1768949.htm)
+- [《绝区零》世界观PV | 旧都重建计划](http://www.daogukj.com/4848168)
+- [羊村第六季（1）](http://www.play.hengshemaoyi.cn/xiju/3889513.htm)
+- [梅艳芳骨灰尚未找回 挚友最新发文](http://www.movie.hkepx.cn/movie/2894342.htm)
+- [新人在海底捞花2.2万办40桌婚宴](http://www.play.hengshemaoyi.cn/kongbu/8262316.htm)
+- [科技巨头承认破坏性扫描纸质书训练AI](http://www.play.hengshemaoyi.cn/kongbu/9550345.htm)
+- [00后大学生转行养老护理](http://www.movie.hkepx.cn/xiju/8848024.htm)
+- [美团外卖、淘宝闪购擅自修改商家价格、上架活动被罚200万，平台为何干预商家经营？普通消费者会受何影响？](http://www.play.hengshemaoyi.cn/kongbu/1424777.htm)
+- [金价700多专柜1000多的原因](http://www.movie.hkepx.cn/xiju/3438884.htm)
+- [【战双帕弥什】七周年纪念动画 | 群星的归宿 Your Voice](http://www.daogukj.com/ieqapfew/)
+- [网上下的盗版复仇者联盟4](http://www.daogukj.com/8044050)
+- [老版《西游记》好在哪里？为什么现在技术进步了反而拍不出经典来了？](http://www.play.hengshemaoyi.cn/xiju/1977775.htm)
+- [【剧情】终极三国（2009）01【陈德修 / 胡宇威】](http://www.movie.hkepx.cn/xiju/0303756.htm)
+- [2026 年 1-11 月中国汽车出口 1092 万辆增 49%，后续增长空间有多大？](http://www.daogukj.com/8598756)
+- [小米机器人洗衣叠衣超25分钟](http://www.movie.hkepx.cn/movie/4526722.htm)
+- [美国打古巴为什么日元先崩了](http://www.play.hengshemaoyi.cn/kongbu/0885155.htm)
+- [📞当我跟我妈打电话，室友在旁边疯狂捣乱📞](http://www.daogukj.com/0218050)
+- [什么是feel](http://www.play.hengshemaoyi.cn/xiju/7069676.htm)
+- [英国对美动武公开说不](http://www.daogukj.com/3371192)
+- [地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长](http://www.play.hengshemaoyi.cn/kongbu/1768949.htm)
 - [港媒报道香港禁止尊界 V800 入境，召回完成后重启审批，具体是什么情况？](http://www.play.hengshemaoyi.cn/xiju/1558732.htm)
-- [福建省纪委原书记魏晓奎被查](http://www.play.hengshemaoyi.cn/xiju/4485443.htm)
-- [科技巨头承认破坏性扫描纸质书训练AI](http://www.movie.hkepx.cn/movie/1298994.htm)
-- [现金或将重回主流支付手段宝座](http://www.movie.hkepx.cn/movie/6188638.htm)
+- [我的第一个视频](http://www.play.hengshemaoyi.cn/xiju/4485443.htm)
+- [大衣哥朱之文：我始终没把自己当明星](http://www.movie.hkepx.cn/movie/1298994.htm)
+- [越来越多攻击者尝试入侵银行系统](http://www.movie.hkepx.cn/movie/6188638.htm)
 - [元旦高速不免费 将有3个出行高峰](http://www.play.hengshemaoyi.cn/xiju/6581354.htm)
 - [台球厅里以赌球为生的人台球技术有多好？](http://www.daogukj.com/4541580)
-- [黄立行被证实彻底退休且无复出计划](http://www.play.hengshemaoyi.cn/kongbu/5521621.htm)
-- [女子查出肺结节未复查2年后确诊肺癌](http://www.daogukj.com/4450013)
+- [女子婚前隐瞒双相 丈夫起诉撤销婚姻](http://www.play.hengshemaoyi.cn/kongbu/5521621.htm)
+- [人社部明确2027年工资发放要求](http://www.daogukj.com/4450013)
 
 </details>
 
 ## 原始来源
 
-- [中公教育四连跌停，公司提示退市风险，何以至此？](https://www.zhihu.com/question/2121185778281870462)
+- [网友称妈妈在中日友好医院就诊后被大数据筛查出胰腺疾病风险，为什么 AI 能从胸部 CT 发现胰腺问题？](https://www.zhihu.com/question/2121202620434084998)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 71675fd42187edad1c12 -->
+<!-- content-fingerprint: fb11ed03617ec6aa091b -->
