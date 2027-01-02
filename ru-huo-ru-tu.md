@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 异世界万族风情录-第十年·上
+# 替法老疼的人，是怎么做出来的？设计思路分享
 
-> 来源：哔哩哔哩热门 · 排名：第 7 位 · 热度：914829 · 分类：小剧场 · 更新：2027-01-02T04:23:13+08:00
+> 来源：哔哩哔哩热门 · 排名：第 7 位 · 热度：1963843 · 分类：人文历史 · 更新：2027-01-02T09:28:30+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“异世界万族风情录-第十年·上”位列第 7 位，公开热度指标为 914829，榜单分类为“小剧场”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“替法老疼的人，是怎么做出来的？设计思路分享”位列第 7 位，公开热度指标为 1963843，榜单分类为“人文历史”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：如果喜欢这部剧，还请观众姥爷们多多关注、投币，每一枚投币都会成为up更新的动力。 1枚硬币=30积分，只要485积分就可以生成1秒1080p视频。 所有角色图，场景图提示词以及视频生成提示词，都可以加主页催更群获取。 「本期视频由updream制作」 updream传送门：https://www.updream.cn up的updream的邀请码：mE3PVJcePM，填写充值双方均可获得额外积分 图片为本期视频提示词，看不清可以下载原图
+来源公开摘要显示：-
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `小剧场`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `人文历史`
 
 ## 相关热点
 
-- [多个景区宣布对这些游客免费开放](yi-gu-zuo-qi.md)
-- [复仇者联盟5泄露](yi-zi-qian-jin.md)
-- [2027年看病报销有这些新变化](yi-fan-feng-shun.md)
+- [车厘子为啥变难吃了](yi-gu-zuo-qi.md)
+- [睡觉并非越早越好](yi-zi-qian-jin.md)
+- [专家：台湾地区绝无“单独海域主权”](yi-fan-feng-shun.md)
 - [羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？](yi-ming-jing-ren.md)
 
 ## 站内推荐
 
-- [普通人生活存档指南](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
-- [《真正の信息位》](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
-- [咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
-- [中方：深切哀悼 将向秘鲁提供紧急援助](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
-- [“河南最爱发钱老板”资助4800名学生](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
+- [【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
+- [我有一个超能力，按住这本书，我的声音就会变成字](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
+- [舌尖上的中庭【瑟蕾娅眷族章鱼篇】【AI全民制作人】](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
+- [美以对伊朗境内多个目标发动袭击](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
+- [特朗普称再袭伊朗规模史上罕见](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [多个景区宣布对这些游客免费开放](http://www.play.hengshemaoyi.cn/kongbu/5269516.htm)
-- [替奶蛙唐的人【鬼畜星探】](http://www.daogukj.com/pqasrvfj/)
-- [2026年的心愿清单，完成了几个？是否有遗憾，是否有惊喜？](http://www.play.hengshemaoyi.cn/kongbu/6953634.htm)
-- [⚡一个跟头十万八千里⚡](http://www.play.hengshemaoyi.cn/xiju/4182468.htm)
-- [智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？](http://www.daogukj.com/1017431)
-- [这个工作有点难度……](http://www.movie.hkepx.cn/xiju/1919727.htm)
-- [高铁G改T对限高人员有何影响](http://www.play.hengshemaoyi.cn/kongbu/2389385.htm)
-- [漠河-44.2℃云海奇观](http://www.daogukj.com/eczaycvr/)
-- [【炎拳/AI动画】耗时一年！藤本树最为精神病的作品动画化！！【年度动画巡礼】](http://www.daogukj.com/yesbcxgy/)
-- [“不倒翁小姐姐”正式演出 年薪50万](http://www.play.hengshemaoyi.cn/kongbu/2268821.htm)
-- [青岛保时捷女销售连夺4年全国销冠](http://www.daogukj.com/1514619)
-- [129万抗癌针纳入医保后降价超100万](http://www.daogukj.com/7229320)
-- [进价 381 元的羽绒服胖东来仅售 399 元，这种薄利定价模式值得其他零售品牌参考吗？](http://www.daogukj.com/9862646)
-- [替法老疼的人，是怎么做出来的？设计思路分享](http://www.play.hengshemaoyi.cn/xiju/2879856.htm)
-- [沈腾贾玲时隔四年再合体](http://www.movie.hkepx.cn/xiju/0680178.htm)
-- [赵丽颖带儿子去香港迪士尼游玩](http://www.play.hengshemaoyi.cn/xiju/0371775.htm)
+- [车厘子为啥变难吃了](http://www.play.hengshemaoyi.cn/kongbu/5269516.htm)
+- [普通人生活存档指南](http://www.daogukj.com/pqasrvfj/)
+- [怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？](http://www.play.hengshemaoyi.cn/kongbu/6953634.htm)
+- [《请勿折叠》](http://www.play.hengshemaoyi.cn/xiju/4182468.htm)
+- [比亚迪2026年销量突破460万辆，海外销量首次超过180万辆，同比增长76.5%，如何评价这一成绩？](http://www.daogukj.com/1017431)
+- [美以对伊朗军事行动预计持续3至7天](http://www.movie.hkepx.cn/xiju/1919727.htm)
+- [国足终于不是养老院了](http://www.play.hengshemaoyi.cn/kongbu/2389385.htm)
+- [冶金史上，古代中国发明高炉后，为什么在很长时期内只有中国广泛使用，而没有广泛传播到其他文明和地区？](http://www.daogukj.com/eczaycvr/)
+- [“不倒翁小姐姐”正式演出 年薪50万](http://www.daogukj.com/yesbcxgy/)
+- [伊朗军方：已开始反击美以军事袭击](http://www.play.hengshemaoyi.cn/kongbu/2268821.htm)
+- [跨年晚会纯AI零真人](http://www.daogukj.com/1514619)
+- [伊朗称美以袭击招致毁灭性回应](http://www.daogukj.com/7229320)
+- [手机国补退出后，部分机型降价千元，如何看待这一现象?](http://www.daogukj.com/9862646)
+- [千夏与哲的雪天奔现？？？](http://www.play.hengshemaoyi.cn/xiju/2879856.htm)
+- [沈腾贾玲把岳云鹏的发际线泼出黑汤](http://www.movie.hkepx.cn/xiju/0680178.htm)
+- [不倒翁小姐姐50万年薪入职新景区](http://www.play.hengshemaoyi.cn/xiju/0371775.htm)
 - [足迹2026](http://www.play.hengshemaoyi.cn/xiju/1127717.htm)
-- [3.5亿台iPhone或面临威胁](http://www.daogukj.com/xtnnkhps/)
+- [美国对伊朗发动大规模空袭](http://www.daogukj.com/xtnnkhps/)
 - [第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】](http://www.play.hengshemaoyi.cn/kongbu/7644899.htm)
-- [酒店跨年为什么突然这么火](http://www.play.hengshemaoyi.cn/xiju/5097167.htm)
-- [陆毅女儿贝儿晒首场跨年晚会造型](http://www.movie.hkepx.cn/xiju/7245859.htm)
-- [漠河-44.2℃极寒天气现云海奇观](http://www.movie.hkepx.cn/xiju/0748643.htm)
-- [睡觉并非越早越好](http://www.daogukj.com/7402023)
-- [我们看到的星星是几百万年前发出的光吗？](http://www.play.hengshemaoyi.cn/kongbu/5443100.htm)
-- [邓超拄拐现身上海](http://www.daogukj.com/aftpkacm/)
-- [深圳水贝人多到像“菜市场”](http://www.movie.hkepx.cn/movie/2312956.htm)
-- [老师是如何一眼看出学生的作业是在抄答案？](http://www.play.hengshemaoyi.cn/kongbu/4823974.htm)
-- [天蚕土豆后悔卖《斗破苍穹》版权](http://www.daogukj.com/zoxyezyv/)
-- [皮卡晨50万年薪入职新景区](http://www.daogukj.com/2322655)
-- [如何评价张子枫、马嘉祺主演的科幻剧《我们生活在南京》？](http://www.movie.hkepx.cn/movie/3668600.htm)
-- [贺兰山“睡佛”现日照金山](http://www.daogukj.com/6111077)
-- [咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】](http://www.movie.hkepx.cn/xiju/1768070.htm)
+- [古驰母公司开云集团 2025 年销毁 15.7 万件奢侈品，为何宁愿销毁也不打折售卖？](http://www.play.hengshemaoyi.cn/xiju/5097167.htm)
+- [鉴于ChatGPT频繁重置，这是否意味着算力成本已大幅降低？](http://www.movie.hkepx.cn/xiju/7245859.htm)
+- [伊朗向以色列发射超30枚弹道导弹](http://www.movie.hkepx.cn/xiju/0748643.htm)
+- [美顺与长生 Lisa](http://www.daogukj.com/7402023)
+- [你能在最后一刀前猜出来吗？](http://www.play.hengshemaoyi.cn/kongbu/5443100.htm)
+- [特朗普下令对伊朗发动大规模空袭](http://www.daogukj.com/aftpkacm/)
+- [特朗普证实袭击伊朗：规模实属罕见](http://www.movie.hkepx.cn/movie/2312956.htm)
+- [【水浒】打死过老虎的武松，一条手巾，学了一整个冬天](http://www.play.hengshemaoyi.cn/kongbu/4823974.htm)
+- [元旦假期强冷空气南下 北方剧烈降温](http://www.daogukj.com/zoxyezyv/)
+- [一夜之间伊朗发生了什么](http://www.daogukj.com/2322655)
+- [美顺与长生被指丑化泰国人](http://www.movie.hkepx.cn/movie/3668600.htm)
+- [美国对伊朗发动新一轮大规模空袭](http://www.daogukj.com/6111077)
+- [舌尖上的中庭【瑟蕾娅眷族章鱼篇】【AI全民制作人】](http://www.movie.hkepx.cn/xiju/1768070.htm)
 - [新年启新程 开篇先清朗](http://www.movie.hkepx.cn/xiju/4446306.htm)
-- [《芳名三九》女主靠双手挣出30年人生](http://www.movie.hkepx.cn/movie/3688649.htm)
-- [如何评价罗振宇「2027 时间的朋友」跨年演讲？](http://www.play.hengshemaoyi.cn/kongbu/4226971.htm)
-- [哈利波特剧版](http://www.daogukj.com/8802551)
-- [古代糖那么贵，冰糖葫芦真的是街头美食吗？](http://www.play.hengshemaoyi.cn/xiju/6879576.htm)
+- [华为智选车产品总监回应尚界将退出鸿蒙智行，称是造谣，这类传言为何会出现？](http://www.movie.hkepx.cn/movie/3688649.htm)
+- [本科高薪专业从传统IT向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？](http://www.play.hengshemaoyi.cn/kongbu/4226971.htm)
+- [伊朗](http://www.daogukj.com/8802551)
+- [美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？](http://www.play.hengshemaoyi.cn/xiju/6879576.htm)
 - [满怀热爱期许 追逐荣光梦想](http://www.movie.hkepx.cn/movie/3363630.htm)
-- [给 2027 年的自己，定一个「踮踮脚就够得着」的小目标，你会选什么？](http://www.daogukj.com/gflssozy/)
-- [贾玲隔两三天才回刘德华微信](http://www.daogukj.com/qvclnbfi/)
-- [[大电影]朋友说我的家像后室…](http://www.movie.hkepx.cn/movie/5025610.htm)
-- [安徽卫视跨年主持人演员观众都是AI](http://www.movie.hkepx.cn/movie/4923761.htm)
-- [邓超瘸了](http://www.play.hengshemaoyi.cn/xiju/3290638.htm)
-- [宝马 奔驰](http://www.play.hengshemaoyi.cn/kongbu/3540195.htm)
-- [乘坐本趟航班免费，但下飞机要钱！](http://www.daogukj.com/heymhest/)
-- [周深演唱会获得吉尼斯世界纪录](http://www.daogukj.com/4552622)
-- [华为智选车产品总监回应尚界将退出鸿蒙智行，称是造谣，这类传言为何会出现？](http://www.play.hengshemaoyi.cn/kongbu/2437413.htm)
-- [异世界食鉴【海獭篇】](http://www.daogukj.com/1018065)
-- [《真正の信息位》](http://www.movie.hkepx.cn/xiju/1684044.htm)
+- [你无意间做过哪些好事？](http://www.daogukj.com/gflssozy/)
+- [特朗普发表声明](http://www.daogukj.com/qvclnbfi/)
+- [跟B友汇报下，小漠已经上线了！](http://www.movie.hkepx.cn/movie/5025610.htm)
+- [胡彦斌常州一夜嗨唱四小时](http://www.movie.hkepx.cn/movie/4923761.htm)
+- [苗苗把空地种成了可食花园](http://www.play.hengshemaoyi.cn/xiju/3290638.htm)
+- [贾玲 如果把我换成马丽呢](http://www.play.hengshemaoyi.cn/kongbu/3540195.htm)
+- [导师称论文AI感太重取消预答辩](http://www.daogukj.com/heymhest/)
+- [迪拜传出巨大爆炸声](http://www.daogukj.com/4552622)
+- [AI让所有人都拥有了「牛顿」般的知识量，为什么有了同样的工具，人们能取得的成就依然千差万别？](http://www.play.hengshemaoyi.cn/kongbu/2437413.htm)
+- [当蜘蛛侠的能力终于配得上他的责任【鬼畜星探】](http://www.daogukj.com/1018065)
+- [我有一个超能力，按住这本书，我的声音就会变成字](http://www.movie.hkepx.cn/xiju/1684044.htm)
 - [我有一个超能力，可以身体互换90秒](http://www.movie.hkepx.cn/xiju/3549037.htm)
 
 </details>
 
 ## 原始来源
 
-- [异世界万族风情录-第十年·上](https://b23.tv/BV1NM2QzQELp)
+- [替法老疼的人，是怎么做出来的？设计思路分享](https://b23.tv/BV1Mx2azBEcV)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 6df4131ef7f5acb4e71a -->
+<!-- content-fingerprint: 0784cc9546690d6fddc5 -->
